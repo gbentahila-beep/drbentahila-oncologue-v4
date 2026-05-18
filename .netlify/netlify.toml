@@ -1,0 +1,960 @@
+plugins = []
+headers = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/Users/ghitabentahila/Downloads/drbentahila-oncologue-v4"
+publishOrigin = "default"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[redirects]]
+from = "https://www.drbentahila-oncologue.ma/*"
+to = "https://drbentahila-oncologue.ma/:splat"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "https://dr-rita-bentahila.ma/*"
+to = "https://drbentahila-oncologue.ma/:splat"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "https://www.dr-rita-bentahila.ma/*"
+to = "https://drbentahila-oncologue.ma/:splat"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-sein.html"
+to = "/cancer-sein-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-uro.html"
+to = "/cancer-prostate-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-gyneco.html"
+to = "/cancers-gynecologiques-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-orl.html"
+to = "/cancers-orl-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-poumon.html"
+to = "/cancer-poumon-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-neuro.html"
+to = "/tumeurs-cerebrales-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-digestif.html"
+to = "/cancers-digestifs-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-meta.html"
+to = "/metastases-osseuses-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/cancer-prev.html"
+to = "/prevention-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-radio-ext.html"
+to = "/radiotherapie-externe-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-sbrt.html"
+to = "/radiotherapie-stereotaxique-sbrt-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-curie.html"
+to = "/curietherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-igrt.html"
+to = "/radiotherapie-igrt-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-chimio.html"
+to = "/chimiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-immuno.html"
+to = "/immunotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/traitement-ciblee.html"
+to = "/therapies-ciblees-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art01.html"
+to = "/symptomes-cancer-poumon-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art02.html"
+to = "/toux-persistante-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art03.html"
+to = "/douleur-thoracique-oncologue-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art04.html"
+to = "/essoufflement-fatigue-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art05.html"
+to = "/perte-poids-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art06.html"
+to = "/ganglion-gonfle-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art07.html"
+to = "/symptomes-cancer-sein-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art08.html"
+to = "/depistage-cancer-sein-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art09.html"
+to = "/cancer-sein-traitement-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art10.html"
+to = "/radiotherapie-apres-chirurgie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art11.html"
+to = "/radiotherapie-deroulement-seance-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art12.html"
+to = "/effets-secondaires-radiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art13.html"
+to = "/sbrt-radiotherapie-stereotaxique-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art14.html"
+to = "/cancer-prostate-symptomes-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art15.html"
+to = "/radiotherapie-vs-chimiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art16.html"
+to = "/quand-consulter-oncologue-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art17.html"
+to = "/radiotherapie-ou-se-faire-traiter-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art18.html"
+to = "/fatigue-radiotherapie-conseils-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art19.html"
+to = "/radiotherapie-alimentation-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art20.html"
+to = "/travailler-pendant-radiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/article-art21.html"
+to = "/radiotherapie-prix-maroc-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-sein.html"
+to = "/ar-cancer-sein-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-uro.html"
+to = "/ar-cancer-prostate-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-gyneco.html"
+to = "/ar-cancers-gynecologiques-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-orl.html"
+to = "/ar-cancers-orl-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-poumon.html"
+to = "/ar-cancer-poumon-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-neuro.html"
+to = "/ar-tumeurs-cerebrales-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-digestif.html"
+to = "/ar-cancers-digestifs-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-meta.html"
+to = "/ar-metastases-osseuses-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-cancer-prev.html"
+to = "/ar-prevention-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-radio-ext.html"
+to = "/ar-radiotherapie-externe-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-sbrt.html"
+to = "/ar-radiotherapie-stereotaxique-sbrt-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-curie.html"
+to = "/ar-curietherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-igrt.html"
+to = "/ar-radiotherapie-igrt-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-chimio.html"
+to = "/ar-chimiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-immuno.html"
+to = "/ar-immunotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-traitement-ciblee.html"
+to = "/ar-therapies-ciblees-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art01.html"
+to = "/ar-symptomes-cancer-poumon-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art02.html"
+to = "/ar-toux-persistante-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art03.html"
+to = "/ar-douleur-thoracique-oncologue-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art04.html"
+to = "/ar-essoufflement-fatigue-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art05.html"
+to = "/ar-perte-poids-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art06.html"
+to = "/ar-ganglion-gonfle-cancer-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art07.html"
+to = "/ar-symptomes-cancer-sein-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art08.html"
+to = "/ar-depistage-cancer-sein-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art09.html"
+to = "/ar-cancer-sein-traitement-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art10.html"
+to = "/ar-radiotherapie-apres-chirurgie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art11.html"
+to = "/ar-radiotherapie-deroulement-seance-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art12.html"
+to = "/ar-effets-secondaires-radiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art13.html"
+to = "/ar-sbrt-radiotherapie-stereotaxique-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art14.html"
+to = "/ar-cancer-prostate-symptomes-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art15.html"
+to = "/ar-radiotherapie-vs-chimiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art16.html"
+to = "/ar-quand-consulter-oncologue-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art17.html"
+to = "/ar-radiotherapie-ou-se-faire-traiter-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art18.html"
+to = "/ar-fatigue-radiotherapie-conseils-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art19.html"
+to = "/ar-radiotherapie-alimentation-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art20.html"
+to = "/ar-travailler-pendant-radiotherapie-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/ar-article-art21.html"
+to = "/ar-radiotherapie-prix-maroc-casablanca.html"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]

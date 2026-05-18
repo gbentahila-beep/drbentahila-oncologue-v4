@@ -1,0 +1,423 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/cancer-sein.html",
+      "destination": "/cancer-sein-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-uro.html",
+      "destination": "/cancer-prostate-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-gyneco.html",
+      "destination": "/cancers-gynecologiques-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-orl.html",
+      "destination": "/cancers-orl-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-poumon.html",
+      "destination": "/cancer-poumon-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-neuro.html",
+      "destination": "/tumeurs-cerebrales-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-digestif.html",
+      "destination": "/cancers-digestifs-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-meta.html",
+      "destination": "/metastases-osseuses-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/cancer-prev.html",
+      "destination": "/prevention-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-radio-ext.html",
+      "destination": "/radiotherapie-externe-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-sbrt.html",
+      "destination": "/radiotherapie-stereotaxique-sbrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-curie.html",
+      "destination": "/curietherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-igrt.html",
+      "destination": "/radiotherapie-igrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-chimio.html",
+      "destination": "/chimiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-immuno.html",
+      "destination": "/immunotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-ciblee.html",
+      "destination": "/therapies-ciblees-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art01.html",
+      "destination": "/symptomes-cancer-poumon-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art02.html",
+      "destination": "/toux-persistante-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art03.html",
+      "destination": "/douleur-thoracique-oncologue-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art04.html",
+      "destination": "/essoufflement-fatigue-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art05.html",
+      "destination": "/perte-poids-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art06.html",
+      "destination": "/ganglion-gonfle-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art07.html",
+      "destination": "/symptomes-cancer-sein-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art08.html",
+      "destination": "/depistage-cancer-sein-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art09.html",
+      "destination": "/cancer-sein-traitement-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art10.html",
+      "destination": "/radiotherapie-apres-chirurgie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art11.html",
+      "destination": "/radiotherapie-deroulement-seance-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art12.html",
+      "destination": "/effets-secondaires-radiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art13.html",
+      "destination": "/radiotherapie-stereotaxique-sbrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/sbrt-radiotherapie-stereotaxique-casablanca.html",
+      "destination": "/radiotherapie-stereotaxique-sbrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art14.html",
+      "destination": "/cancer-prostate-symptomes-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art15.html",
+      "destination": "/radiotherapie-vs-chimiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art16.html",
+      "destination": "/quand-consulter-oncologue-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art17.html",
+      "destination": "/radiotherapie-ou-se-faire-traiter-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art18.html",
+      "destination": "/fatigue-radiotherapie-conseils-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art19.html",
+      "destination": "/radiotherapie-alimentation-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art20.html",
+      "destination": "/travailler-pendant-radiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-art21.html",
+      "destination": "/radiotherapie-prix-maroc-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-sein.html",
+      "destination": "/ar-cancer-sein-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-uro.html",
+      "destination": "/ar-cancer-prostate-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-gyneco.html",
+      "destination": "/ar-cancers-gynecologiques-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-orl.html",
+      "destination": "/ar-cancers-orl-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-poumon.html",
+      "destination": "/ar-cancer-poumon-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-neuro.html",
+      "destination": "/ar-tumeurs-cerebrales-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-digestif.html",
+      "destination": "/ar-cancers-digestifs-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-meta.html",
+      "destination": "/ar-metastases-osseuses-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-cancer-prev.html",
+      "destination": "/ar-prevention-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-radio-ext.html",
+      "destination": "/ar-radiotherapie-externe-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-sbrt.html",
+      "destination": "/ar-radiotherapie-stereotaxique-sbrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-curie.html",
+      "destination": "/ar-curietherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-igrt.html",
+      "destination": "/ar-radiotherapie-igrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-chimio.html",
+      "destination": "/ar-chimiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-immuno.html",
+      "destination": "/ar-immunotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-ciblee.html",
+      "destination": "/ar-therapies-ciblees-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art01.html",
+      "destination": "/ar-symptomes-cancer-poumon-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art02.html",
+      "destination": "/ar-toux-persistante-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art03.html",
+      "destination": "/ar-douleur-thoracique-oncologue-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art04.html",
+      "destination": "/ar-essoufflement-fatigue-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art05.html",
+      "destination": "/ar-perte-poids-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art06.html",
+      "destination": "/ar-ganglion-gonfle-cancer-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art07.html",
+      "destination": "/ar-symptomes-cancer-sein-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art08.html",
+      "destination": "/ar-depistage-cancer-sein-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art09.html",
+      "destination": "/ar-cancer-sein-traitement-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art10.html",
+      "destination": "/ar-radiotherapie-apres-chirurgie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art11.html",
+      "destination": "/ar-radiotherapie-deroulement-seance-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art12.html",
+      "destination": "/ar-effets-secondaires-radiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art13.html",
+      "destination": "/ar-radiotherapie-stereotaxique-sbrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-sbrt-radiotherapie-stereotaxique-casablanca.html",
+      "destination": "/ar-radiotherapie-stereotaxique-sbrt-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art14.html",
+      "destination": "/ar-cancer-prostate-symptomes-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art15.html",
+      "destination": "/ar-radiotherapie-vs-chimiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art16.html",
+      "destination": "/ar-quand-consulter-oncologue-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art17.html",
+      "destination": "/ar-radiotherapie-ou-se-faire-traiter-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art18.html",
+      "destination": "/ar-fatigue-radiotherapie-conseils-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art19.html",
+      "destination": "/ar-radiotherapie-alimentation-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art20.html",
+      "destination": "/ar-travailler-pendant-radiotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-article-art21.html",
+      "destination": "/ar-radiotherapie-prix-maroc-casablanca.html",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(jpg|jpeg|png|webp|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
