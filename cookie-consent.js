@@ -9,7 +9,7 @@
 (function(){
   'use strict';
 
-  var GA_ID = 'G-XXXXXXXXXX'; // ← replace with your real GA4 ID
+  var GA_ID = 'G-0096NH4V9S'; // Google Analytics 4 — Dr Rita Bentahila
   var STORAGE_KEY = 'cookie-consent-v1';
   var EXPIRY_MS = 365 * 24 * 60 * 60 * 1000; // 1 year
 
