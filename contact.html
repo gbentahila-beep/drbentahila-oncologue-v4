@@ -122,6 +122,7 @@ a{text-decoration:none;color:inherit;}img{max-width:100%;display:block;}
 .rdv2-pill.rdv2-pill-c svg{color:#F4B400;}
 .rdv2-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.4rem;margin-bottom:1.8rem;align-items:stretch;}
 .rdv2-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.55rem 1.5rem 1.4rem;display:flex;flex-direction:column;position:relative;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;box-shadow:0 3px 12px rgba(0,43,92,.05);overflow:hidden;}
+.rdv2-iframe{border-radius:8px;overflow:hidden;margin-top:.75rem;box-shadow:0 4px 12px rgba(0,43,92,.08);border:1px solid var(--border);}.rdv2-iframe iframe{width:100%;height:240px;border:0;display:block;}
 .rdv2-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--sky),var(--accent));}
 .rdv2-card:hover{border-color:rgba(0,163,224,.5);box-shadow:0 14px 36px rgba(0,43,92,.13);transform:translateY(-4px);}
 .rdv2-card-top{display:flex;align-items:center;gap:.85rem;margin-bottom:.95rem;}
@@ -424,11 +425,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.42);}
           <div class="rdv2-info-row"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Bd Mohamed Taïeb Naciri, <strong>Hay Hassani</strong></span></div>
           <div class="rdv2-info-row"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><strong>Lun – Ven</strong> · Sur rendez-vous</span></div>
         </div>
-        <div class="rdv2-ctas">
-          <a href="https://wa.me/212694153190?text=Bonjour%20Dr%20Bentahila%2C%20je%20souhaite%20un%20rendez-vous%20%C3%A0%20Cheikh%20Khalifa." target="_blank" rel="noopener" class="rdv2-btn rdv2-btn-wa" aria-label="WhatsApp Cheikh Khalifa"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.464 3.488"/></svg> WhatsApp</a>
-          <a href="tel:+212694153190" class="rdv2-btn rdv2-btn-call" aria-label="Appeler Cheikh Khalifa"><svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg> Appeler</a>
-        </div>
-        <a href="https://maps.app.goo.gl/g7M7EaVAkp2cmW3i7" target="_blank" rel="noopener" class="rdv2-map"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Itinéraire sur Google Maps <span aria-hidden="true">→</span></a>
+        <div class="rdv2-iframe"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3325.025328396403!2d-7.670692324622392!3d33.55271824394201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda62cc906514707%3A0xaea57ad40fcc9e6f!2sH%C3%B4pital%20Universitaire%20International%20Cheikh%20Khalifa!5e0!3m2!1sfr!2sma!4v1779128000083!5m2!1sfr!2sma" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Hôpital Cheikh Khalifa — Casablanca"></iframe></div>
       </article>
 
       <article class="rdv2-card">
@@ -444,11 +441,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.42);}
           <div class="rdv2-info-row"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Route P 3011, <strong>Bouskoura</strong></span></div>
           <div class="rdv2-info-row"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><strong>Lun – Ven</strong> · Sur rendez-vous</span></div>
         </div>
-        <div class="rdv2-ctas">
-          <a href="https://wa.me/212694153190?text=Bonjour%20Dr%20Bentahila%2C%20je%20souhaite%20un%20rendez-vous%20%C3%A0%20Mohammed%20VI%20Bouskoura." target="_blank" rel="noopener" class="rdv2-btn rdv2-btn-wa" aria-label="WhatsApp Mohammed VI Bouskoura"><svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.464 3.488"/></svg> WhatsApp</a>
-          <a href="tel:+212694153190" class="rdv2-btn rdv2-btn-call" aria-label="Appeler Mohammed VI Bouskoura"><svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg> Appeler</a>
-        </div>
-        <a href="https://maps.app.goo.gl/YFUjTXHiWNZ7QWE36" target="_blank" rel="noopener" class="rdv2-map"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Itinéraire sur Google Maps <span aria-hidden="true">→</span></a>
+        <div class="rdv2-iframe"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.2467796761025!2d-7.645348224625856!3d33.46892524830641!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda62f5874484fbb%3A0x6cf40cb8608fbbd4!2sH%C3%B4pital%20Universitaire%20International%20Mohammed%20VI%20-%20Bouskoura!5e0!3m2!1sfr!2sma!4v1779144530867!5m2!1sfr!2sma" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Hôpital Mohammed VI International — Bouskoura"></iframe></div>
       </article>
     </div>
   </div>
@@ -558,21 +551,6 @@ footer{background:var(--navy);color:rgba(255,255,255,.42);}
           <div class="ct-side-row"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg><span>Bilans biologiques récents</span></div>
         </div>
       </aside>
-    </div>
-  </div>
-</section>
-
-<!-- CARTE -->
-<section class="sec sec-alt">
-  <div class="wrap">
-    <div class="sh">
-      <div class="se">Nous trouver</div>
-      <h2 class="st">Cabinet sur Casablanca &amp; Bouskoura</h2>
-      <p class="sd">Hôpital Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Mohammed VI International (Bouskoura).</p>
-      <div class="sl"></div>
-    </div>
-    <div class="ct-map">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6646.0!2d-7.6681!3d33.5527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb45a57ad40fcfb89!2zSMO0cGl0YWwgQ2hlaWtoIEtoYWxpZmE!5e0!3m2!1sfr!2sma!4v1700000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation Hôpital Cheikh Khalifa Casablanca" allowfullscreen></iframe>
     </div>
   </div>
 </section>
