@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Generated: 2026-05-19
-   FR pages: 81 | AR pages: 78 | Total URLs: 160
+   FR pages: 84 | AR pages: 81 | Total URLs: 166
   -->
 
   <!-- ===== Homepage ===== -->
@@ -1456,6 +1456,62 @@
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+  </url>
+
+  <!-- ===== Other ===== -->
+  <url>
+    <loc>https://drbentahila-oncologue.ma/mentions-legales.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-mentions-legales.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/mentions-legales.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/politique-confidentialite.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/politique-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-politique-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/politique-confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-politique-confidentialite.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/politique-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-politique-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/politique-confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/politique-cookies.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/politique-cookies.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-politique-cookies.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/politique-cookies.html"/>
   </url>
 
 </urlset>
