@@ -13,6 +13,7 @@ Desktop.ini
 # Editors / IDE
 .vscode/
 .idea/
+.claude/
 *.swp
 *.swo
 *~
