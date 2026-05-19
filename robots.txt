@@ -5,27 +5,50 @@ User-agent: *
 Allow: /
 Disallow: /tmp/
 Disallow: /*.json$
-Disallow: /*?*sort=
-Disallow: /*?*filter=
+Disallow: /*?sort=
+Disallow: /*?filter=
+Disallow: /*?envoye=
 Crawl-delay: 1
 
-# Sitemaps explicitly declared for all search engines
+# Sitemap declared once for all crawlers
 Sitemap: https://drbentahila-oncologue.ma/sitemap.xml
 
-# Welcome reputable crawlers explicitly
+# Major search engines — explicit allow
 User-agent: Googlebot
 Allow: /
+Allow: /?lang=ar
+
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: Bingbot
 Allow: /
+Allow: /?lang=ar
+
 User-agent: DuckDuckBot
 Allow: /
+
 User-agent: Slurp
 Allow: /
 
-# Block aggressive scrapers
+User-agent: Applebot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# Aggressive SEO/scraping bots — throttled
 User-agent: AhrefsBot
 Crawl-delay: 10
+
 User-agent: SemrushBot
 Crawl-delay: 10
+
 User-agent: MJ12bot
+Crawl-delay: 10
+
+User-agent: DotBot
+Crawl-delay: 10
+
+User-agent: PetalBot
 Crawl-delay: 10

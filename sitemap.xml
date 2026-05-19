@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!--
+    Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
+   Generated: 2026-05-19
+   FR pages: 81 | AR pages: 78 | Total URLs: 160
+  -->
+
+  <!-- ===== Homepage ===== -->
   <url>
     <loc>https://drbentahila-oncologue.ma/</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/"/>
@@ -12,110 +20,36 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/?lang=ar</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/"/>
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/?lang=ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/"/>
   </url>
-  <!-- === HUBS TRAITEMENTS (piliers SEO) === -->
+
+  <!-- ===== Hub pages — high authority ===== -->
   <url>
-    <loc>https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
+    <loc>https://drbentahila-oncologue.ma/a-propos-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-a-propos-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-traitements-cancer-casablanca.html</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
+    <loc>https://drbentahila-oncologue.ma/ar-a-propos-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-a-propos-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
   </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-cancer-casablanca.html</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-medicaux-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-traitements-medicaux-cancer-casablanca.html</loc>
-    <lastmod>2026-05-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-medicaux-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
-  </url>
-  <!-- === HUB CANCERS PRIS EN CHARGE === -->
-  <url>
-    <loc>https://drbentahila-oncologue.ma/cancers-casablanca.html</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancers-casablanca.html</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
-  </url>
-  <!-- === Article : Prix chimiothérapie Maroc === -->
-  <url>
-    <loc>https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prix-chimiotherapie-casablanca-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-prix-chimiotherapie-casablanca-maroc.html</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prix-chimiotherapie-casablanca-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
-  </url>
-  <!-- === HUB GUIDES PATIENTS === -->
   <url>
     <loc>https://drbentahila-oncologue.ma/articles-cancer-casablanca.html</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/articles-cancer-casablanca.html"/>
@@ -124,7 +58,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/ar-articles-cancer-casablanca.html</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/articles-cancer-casablanca.html"/>
@@ -132,690 +66,316 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/articles-cancer-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/cancer-sein-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://drbentahila-oncologue.ma/cancers-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancer-sein-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://drbentahila-oncologue.ma/ar-cancers-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://drbentahila-oncologue.ma/contact.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/contact.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancer-prostate-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://drbentahila-oncologue.ma/ar-contact.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-gynecologiques-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancers-gynecologiques-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-gynecologiques-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/cancers-orl-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-orl-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancers-orl-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-orl-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancer-poumon-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-tumeurs-cerebrales-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-tumeurs-cerebrales-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-tumeurs-cerebrales-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-digestifs-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancers-digestifs-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-digestifs-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-osseuses-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-metastases-osseuses-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-osseuses-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prevention-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-prevention-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prevention-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-externe-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-externe-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-externe-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-stereotaxique-sbrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-stereotaxique-sbrt-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-stereotaxique-sbrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/curietherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-curietherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-curietherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-curietherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-igrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-igrt-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-igrt-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-chimiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/immunotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-immunotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-immunotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-immunotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-therapies-ciblees-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-therapies-ciblees-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-therapies-ciblees-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/glioblastome-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-glioblastome-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-glioblastome-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-glioblastome-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-second-avis-cancer-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/patients-africains-cancer-maroc.html</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/patients-africains-cancer-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/patients-africains-cancer-maroc.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/traitement-cancer-maroc.html</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitement-cancer-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitement-cancer-maroc.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-second-avis-cancer-maroc.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-second-avis-cancer-maroc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/a-propos-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-a-propos-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-a-propos-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-a-propos-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/a-propos-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/contact.html"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/faq-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/faq-casablanca.html"/>
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-faq-casablanca.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/faq-casablanca.html"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/ar-faq-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/faq-casablanca.html"/>
     <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-faq-casablanca.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/faq-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/patients-africains-cancer-maroc.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/patients-africains-cancer-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/patients-africains-cancer-maroc.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-symptomes-cancer-poumon-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-poumon-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-toux-persistante-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-toux-persistante-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-toux-persistante-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-second-avis-cancer-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-second-avis-cancer-maroc.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-douleur-thoracique-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-second-avis-cancer-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-douleur-thoracique-oncologue-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/traitement-cancer-maroc.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-douleur-thoracique-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitement-cancer-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitement-cancer-maroc.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-essoufflement-fatigue-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
+    <loc>https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-essoufflement-fatigue-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-essoufflement-fatigue-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
+    <loc>https://drbentahila-oncologue.ma/ar-traitements-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-cancer-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-perte-poids-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-medicaux-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-perte-poids-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-traitements-medicaux-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-perte-poids-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-traitements-medicaux-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca.html"/>
+  </url>
+
+  <!-- ===== Cancer categories ===== -->
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-digestifs-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-cancers-digestifs-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-ganglion-gonfle-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-digestifs-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-digestifs-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-ganglion-gonfle-cancer-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-ganglion-gonfle-cancer-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-gynecologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-cancers-gynecologiques-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-gynecologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-symptomes-cancer-sein-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/cancers-orl-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-orl-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-cancers-orl-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-depistage-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-orl-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-orl-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-depistage-cancer-sein-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/cancers-urologiques-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-depistage-cancer-sein-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-urologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-urologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-urologiques-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-cancers-urologiques-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-traitement-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancers-urologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancers-urologiques-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-urologiques-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancer-sein-traitement-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/metastases-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-traitement-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-metastases-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-apres-chirurgie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-apres-chirurgie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-apres-chirurgie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-tumeurs-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-tumeurs-cerebrales-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-tumeurs-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/tumeurs-cerebrales-casablanca.html"/>
+  </url>
+
+  <!-- ===== Treatment techniques ===== -->
+  <url>
+    <loc>https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-deroulement-seance-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-deroulement-seance-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-chimiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-deroulement-seance-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/curietherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-effets-secondaires-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-curietherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-effets-secondaires-radiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-curietherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-effets-secondaires-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-curietherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/curietherapie-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/immunotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-symptomes-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-immunotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-cancer-prostate-symptomes-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-immunotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-symptomes-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-vs-chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-vs-chimiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-vs-chimiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-quand-consulter-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-quand-consulter-oncologue-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-quand-consulter-oncologue-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-ou-se-faire-traiter-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-ou-se-faire-traiter-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-ou-se-faire-traiter-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-fatigue-radiotherapie-conseils-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/ar-fatigue-radiotherapie-conseils-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-fatigue-radiotherapie-conseils-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-immunotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/immunotherapie-casablanca.html"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca.html"/>
@@ -824,7 +384,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-alimentation-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca.html"/>
@@ -832,26 +392,98 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-apres-chirurgie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-apres-chirurgie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-apres-chirurgie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-deroulement-seance-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-deroulement-seance-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-deroulement-seance-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-deroulement-seance-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-externe-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-externe-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-externe-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-igrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-igrt-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-igrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-ou-se-faire-traiter-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-ou-se-faire-traiter-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-ou-se-faire-traiter-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca.html"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca.html"/>
@@ -860,7 +492,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-prix-maroc-casablanca.html</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca.html"/>
@@ -868,21 +500,962 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/contact.html</loc>
-    <lastmod>2026-05-17</lastmod>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/contact.html"/>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-stereotaxique-sbrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
   </url>
   <url>
-    <loc>https://drbentahila-oncologue.ma/ar-contact.html</loc>
-    <lastmod>2026-05-17</lastmod>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-stereotaxique-sbrt-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/contact.html"/>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-stereotaxique-sbrt-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca.html"/>
   </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-vs-chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-radiotherapie-vs-chimiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-radiotherapie-vs-chimiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-therapies-ciblees-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-therapies-ciblees-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-therapies-ciblees-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/therapies-ciblees-casablanca.html"/>
+  </url>
+
+  <!-- ===== Specific pathologies / cancer subpages ===== -->
+  <url>
+    <loc>https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-adenome-hypophyse-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-adenome-hypophyse-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-adenome-hypophyse-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-cavite-buccale-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-cavite-buccale-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-cavite-buccale-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-cavite-buccale-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-cavite-buccale-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-cavite-buccale-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-cavite-buccale-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-cavite-buccale-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-col-uterus-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-col-uterus-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-col-uterus-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-col-uterus-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-col-uterus-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-col-uterus-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-col-uterus-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-col-uterus-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-colon-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-colon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-colon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-colon-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-colon-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-colon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-colon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-colon-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-endometre-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-endometre-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-endometre-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-endometre-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-endometre-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-endometre-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-endometre-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-endometre-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-estomac-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-estomac-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-estomac-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-estomac-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-estomac-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-estomac-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-estomac-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-estomac-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-foie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-foie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-foie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-foie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-foie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-foie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-foie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-foie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-larynx-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-larynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-larynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-larynx-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-larynx-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-larynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-larynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-larynx-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-nasopharynx-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-nasopharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-nasopharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-nasopharynx-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-nasopharynx-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-nasopharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-nasopharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-nasopharynx-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-oesophage-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-oesophage-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-oesophage-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-oesophage-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-oesophage-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-oesophage-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-oesophage-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-oesophage-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-oropharynx-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-oropharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-oropharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-oropharynx-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-oropharynx-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-oropharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-oropharynx-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-oropharynx-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-ovaire-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-ovaire-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-ovaire-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-ovaire-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-ovaire-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-ovaire-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-ovaire-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-ovaire-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-pancreas-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-pancreas-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-pancreas-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-pancreas-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-pancreas-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-pancreas-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-pancreas-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-pancreas-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-poumon-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-poumon-nsclc-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-nsclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-nsclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-nsclc-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-poumon-nsclc-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-nsclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-nsclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-nsclc-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-poumon-sclc-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-sclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-sclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-sclc-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-poumon-sclc-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-poumon-sclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-poumon-sclc-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-poumon-sclc-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-prostate-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-symptomes-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-prostate-symptomes-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-prostate-symptomes-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-symptomes-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-rectum-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-rectum-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-rectum-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-rectum-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-rectum-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-rectum-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-rectum-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-rectum-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-rein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-rein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-rein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-rein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-sein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-sein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-traitement-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-sein-traitement-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-sein-traitement-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-sein-traitement-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-thyroide-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-thyroide-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-thyroide-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-thyroide-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-thyroide-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-thyroide-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-thyroide-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-thyroide-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-vagin-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-vagin-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-vagin-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-vagin-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-vessie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-vessie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-vessie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-vessie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/cancer-vulve-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-vulve-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-cancer-vulve-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-cancer-vulve-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/craniopharyngiome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-craniopharyngiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-craniopharyngiome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-craniopharyngiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/glioblastome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-glioblastome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-glioblastome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-glioblastome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/glioblastome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/gliomes-bas-grade-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/gliomes-bas-grade-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-gliomes-bas-grade-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/gliomes-bas-grade-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-gliomes-bas-grade-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/gliomes-bas-grade-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-gliomes-bas-grade-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/gliomes-bas-grade-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/meningiome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/meningiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-meningiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/meningiome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-meningiome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/meningiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-meningiome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/meningiome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-metastases-cerebrales-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-cerebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-osseuses-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-metastases-osseuses-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-osseuses-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/metastases-pulmonaires-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-pulmonaires-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-pulmonaires-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-pulmonaires-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-metastases-pulmonaires-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-pulmonaires-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-pulmonaires-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-pulmonaires-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/metastases-vertebrales-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-vertebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-vertebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-vertebrales-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-metastases-vertebrales-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/metastases-vertebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-metastases-vertebrales-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-vertebrales-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/oligometastases-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/oligometastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-oligometastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/oligometastases-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-oligometastases-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/oligometastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-oligometastases-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/oligometastases-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/schwannome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/schwannome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-schwannome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/schwannome-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-schwannome-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/schwannome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-schwannome-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/schwannome-casablanca.html"/>
+  </url>
+
+  <!-- ===== Patient guides & articles ===== -->
+  <url>
+    <loc>https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-depistage-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-depistage-cancer-sein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-depistage-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/depistage-cancer-sein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-douleur-thoracique-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-douleur-thoracique-oncologue-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-douleur-thoracique-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/douleur-thoracique-oncologue-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-effets-secondaires-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-effets-secondaires-radiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-effets-secondaires-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-essoufflement-fatigue-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-essoufflement-fatigue-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-essoufflement-fatigue-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/essoufflement-fatigue-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-fatigue-radiotherapie-conseils-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-fatigue-radiotherapie-conseils-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-fatigue-radiotherapie-conseils-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-ganglion-gonfle-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-ganglion-gonfle-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-ganglion-gonfle-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-perte-poids-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-perte-poids-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-perte-poids-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/perte-poids-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prevention-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-prevention-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prevention-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prevention-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prix-chimiotherapie-casablanca-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-prix-chimiotherapie-casablanca-maroc.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-prix-chimiotherapie-casablanca-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-quand-consulter-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-quand-consulter-oncologue-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-quand-consulter-oncologue-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-symptomes-cancer-poumon-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-poumon-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-poumon-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-symptomes-cancer-sein-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-symptomes-cancer-sein-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/symptomes-cancer-sein-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-toux-persistante-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-toux-persistante-cancer-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-toux-persistante-cancer-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/toux-persistante-cancer-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar-travailler-pendant-radiotherapie-casablanca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/travailler-pendant-radiotherapie-casablanca.html"/>
+  </url>
+
 </urlset>
