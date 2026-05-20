@@ -1,0 +1,23 @@
+# Self-hosted fonts — immutable cache (hashed filenames)
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# AVIF / WebP image variants — long cache
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+# JS assets
+/cookie-consent.js
+  Cache-Control: public, max-age=604800
+
+# HTML — short cache, must revalidate
+/*.html
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Sitemap & robots — short cache
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+/robots.txt
+  Cache-Control: public, max-age=86400
