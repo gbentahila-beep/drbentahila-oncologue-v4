@@ -4,6 +4,21 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/ar",
+      "destination": "/?lang=ar",
+      "permanent": true
+    },
+    {
+      "source": "/ar/",
+      "destination": "/?lang=ar",
+      "permanent": true
+    },
+    {
+      "source": "/ar/:path*",
+      "destination": "/ar-:path*",
+      "permanent": true
+    },
+    {
       "source": "/cancer-sein.html",
       "destination": "/cancer-sein-casablanca.html",
       "permanent": true
@@ -81,6 +96,16 @@
     {
       "source": "/traitement-ciblee.html",
       "destination": "/therapies-ciblees-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/traitement-hormono.html",
+      "destination": "/hormonotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/hormonotherapie.html",
+      "destination": "/hormonotherapie-casablanca.html",
       "permanent": true
     },
     {
@@ -271,6 +296,16 @@
     {
       "source": "/ar-traitement-ciblee.html",
       "destination": "/ar-therapies-ciblees-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-traitement-hormono.html",
+      "destination": "/ar-hormonotherapie-casablanca.html",
+      "permanent": true
+    },
+    {
+      "source": "/ar-hormonotherapie.html",
+      "destination": "/ar-hormonotherapie-casablanca.html",
       "permanent": true
     },
     {

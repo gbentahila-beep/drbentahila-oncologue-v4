@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Git pre-commit hook: block any commit that introduces a broken nav-logo
+# or ft-logo <picture> (article image in the <source> instead of img00.webp).
+#
+# Activation (one-time):
+#   git config core.hooksPath .githooks
+# Or, classical:
+#   cp .githooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+#
+# To bypass in an emergency:  git commit --no-verify
+set -e
+
+ROOT="$(git rev-parse --show-toplevel)"
+
+# Skip the hook entirely if no HTML is staged — keeps unrelated commits fast.
+if ! git diff --cached --name-only --diff-filter=ACMR | grep -qE '\.html$'; then
+    exit 0
+fi
+
+python3 "$ROOT/scripts/check_logo_sources.py" --staged

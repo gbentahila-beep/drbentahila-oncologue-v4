@@ -42,3 +42,22 @@ tmp/
 
 # Local Netlify folder
 .netlify
+
+# Internal docs / audits / migration reports (not deployed)
+docs/
+
+# Backup folders (CSS, images, assets snapshots)
+_css_bak/
+_img_bak/
+_*_bak/
+
+# Ad-hoc migration / fix scripts
+_apply_*.py
+fix_*.py
+migrate_*.py
+
+# Pre-modification HTML snapshots
+*.before*.html
+*.before.html
+*.orig
+

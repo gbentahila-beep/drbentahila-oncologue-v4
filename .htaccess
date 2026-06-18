@@ -16,6 +16,12 @@ RewriteRule ^(.*)$ https://drbentahila-oncologue.ma/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^(www\.)?dr-rita-bentahila\.ma$ [NC]
 RewriteRule ^(.*)$ https://drbentahila-oncologue.ma/$1 [R=301,L]
 
+# === Arabic subdirectory routing (hreflang ar-MA → /ar/) ===
+# /ar/ (homepage) → /?lang=ar
+RewriteRule ^ar/?$ /?lang=ar [R=301,L]
+# /ar/something.html → /ar-something.html (Arabic page files prefixed with ar-)
+RewriteRule ^ar/(.+)$ /ar-$1 [R=301,L]
+
 # === 301 redirects: legacy URLs → new SEO-optimized URLs ===
 Redirect 301 /cancer-sein.html /cancer-sein-casablanca.html
 Redirect 301 /cancer-uro.html /cancer-prostate-casablanca.html
@@ -33,6 +39,8 @@ Redirect 301 /traitement-igrt.html /radiotherapie-igrt-casablanca.html
 Redirect 301 /traitement-chimio.html /chimiotherapie-casablanca.html
 Redirect 301 /traitement-immuno.html /immunotherapie-casablanca.html
 Redirect 301 /traitement-ciblee.html /therapies-ciblees-casablanca.html
+Redirect 301 /traitement-hormono.html /hormonotherapie-casablanca.html
+Redirect 301 /hormonotherapie.html /hormonotherapie-casablanca.html
 Redirect 301 /article-art01.html /symptomes-cancer-poumon-casablanca.html
 Redirect 301 /article-art02.html /toux-persistante-cancer-casablanca.html
 Redirect 301 /article-art03.html /douleur-thoracique-oncologue-casablanca.html
@@ -70,6 +78,8 @@ Redirect 301 /ar-traitement-igrt.html /ar-radiotherapie-igrt-casablanca.html
 Redirect 301 /ar-traitement-chimio.html /ar-chimiotherapie-casablanca.html
 Redirect 301 /ar-traitement-immuno.html /ar-immunotherapie-casablanca.html
 Redirect 301 /ar-traitement-ciblee.html /ar-therapies-ciblees-casablanca.html
+Redirect 301 /ar-traitement-hormono.html /ar-hormonotherapie-casablanca.html
+Redirect 301 /ar-hormonotherapie.html /ar-hormonotherapie-casablanca.html
 Redirect 301 /ar-article-art01.html /ar-symptomes-cancer-poumon-casablanca.html
 Redirect 301 /ar-article-art02.html /ar-toux-persistante-cancer-casablanca.html
 Redirect 301 /ar-article-art03.html /ar-douleur-thoracique-oncologue-casablanca.html

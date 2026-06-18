@@ -2,9 +2,14 @@
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Deferred CSS — content-addressed (hashed filenames)
+# Deferred CSS — short cache + revalidate so content updates propagate
+# (filenames are hashed but currently not regenerated on content change)
 /css/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=600, must-revalidate
+
+# Drawer / nav JS — short cache + revalidate (small file, frequent fixes)
+/js/*
+  Cache-Control: public, max-age=600, must-revalidate
 
 # AVIF / WebP image variants — long cache
 /*.avif
