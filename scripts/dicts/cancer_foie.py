@@ -1,0 +1,48 @@
+"""Dict cancer foie. Ordre composé→simple, pluriels AVANT singuliers."""
+
+DICT = [
+    # Phrases composées
+    ("cholangiocarcinome intrahépatique", "سرطان القنوات الصفراوية داخل الكبد"),
+    ("carcinome hépatocellulaire", "سرطان خلايا الكبد"),
+    ("Carcinome hépatocellulaire", "سرطان خلايا الكبد"),
+    ("syndrome post-embolisation", "متلازمة ما بعد الانصمام"),
+    ("métastases hépatiques", "نقائل كبدية"),
+    ("varices œsophagiennes", "دوالي المريء"),
+    ("hépatite radique", "التهاب الكبد الإشعاعي"),
+    ("alpha-fœtoprotéine", "ألفا فيتو بروتين"),
+    ("Alpha-fœtoprotéine", "ألفا فيتو بروتين"),
+    ("taux de prothrombine", "معدل البروثرومبين"),
+    ("sérologies virales", "الفحوصات الفيروسية"),
+    ("Sérologies virales", "الفحوصات الفيروسية"),
+    ("thérapie ciblée", "علاج موجه"),
+    ("hépato-biliaire", "الكبد الصفراوي"),
+    ("micro-ondes", "الموجات الدقيقة"),
+    # Simples — pluriels avant singuliers
+    ("hépatites", "التهابات الكبد"),
+    ("hépatite", "التهاب الكبد"),
+    ("hépatologues", "أطباء الكبد"),
+    ("hépatologue", "طبيب الكبد"),
+    ("hépatocytes", "خلايا الكبد"),
+    ("cholangiocarcinomes", "سرطانات القنوات الصفراوية"),
+    ("cholangiocarcinome", "سرطان القنوات الصفراوية"),
+    ("intrahépatique", "داخل الكبد"),
+    ("hépatiques", "كبدية"),
+    ("hépatique", "كبدي"),
+    ("antivirales", "مضادات الفيروسات"),
+    ("antiviral", "مضاد الفيروسات"),
+    ("biopsies", "خزعات"),
+    ("biopsie", "خزعة"),
+    ("Biopsie", "خزعة"),
+    ("chimioembolisation", "الانصمام الكيميائي"),
+    ("radioembolisation", "الانصمام الإشعاعي"),
+    ("radiofréquence", "التردد الراديوي"),
+    ("embolisation", "الانصمام"),
+    ("ascite", "الاستسقاء"),
+    ("œsophagiennes", "مريئية"),
+    ("transaminases", "ترانس أميناز"),
+    ("bilirubine", "البيليروبين"),
+    ("albumine", "الألبومين"),
+    ("sérologies", "الفحوصات المصلية"),
+    # Symptômes/types
+    # NASH, BCLC, Child-Pugh, CHC, TACE, SIRT, SBRT, IRM, B/C : garder en latin
+]

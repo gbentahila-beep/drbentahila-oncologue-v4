@@ -1,152 +1,233 @@
-# Netlify _redirects file
-# Format: from-path  to-path  status
+# =============================================================================
+# Netlify _redirects — drbentahila-oncologue.ma
+# Format : from-path                                to-path                                          status
+# Convention canonique : URL cibles SANS extension .html.
+# =============================================================================
 
-# Force non-www → apex domain
-https://www.drbentahila-oncologue.ma/*  https://drbentahila-oncologue.ma/:splat  301!
+# -----------------------------------------------------------------------------
+# Force non-www → apex
+# -----------------------------------------------------------------------------
+https://www.drbentahila-oncologue.ma/*            https://drbentahila-oncologue.ma/:splat          301!
 
-# Legacy domain redirect (if it ever points to Netlify)
-https://dr-rita-bentahila.ma/*  https://drbentahila-oncologue.ma/:splat  301!
-https://www.dr-rita-bentahila.ma/*  https://drbentahila-oncologue.ma/:splat  301!
+# -----------------------------------------------------------------------------
+# Domaines legacy
+# -----------------------------------------------------------------------------
+https://dr-rita-bentahila.ma/*                    https://drbentahila-oncologue.ma/:splat          301!
+https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.ma/:splat          301!
 
-# === Arabic subdirectory routing (hreflang ar-MA → /ar/) ===
-# Rewrite (200) — URL stays /ar/ in browser, static Arabic-first HTML served
-# Serves real Arabic HTML for crawlers (no JS dependency for SEO indexation)
-/ar/                /ar-index.html        200
-/ar                 /ar-index.html        200
-# Internal Arabic pages — redirect /ar/something.html → /ar-something.html
-/ar/*               /ar-:splat            301!
+# -----------------------------------------------------------------------------
+# === Arabic subdirectory routing — POST-MIGRATION /ar/ ===
+# (Le catch-all /ar-* est PLUS BAS pour laisser les aliases courts agir en premier)
+# Homepage AR : sert /ar/index.html sans redirect (rewrite 200)
+/ar/                                              /ar/index.html                                   200
+/ar                                               /ar/                                             301!
+# Legacy homepage
+/ar-index.html                                    /ar/                                             301!
+/ar-index                                         /ar/                                             301!
+# -----------------------------------------------------------------------------
 
-# === 301 redirects: legacy URLs → new SEO-optimized URLs ===
-/cancer-sein.html  /cancer-sein-casablanca.html  301
-/cancer-uro.html  /cancer-prostate-casablanca.html  301
-/cancer-gyneco.html  /cancers-gynecologiques-casablanca.html  301
-/cancer-orl.html  /cancers-orl-casablanca.html  301
-/cancer-poumon.html  /cancer-poumon-casablanca.html  301
-/cancer-neuro.html  /tumeurs-cerebrales-casablanca.html  301
-/cancer-digestif.html  /cancers-digestifs-casablanca.html  301
-/cancer-meta.html  /metastases-osseuses-casablanca.html  301
-/cancer-prev.html  /prevention-cancer-casablanca.html  301
-/traitement-radio-ext.html  /radiotherapie-externe-casablanca.html  301
-/traitement-sbrt.html  /radiotherapie-stereotaxique-sbrt-casablanca.html  301
-/traitement-curie.html  /curietherapie-casablanca.html  301
-/traitement-igrt.html  /radiotherapie-igrt-casablanca.html  301
-/traitement-chimio.html  /chimiotherapie-casablanca.html  301
-/traitement-immuno.html  /immunotherapie-casablanca.html  301
-/traitement-ciblee.html  /therapies-ciblees-casablanca.html  301
-/traitement-hormono.html  /hormonotherapie-casablanca.html  301
-/hormonotherapie.html  /hormonotherapie-casablanca.html  301
-/article-art01  /symptomes-cancer-poumon-casablanca.html  301!
-/article-art01.html  /symptomes-cancer-poumon-casablanca.html  301
-/article-art02  /toux-persistante-cancer-casablanca.html  301!
-/article-art02.html  /toux-persistante-cancer-casablanca.html  301
-/article-art03  /douleur-thoracique-oncologue-casablanca.html  301!
-/article-art03.html  /douleur-thoracique-oncologue-casablanca.html  301
-/article-art04  /essoufflement-fatigue-cancer-casablanca.html  301!
-/article-art04.html  /essoufflement-fatigue-cancer-casablanca.html  301
-/article-art05  /perte-poids-cancer-casablanca.html  301!
-/article-art05.html  /perte-poids-cancer-casablanca.html  301
-/article-art06  /ganglion-gonfle-cancer-casablanca.html  301!
-/article-art06.html  /ganglion-gonfle-cancer-casablanca.html  301
-/article-art07  /symptomes-cancer-sein-casablanca.html  301!
-/article-art07.html  /symptomes-cancer-sein-casablanca.html  301
-/article-art08  /depistage-cancer-sein-casablanca.html  301!
-/article-art08.html  /depistage-cancer-sein-casablanca.html  301
-/article-art09  /depistage-cancer-sein-casablanca.html  301!
-/article-art09.html  /depistage-cancer-sein-casablanca.html  301
-/article-art10  /radiotherapie-apres-chirurgie-casablanca.html  301!
-/article-art10.html  /radiotherapie-apres-chirurgie-casablanca.html  301
-/article-art11  /radiotherapie-deroulement-seance-casablanca.html  301!
-/article-art11.html  /radiotherapie-deroulement-seance-casablanca.html  301
-/article-art12  /effets-secondaires-radiotherapie-casablanca.html  301!
-/article-art12.html  /effets-secondaires-radiotherapie-casablanca.html  301
-/article-art13  /radiotherapie-stereotaxique-sbrt-casablanca.html  301!
-/article-art13.html  /radiotherapie-stereotaxique-sbrt-casablanca.html  301
-/article-art14  /cancer-prostate-symptomes-casablanca.html  301!
-/article-art14.html  /cancer-prostate-symptomes-casablanca.html  301
-/article-art15  /radiotherapie-vs-chimiotherapie-casablanca.html  301!
-/article-art15.html  /radiotherapie-vs-chimiotherapie-casablanca.html  301
-/article-art16  /quand-consulter-oncologue-casablanca.html  301!
-/article-art16.html  /quand-consulter-oncologue-casablanca.html  301
-/article-art17  /radiotherapie-ou-se-faire-traiter-casablanca.html  301!
-/article-art17.html  /radiotherapie-ou-se-faire-traiter-casablanca.html  301
-/article-art18  /fatigue-radiotherapie-conseils-casablanca.html  301!
-/article-art18.html  /fatigue-radiotherapie-conseils-casablanca.html  301
-/article-art19  /radiotherapie-alimentation-casablanca.html  301!
-/article-art19.html  /radiotherapie-alimentation-casablanca.html  301
-/article-art20  /travailler-pendant-radiotherapie-casablanca.html  301!
-/article-art20.html  /travailler-pendant-radiotherapie-casablanca.html  301
-/article-art21  /radiotherapie-prix-maroc-casablanca.html  301!
-/article-art21.html  /radiotherapie-prix-maroc-casablanca.html  301
-/ar-cancer-sein.html  /ar-cancer-sein-casablanca.html  301
-/ar-cancer-uro.html  /ar-cancer-prostate-casablanca.html  301
-/ar-cancer-gyneco.html  /ar-cancers-gynecologiques-casablanca.html  301
-/ar-cancer-orl.html  /ar-cancers-orl-casablanca.html  301
-/ar-cancer-poumon.html  /ar-cancer-poumon-casablanca.html  301
-/ar-cancer-neuro.html  /ar-tumeurs-cerebrales-casablanca.html  301
-/ar-cancer-digestif.html  /ar-cancers-digestifs-casablanca.html  301
-/ar-cancer-meta.html  /ar-metastases-osseuses-casablanca.html  301
-/ar-cancer-prev.html  /ar-prevention-cancer-casablanca.html  301
-/ar-traitement-radio-ext.html  /ar-radiotherapie-externe-casablanca.html  301
-/ar-traitement-sbrt.html  /ar-radiotherapie-stereotaxique-sbrt-casablanca.html  301
-/ar-traitement-curie.html  /ar-curietherapie-casablanca.html  301
-/ar-traitement-igrt.html  /ar-radiotherapie-igrt-casablanca.html  301
-/ar-traitement-chimio.html  /ar-chimiotherapie-casablanca.html  301
-/ar-traitement-immuno.html  /ar-immunotherapie-casablanca.html  301
-/ar-traitement-ciblee.html  /ar-therapies-ciblees-casablanca.html  301
-/ar-traitement-hormono.html  /ar-hormonotherapie-casablanca.html  301
-/ar-hormonotherapie.html  /ar-hormonotherapie-casablanca.html  301
-/ar-article-art01  /ar-symptomes-cancer-poumon-casablanca.html  301!
-/ar-article-art01.html  /ar-symptomes-cancer-poumon-casablanca.html  301
-/ar-article-art02  /ar-toux-persistante-cancer-casablanca.html  301!
-/ar-article-art02.html  /ar-toux-persistante-cancer-casablanca.html  301
-/ar-article-art03  /ar-douleur-thoracique-oncologue-casablanca.html  301!
-/ar-article-art03.html  /ar-douleur-thoracique-oncologue-casablanca.html  301
-/ar-article-art04  /ar-essoufflement-fatigue-cancer-casablanca.html  301!
-/ar-article-art04.html  /ar-essoufflement-fatigue-cancer-casablanca.html  301
-/ar-article-art05  /ar-perte-poids-cancer-casablanca.html  301!
-/ar-article-art05.html  /ar-perte-poids-cancer-casablanca.html  301
-/ar-article-art06  /ar-ganglion-gonfle-cancer-casablanca.html  301!
-/ar-article-art06.html  /ar-ganglion-gonfle-cancer-casablanca.html  301
-/ar-article-art07  /ar-symptomes-cancer-sein-casablanca.html  301!
-/ar-article-art07.html  /ar-symptomes-cancer-sein-casablanca.html  301
-/ar-article-art08  /ar-depistage-cancer-sein-casablanca.html  301!
-/ar-article-art08.html  /ar-depistage-cancer-sein-casablanca.html  301
-/ar-article-art09  /ar-depistage-cancer-sein-casablanca.html  301!
-/ar-article-art09.html  /ar-depistage-cancer-sein-casablanca.html  301
-/ar-article-art10  /ar-radiotherapie-apres-chirurgie-casablanca.html  301!
-/ar-article-art10.html  /ar-radiotherapie-apres-chirurgie-casablanca.html  301
-/ar-article-art11  /ar-radiotherapie-deroulement-seance-casablanca.html  301!
-/ar-article-art11.html  /ar-radiotherapie-deroulement-seance-casablanca.html  301
-/ar-article-art12  /ar-effets-secondaires-radiotherapie-casablanca.html  301!
-/ar-article-art12.html  /ar-effets-secondaires-radiotherapie-casablanca.html  301
-/ar-article-art13  /ar-radiotherapie-stereotaxique-sbrt-casablanca.html  301!
-/ar-article-art13.html  /ar-radiotherapie-stereotaxique-sbrt-casablanca.html  301
-/ar-article-art14  /ar-cancer-prostate-symptomes-casablanca.html  301!
-/ar-article-art14.html  /ar-cancer-prostate-symptomes-casablanca.html  301
-/ar-article-art15  /ar-radiotherapie-vs-chimiotherapie-casablanca.html  301!
-/ar-article-art15.html  /ar-radiotherapie-vs-chimiotherapie-casablanca.html  301
-/ar-article-art16  /ar-quand-consulter-oncologue-casablanca.html  301!
-/ar-article-art16.html  /ar-quand-consulter-oncologue-casablanca.html  301
-/ar-article-art17  /ar-radiotherapie-ou-se-faire-traiter-casablanca.html  301!
-/ar-article-art17.html  /ar-radiotherapie-ou-se-faire-traiter-casablanca.html  301
-/ar-article-art18  /ar-fatigue-radiotherapie-conseils-casablanca.html  301!
-/ar-article-art18.html  /ar-fatigue-radiotherapie-conseils-casablanca.html  301
-/ar-article-art19  /ar-radiotherapie-alimentation-casablanca.html  301!
-/ar-article-art19.html  /ar-radiotherapie-alimentation-casablanca.html  301
-/ar-article-art20  /ar-travailler-pendant-radiotherapie-casablanca.html  301!
-/ar-article-art20.html  /ar-travailler-pendant-radiotherapie-casablanca.html  301
-/ar-article-art21  /ar-radiotherapie-prix-maroc-casablanca.html  301!
-/ar-article-art21.html  /ar-radiotherapie-prix-maroc-casablanca.html  301
+# -----------------------------------------------------------------------------
+# B) Anciens slugs courts FR → nouveaux slugs longs
+# -----------------------------------------------------------------------------
+/cancer-sein                                      /cancer-sein-casablanca                          301
+/cancer-uro                                       /cancers-urologiques-casablanca                  301
+/cancer-digestif                                  /cancers-digestifs-casablanca                    301
+/cancer-gyneco                                    /cancers-gynecologiques-casablanca               301
+/cancer-orl                                       /cancers-orl-casablanca                          301
+/cancer-neuro                                     /tumeurs-cerebrales-casablanca                   301
+/cancer-meta                                      /metastases-casablanca                           301
+/cancer-prev                                      /prevention-cancer-casablanca                    301
+/cancer-poumon                                    /cancer-poumon-casablanca                        301
+/traitement-radio-ext                             /radiotherapie-externe-casablanca                301
+/traitement-igrt                                  /radiotherapie-igrt-casablanca                   301
+/traitement-ciblee                                /therapies-ciblees-casablanca                    301
+/traitement-curie                                 /curietherapie-casablanca                        301
+/traitement-chimio                                /chimiotherapie-casablanca                       301
+/traitement-immuno                                /immunotherapie-casablanca                       301
+/traitement-hormono                               /hormonotherapie-casablanca                      301
+/hormonotherapie                                  /hormonotherapie-casablanca                      301
+/traitement-sbrt                                  /radiotherapie-stereotaxique-sbrt-casablanca     301
+/sbrt-radiotherapie-stereotaxique-casablanca      /radiotherapie-stereotaxique-sbrt-casablanca     301
 
-# === SBRT duplicate consolidation (canonical: radiotherapie-stereotaxique-sbrt-*) ===
-/sbrt-radiotherapie-stereotaxique-casablanca.html  /radiotherapie-stereotaxique-sbrt-casablanca.html  301!
-/ar-sbrt-radiotherapie-stereotaxique-casablanca.html  /ar-radiotherapie-stereotaxique-sbrt-casablanca.html  301!
+# Variantes legacy avec extension .html (mêmes cibles, sans .html)
+/cancer-sein.html                                 /cancer-sein-casablanca                          301
+/cancer-uro.html                                  /cancers-urologiques-casablanca                  301
+/cancer-digestif.html                             /cancers-digestifs-casablanca                    301
+/cancer-gyneco.html                               /cancers-gynecologiques-casablanca               301
+/cancer-orl.html                                  /cancers-orl-casablanca                          301
+/cancer-neuro.html                                /tumeurs-cerebrales-casablanca                   301
+/cancer-meta.html                                 /metastases-casablanca                           301
+/cancer-prev.html                                 /prevention-cancer-casablanca                    301
+/cancer-poumon.html                               /cancer-poumon-casablanca                        301
+/traitement-radio-ext.html                        /radiotherapie-externe-casablanca                301
+/traitement-igrt.html                             /radiotherapie-igrt-casablanca                   301
+/traitement-ciblee.html                           /therapies-ciblees-casablanca                    301
+/traitement-curie.html                            /curietherapie-casablanca                        301
+/traitement-chimio.html                           /chimiotherapie-casablanca                       301
+/traitement-immuno.html                           /immunotherapie-casablanca                       301
+/traitement-hormono.html                          /hormonotherapie-casablanca                      301
+/hormonotherapie.html                             /hormonotherapie-casablanca                      301
+/traitement-sbrt.html                             /radiotherapie-stereotaxique-sbrt-casablanca     301
+/sbrt-radiotherapie-stereotaxique-casablanca.html /radiotherapie-stereotaxique-sbrt-casablanca     301!
 
-# Action A.1 — Anti-cannibalisation cancer du sein : fusion vers la page Dépistage
-/cancer-sein-traitement-casablanca.html  /depistage-cancer-sein-casablanca.html  301!
-/cancer-sein-traitement-casablanca         /depistage-cancer-sein-casablanca.html  301!
-/ar-cancer-sein-traitement-casablanca.html  /ar-depistage-cancer-sein-casablanca.html  301!
-/ar-cancer-sein-traitement-casablanca       /ar-depistage-cancer-sein-casablanca.html  301!
+# -----------------------------------------------------------------------------
+# C) Anciens slugs courts AR → nouveaux slugs longs
+# -----------------------------------------------------------------------------
+/ar-cancer-sein                                   /ar/cancer-sein-casablanca                       301
+/ar-cancer-uro                                    /ar/cancers-urologiques-casablanca               301
+/ar-cancer-digestif                               /ar/cancers-digestifs-casablanca                 301
+/ar-cancer-gyneco                                 /ar/cancers-gynecologiques-casablanca            301
+/ar-cancer-orl                                    /ar/cancers-orl-casablanca                       301
+/ar-cancer-neuro                                  /ar/tumeurs-cerebrales-casablanca                301
+/ar-cancer-meta                                   /ar/metastases-casablanca                        301
+/ar-cancer-prev                                   /ar/prevention-cancer-casablanca                 301
+/ar-cancer-poumon                                 /ar/cancer-poumon-casablanca                     301
+/ar-traitement-radio-ext                          /ar/radiotherapie-externe-casablanca             301
+/ar-traitement-igrt                               /ar/radiotherapie-igrt-casablanca                301
+/ar-traitement-ciblee                             /ar/therapies-ciblees-casablanca                 301
+/ar-traitement-curie                              /ar/curietherapie-casablanca                     301
+/ar-traitement-chimio                             /ar/chimiotherapie-casablanca                    301
+/ar-traitement-immuno                             /ar/immunotherapie-casablanca                    301
+/ar-traitement-hormono                            /ar/hormonotherapie-casablanca                   301
+/ar-hormonotherapie                               /ar/hormonotherapie-casablanca                   301
+/ar-traitement-sbrt                               /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
+/ar-sbrt-radiotherapie-stereotaxique-casablanca   /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
 
-# Fallback for unmatched routes — return real 404 (no Soft-404)
-/*  /404.html  404
+# Variantes legacy AR avec extension .html
+/ar-cancer-sein.html                              /ar/cancer-sein-casablanca                       301
+/ar-cancer-uro.html                               /ar/cancers-urologiques-casablanca               301
+/ar-cancer-digestif.html                          /ar/cancers-digestifs-casablanca                 301
+/ar-cancer-gyneco.html                            /ar/cancers-gynecologiques-casablanca            301
+/ar-cancer-orl.html                               /ar/cancers-orl-casablanca                       301
+/ar-cancer-neuro.html                             /ar/tumeurs-cerebrales-casablanca                301
+/ar-cancer-meta.html                              /ar/metastases-casablanca                        301
+/ar-cancer-prev.html                              /ar/prevention-cancer-casablanca                 301
+/ar-cancer-poumon.html                            /ar/cancer-poumon-casablanca                     301
+/ar-traitement-radio-ext.html                     /ar/radiotherapie-externe-casablanca             301
+/ar-traitement-igrt.html                          /ar/radiotherapie-igrt-casablanca                301
+/ar-traitement-ciblee.html                        /ar/therapies-ciblees-casablanca                 301
+/ar-traitement-curie.html                         /ar/curietherapie-casablanca                     301
+/ar-traitement-chimio.html                        /ar/chimiotherapie-casablanca                    301
+/ar-traitement-immuno.html                        /ar/immunotherapie-casablanca                    301
+/ar-traitement-hormono.html                       /ar/hormonotherapie-casablanca                   301
+/ar-hormonotherapie.html                          /ar/hormonotherapie-casablanca                   301
+/ar-traitement-sbrt.html                          /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
+/ar-sbrt-radiotherapie-stereotaxique-casablanca.html /ar/radiotherapie-stereotaxique-sbrt-casablanca 301!
+
+# -----------------------------------------------------------------------------
+# Mappings article-artXX → slugs longs (FR)
+# -----------------------------------------------------------------------------
+/article-art01                                    /symptomes-cancer-poumon-casablanca              301!
+/article-art01.html                               /symptomes-cancer-poumon-casablanca              301
+/article-art02                                    /toux-persistante-cancer-casablanca              301!
+/article-art02.html                               /toux-persistante-cancer-casablanca              301
+/article-art03                                    /douleur-thoracique-oncologue-casablanca         301!
+/article-art03.html                               /douleur-thoracique-oncologue-casablanca         301
+/article-art04                                    /essoufflement-fatigue-cancer-casablanca         301!
+/article-art04.html                               /essoufflement-fatigue-cancer-casablanca         301
+/article-art05                                    /perte-poids-cancer-casablanca                   301!
+/article-art05.html                               /perte-poids-cancer-casablanca                   301
+/article-art06                                    /ganglion-gonfle-cancer-casablanca               301!
+/article-art06.html                               /ganglion-gonfle-cancer-casablanca               301
+/article-art07                                    /symptomes-cancer-sein-casablanca                301!
+/article-art07.html                               /symptomes-cancer-sein-casablanca                301
+/article-art08                                    /depistage-cancer-sein-casablanca                301!
+/article-art08.html                               /depistage-cancer-sein-casablanca                301
+/article-art09                                    /depistage-cancer-sein-casablanca                301!
+/article-art09.html                               /depistage-cancer-sein-casablanca                301
+/article-art10                                    /radiotherapie-apres-chirurgie-casablanca        301!
+/article-art10.html                               /radiotherapie-apres-chirurgie-casablanca        301
+/article-art11                                    /radiotherapie-deroulement-seance-casablanca     301!
+/article-art11.html                               /radiotherapie-deroulement-seance-casablanca     301
+/article-art12                                    /effets-secondaires-radiotherapie-casablanca     301!
+/article-art12.html                               /effets-secondaires-radiotherapie-casablanca     301
+/article-art13                                    /radiotherapie-stereotaxique-sbrt-casablanca     301!
+/article-art13.html                               /radiotherapie-stereotaxique-sbrt-casablanca     301
+/article-art14                                    /cancer-prostate-symptomes-casablanca            301!
+/article-art14.html                               /cancer-prostate-symptomes-casablanca            301
+/article-art15                                    /radiotherapie-vs-chimiotherapie-casablanca      301!
+/article-art15.html                               /radiotherapie-vs-chimiotherapie-casablanca      301
+/article-art16                                    /quand-consulter-oncologue-casablanca            301!
+/article-art16.html                               /quand-consulter-oncologue-casablanca            301
+/article-art17                                    /radiotherapie-ou-se-faire-traiter-casablanca    301!
+/article-art17.html                               /radiotherapie-ou-se-faire-traiter-casablanca    301
+/article-art18                                    /fatigue-radiotherapie-conseils-casablanca       301!
+/article-art18.html                               /fatigue-radiotherapie-conseils-casablanca       301
+/article-art19                                    /radiotherapie-alimentation-casablanca           301!
+/article-art19.html                               /radiotherapie-alimentation-casablanca           301
+/article-art20                                    /travailler-pendant-radiotherapie-casablanca     301!
+/article-art20.html                               /travailler-pendant-radiotherapie-casablanca     301
+/article-art21                                    /radiotherapie-prix-maroc-casablanca             301!
+/article-art21.html                               /radiotherapie-prix-maroc-casablanca             301
+
+# -----------------------------------------------------------------------------
+# Mappings article-artXX → slugs longs (AR)
+# -----------------------------------------------------------------------------
+/ar-article-art01                                 /ar/symptomes-cancer-poumon-casablanca           301!
+/ar-article-art01.html                            /ar/symptomes-cancer-poumon-casablanca           301
+/ar-article-art02                                 /ar/toux-persistante-cancer-casablanca           301!
+/ar-article-art02.html                            /ar/toux-persistante-cancer-casablanca           301
+/ar-article-art03                                 /ar/douleur-thoracique-oncologue-casablanca      301!
+/ar-article-art03.html                            /ar/douleur-thoracique-oncologue-casablanca      301
+/ar-article-art04                                 /ar/essoufflement-fatigue-cancer-casablanca      301!
+/ar-article-art04.html                            /ar/essoufflement-fatigue-cancer-casablanca      301
+/ar-article-art05                                 /ar/perte-poids-cancer-casablanca                301!
+/ar-article-art05.html                            /ar/perte-poids-cancer-casablanca                301
+/ar-article-art06                                 /ar/ganglion-gonfle-cancer-casablanca            301!
+/ar-article-art06.html                            /ar/ganglion-gonfle-cancer-casablanca            301
+/ar-article-art07                                 /ar/symptomes-cancer-sein-casablanca             301!
+/ar-article-art07.html                            /ar/symptomes-cancer-sein-casablanca             301
+/ar-article-art08                                 /ar/depistage-cancer-sein-casablanca             301!
+/ar-article-art08.html                            /ar/depistage-cancer-sein-casablanca             301
+/ar-article-art09                                 /ar/depistage-cancer-sein-casablanca             301!
+/ar-article-art09.html                            /ar/depistage-cancer-sein-casablanca             301
+/ar-article-art10                                 /ar/radiotherapie-apres-chirurgie-casablanca     301!
+/ar-article-art10.html                            /ar/radiotherapie-apres-chirurgie-casablanca     301
+/ar-article-art11                                 /ar/radiotherapie-deroulement-seance-casablanca  301!
+/ar-article-art11.html                            /ar/radiotherapie-deroulement-seance-casablanca  301
+/ar-article-art12                                 /ar/effets-secondaires-radiotherapie-casablanca  301!
+/ar-article-art12.html                            /ar/effets-secondaires-radiotherapie-casablanca  301
+/ar-article-art13                                 /ar/radiotherapie-stereotaxique-sbrt-casablanca  301!
+/ar-article-art13.html                            /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
+/ar-article-art14                                 /ar/cancer-prostate-symptomes-casablanca         301!
+/ar-article-art14.html                            /ar/cancer-prostate-symptomes-casablanca         301
+/ar-article-art15                                 /ar/radiotherapie-vs-chimiotherapie-casablanca   301!
+/ar-article-art15.html                            /ar/radiotherapie-vs-chimiotherapie-casablanca   301
+/ar-article-art16                                 /ar/quand-consulter-oncologue-casablanca         301!
+/ar-article-art16.html                            /ar/quand-consulter-oncologue-casablanca         301
+/ar-article-art17                                 /ar/radiotherapie-ou-se-faire-traiter-casablanca 301!
+/ar-article-art17.html                            /ar/radiotherapie-ou-se-faire-traiter-casablanca 301
+/ar-article-art18                                 /ar/fatigue-radiotherapie-conseils-casablanca    301!
+/ar-article-art18.html                            /ar/fatigue-radiotherapie-conseils-casablanca    301
+/ar-article-art19                                 /ar/radiotherapie-alimentation-casablanca        301!
+/ar-article-art19.html                            /ar/radiotherapie-alimentation-casablanca        301
+/ar-article-art20                                 /ar/travailler-pendant-radiotherapie-casablanca  301!
+/ar-article-art20.html                            /ar/travailler-pendant-radiotherapie-casablanca  301
+/ar-article-art21                                 /ar/radiotherapie-prix-maroc-casablanca          301!
+/ar-article-art21.html                            /ar/radiotherapie-prix-maroc-casablanca          301
+
+# -----------------------------------------------------------------------------
+# Anti-cannibalisation cancer du sein — fusion vers la page Dépistage
+# -----------------------------------------------------------------------------
+/cancer-sein-traitement-casablanca                /depistage-cancer-sein-casablanca                301!
+/cancer-sein-traitement-casablanca.html           /depistage-cancer-sein-casablanca                301!
+/ar-cancer-sein-traitement-casablanca             /ar/depistage-cancer-sein-casablanca             301!
+/ar-cancer-sein-traitement-casablanca.html        /ar/depistage-cancer-sein-casablanca             301!
+
+# -----------------------------------------------------------------------------
+# CATCH-ALL AR : toute /ar-xxx non explicitement listée ci-dessus → /ar/xxx
+# DOIT rester APRÈS les aliases courts (sinon ils sont court-circuités).
+# Target extensionless pour éviter chaîne /ar-X.html → /ar/X.html → /ar/X.
+# -----------------------------------------------------------------------------
+/ar-*.html                                        /ar/:splat                                       301!
+/ar-*                                             /ar/:splat                                       301!
+
+# -----------------------------------------------------------------------------
+# Règle globale : strip .html partout (catchall, après les règles spécifiques)
+# -----------------------------------------------------------------------------
+/*.html                                           /:splat                                          301!
+
+# -----------------------------------------------------------------------------
+# Fallback 404 — toujours en dernier
+# -----------------------------------------------------------------------------
+/*                                                /404.html                                        404

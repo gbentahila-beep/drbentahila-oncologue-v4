@@ -1,0 +1,37 @@
+"""Dict cancer rein. Ordre composé→simple."""
+
+DICT = [
+    # Composés
+    ("carcinome à cellules claires", "سرطان بخلايا صافية"),
+    ("Carcinome à cellules claires", "سرطان بخلايا صافية"),
+    ("néphrectomie partielle", "الاستئصال الجزئي للكلية"),
+    ("néphrectomie totale", "الاستئصال الكلي للكلية"),
+    ("Ablation percutanée", "الاستئصال عبر الجلد"),
+    ("ablation percutanée", "الاستئصال عبر الجلد"),
+    ("carcinome papillaire", "سرطان حليمي"),
+    ("carcinome chromophobe", "سرطان لوني"),
+    ("veine rénale", "الوريد الكلوي"),
+    ("veine cave", "الوريد الأجوف"),
+    # Simples
+    ("néphrectomie", "استئصال الكلية"),
+    ("ablation", "الاستئصال"),
+    ("radiofréquence", "التردد الراديوي"),
+    ("cryothérapie", "العلاج بالتبريد"),
+    ("Cryothérapie", "العلاج بالتبريد"),
+    ("biopsie", "خزعة"),
+    ("Biopsie", "خزعة"),
+    ("coelioscopie", "بالمنظار"),
+    ("Coelioscopie", "بالمنظار"),
+    ("triphasique", "ثلاثي الأطوار"),
+    ("percutanée", "عبر الجلد"),
+    ("partielle", "جزئية"),
+    ("totale", "كلية"),
+    ("papillaire", "حليمي"),
+    ("chromophobe", "لوني"),
+    ("médullaire", "نخاعي"),
+    ("collecteur", "جامع"),
+    ("rénale", "الكلوي"),
+    ("créatinine", "الكرياتينين"),
+    ("cave", "الأجوف"),
+    ("veine", "الوريد"),
+]
