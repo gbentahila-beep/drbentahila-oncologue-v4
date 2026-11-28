@@ -86,4 +86,6 @@ CONTENT = page_a(
         FAQ_ALD(NOM),
     ],
     coordination="votre gynécologue, votre chirurgien et les autres médecins qui vous suivent",
+    description="Cancer de l'endomètre à Casablanca : signes d'alerte, examens, chirurgie, curiethérapie et autres "
+                "traitements. Prise en charge AMO, CNSS, CNOPS.",
 )
