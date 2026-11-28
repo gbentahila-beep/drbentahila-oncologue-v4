@@ -55,3 +55,12 @@ FAQ_ALD = lambda nom: ("Comment fonctionne la prise en charge AMO, CNSS ou CNOPS
                        f"{nom[0].upper() + nom[1:]} est reconnu comme affection de longue durée (ALD). Après un accord "
                        "préalable de votre organisme, une grande partie des soins est prise en charge. Le secrétariat "
                        "vous aide à constituer le dossier.")
+
+# Tumeurs le plus souvent bénignes : pas d'affirmation automatique d'ALD
+ALD_BENIN = ("<li><strong>Prise en charge :</strong> les consultations, examens et traitements sont pris en charge par "
+             "l'AMO, la CNSS, la CNOPS et la plupart des mutuelles, selon votre couverture et après accord préalable "
+             "pour les traitements. Le secrétariat vous aide à préparer le dossier.</li>")
+FAQ_BENIN = ("Comment fonctionne la prise en charge AMO, CNSS ou CNOPS ?",
+             "Les consultations, examens et traitements sont pris en charge selon votre couverture. Une demande d'accord "
+             "préalable est faite pour la chirurgie ou la radiothérapie ; le secrétariat vous aide à constituer le "
+             "dossier.")
