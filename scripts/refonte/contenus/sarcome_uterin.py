@@ -87,4 +87,6 @@ CONTENT = page_a(
     apporter="compte-rendu de l'opération et de l'analyse de l'utérus, IRM et scanner sur CD ou clé USB, derniers "
              "bilans sanguins",
     cta_titre="On vient de vous annoncer un sarcome utérin ?",
+    description="Sarcome utérin à Casablanca : comprendre ce diagnostic souvent fait après l'opération, les examens et "
+                "les traitements. Prise en charge AMO, CNSS, CNOPS.",
 )
