@@ -208,3 +208,6 @@ def build(c):
 if __name__ == "__main__":
     for p in sys.argv[1:]:
         build(load(p))
+    import subprocess
+    import os
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "verifier_liens.py")])
