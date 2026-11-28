@@ -109,8 +109,8 @@ CONTENT = {
                  "<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Pendant la "
                  "radiothérapie, elle surveille votre poids et votre état général, traite les effets digestifs et vous "
                  "oriente vers une diététicienne si besoin.</p>"
-                 "<p>Consultations à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
-                 "Général de Casablanca (Sidi Bernoussi).</p>"),
+                 "<p>Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à "
+                 "l'Hôpital Général de Casablanca (Sidi Bernoussi).</p>"),
             ],
         },
     ],

@@ -131,7 +131,7 @@ CONTENT = {
                  "dossier, vous explique les options de traitement avec des mots simples et coordonne votre parcours avec "
                  "les autres médecins qui vous suivent (chirurgien, gynécologue, médecin traitant).</p>"
                  "<ul>"
-                 "<li><strong>Lieux de consultation :</strong> Hôpital Universitaire International Cheikh Khalifa "
+                 "<li><strong>Lieux de consultation et de traitement :</strong> Hôpital Universitaire International Cheikh Khalifa "
                  "(Casablanca) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>"
                  "<li><strong>Prise en charge :</strong> en tant qu'affection de longue durée (ALD), le cancer du sein est "
                  "couvert par l'AMO, la CNSS, la CNOPS et la plupart des mutuelles, après accord préalable. Le secrétariat "

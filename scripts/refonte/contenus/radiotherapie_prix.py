@@ -101,8 +101,8 @@ CONTENT = {
                  "<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Elle étudie votre "
                  "dossier, vous propose la technique adaptée, rédige le rapport médical nécessaire à l'accord préalable "
                  "et vous informe clairement sur la prise en charge. Son secrétariat vous aide dans les démarches.</p>"
-                 "<p>Consultations à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
-                 "Général de Casablanca (Sidi Bernoussi).</p>"),
+                 "<p>Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à "
+                 "l'Hôpital Général de Casablanca (Sidi Bernoussi).</p>"),
             ],
         },
     ],

@@ -94,8 +94,8 @@ CONTENT = {
                  "<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Si un cancer du "
                  "poumon est suspecté, elle peut vous aider à organiser le bilan, en lien avec votre pneumologue, puis "
                  "assurer le traitement si le diagnostic est confirmé.</p>"
-                 "<p>Consultations à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
-                 "Général de Casablanca (Sidi Bernoussi). Prise en charge par l'AMO, la CNSS, la CNOPS et "
+                 "<p>Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à "
+                 "l'Hôpital Général de Casablanca (Sidi Bernoussi). Prise en charge par l'AMO, la CNSS, la CNOPS et "
                  "la plupart des mutuelles.</p>"),
             ],
         },

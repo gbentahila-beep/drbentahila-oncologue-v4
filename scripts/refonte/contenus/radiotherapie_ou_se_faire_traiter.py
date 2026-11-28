@@ -80,13 +80,13 @@ CONTENT = {
                 ("medecin",
                  "<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute. Elle prend en charge les "
                  "traitements médicaux du cancer (chimiothérapie, immunothérapie, thérapie ciblée, hormonothérapie) et "
-                 "la radiothérapie, ce qui permet un suivi coordonné de l'ensemble du parcours. Elle reçoit dans deux "
+                 "la radiothérapie, ce qui permet un suivi coordonné de l'ensemble du parcours. Elle consulte et traite dans deux "
                  "établissements :</p>"
                  "<ul>"
                  "<li><strong>Hôpital Universitaire International Cheikh Khalifa Ibn Zaid</strong> (Hay Hassani, "
-                 "Casablanca) : département d'oncologie et de radiothérapie.</li>"
+                 "Casablanca) : oncologie et radiothérapie.</li>"
                  "<li><strong>Hôpital Général de Casablanca</strong> (Sidi Bernoussi) : clinique pluridisciplinaire, "
-                 "consultations d'oncologie et suivi.</li>"
+                 "oncologie et radiothérapie.</li>"
                  "</ul>"
                  "<p>Le choix entre les deux dépend surtout de votre lieu de résidence et du calendrier. Prise en "
                  "charge par l'AMO, la CNSS, la CNOPS et la plupart des mutuelles.</p>"),

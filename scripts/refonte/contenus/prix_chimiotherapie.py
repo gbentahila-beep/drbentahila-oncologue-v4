@@ -113,8 +113,8 @@ CONTENT = {
                  "traitement, elle rédige les rapports médicaux nécessaires aux dossiers ALD, d'accord préalable et "
                  "ANAM, et vous informe clairement sur la prise en charge. Son secrétariat suit les démarches au "
                  "quotidien.</p>"
-                 "<p>Consultations à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
-                 "Général de Casablanca (Sidi Bernoussi).</p>"),
+                 "<p>Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à "
+                 "l'Hôpital Général de Casablanca (Sidi Bernoussi).</p>"),
             ],
         },
     ],

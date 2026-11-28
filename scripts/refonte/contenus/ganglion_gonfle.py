@@ -88,8 +88,8 @@ CONTENT = {
                  "<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Face à un "
                  "ganglion suspect, elle peut aider à organiser le bilan, puis prendre en charge le traitement si un "
                  "cancer est confirmé, en lien avec les autres spécialistes concernés (hématologue, ORL…).</p>"
-                 "<p>Consultations à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
-                 "Général de Casablanca (Sidi Bernoussi). Prise en charge par l'AMO, la CNSS, la CNOPS et la plupart "
+                 "<p>Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à "
+                 "l'Hôpital Général de Casablanca (Sidi Bernoussi). Prise en charge par l'AMO, la CNSS, la CNOPS et la plupart "
                  "des mutuelles.</p>"),
             ],
         },

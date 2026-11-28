@@ -121,7 +121,7 @@ CONTENT = {
                  "autres médecins qui vous suivent. Lorsque chimiothérapie et radiothérapie sont associées, elle organise "
                  "les deux traitements ensemble.</p>"
                  "<ul>"
-                 "<li><strong>Lieux de consultation :</strong> Hôpital Universitaire International Cheikh Khalifa "
+                 "<li><strong>Lieux de consultation et de traitement :</strong> Hôpital Universitaire International Cheikh Khalifa "
                  "(Casablanca) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>"
                  "<li><strong>Prise en charge :</strong> le cancer est reconnu comme affection de longue durée (ALD). "
                  "L'AMO, la CNSS, la CNOPS et la plupart des mutuelles couvrent une grande partie des soins, après accord "

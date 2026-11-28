@@ -22,8 +22,14 @@ STD_CTA = (
     '<div style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem;">{titre}</div>'
     '<div style="font-size:.92rem;opacity:.92;">{texte}</div></div>'
     '<a href="contact" style="background:#fff;color:#002b5c;font-weight:700;padding:.7rem 1.3rem;'
-    'border-radius:6px;text-decoration:none;white-space:nowrap;">Prendre rendez-vous →</a></div>'
+    'border-radius:6px;text-decoration:none;white-space:nowrap;">{bouton}</a></div>'
 )
+LIBELLES = {
+    "fr": {"bouton": "Prendre rendez-vous →", "faq": "Questions fréquentes", "sources": "Sources",
+           "voir_sources": "Voir les sources scientifiques", "contact": "contact"},
+    "ar": {"bouton": "احجز موعدًا ←", "faq": "أسئلة شائعة", "sources": "المراجع",
+           "voir_sources": "عرض المراجع العلمية", "contact": "/contact"},
+}
 
 
 def load(path):
@@ -126,6 +132,7 @@ def replace_faq_jsonld(s, faq, page_url):
 
 def build(c):
     f = c["fichier"]
+    L = LIBELLES[c.get("langue", "fr")]
     s = open(f, encoding="utf-8").read()
 
     body_start = s.index("<div class=pg-body>")
@@ -158,20 +165,20 @@ def build(c):
             elif kind == "acc":
                 parts.append(acc_html(val))
             elif kind == "cta":
-                parts.append(STD_CTA.format(**val))
+                parts.append(STD_CTA.format(bouton=L["bouton"], **val).replace('href="contact"', f'href="{L["contact"]}"'))
             elif kind == "medecin":
                 parts.append('<div class="oncologue-block">' + val + card + "</div>")
             elif kind == "avis":
                 parts.append(reviews + reviews_js)
             else:
                 raise SystemExit(f"bloc inconnu : {kind}")
-    parts.append(f'<h2 id="faq">{c.get("faq_titre", "Questions fréquentes")}</h2>')
+    parts.append(f'<h2 id="faq">{c.get("faq_titre", L["faq"])}</h2>')
     parts.append(faq_html(c["faq"]))
     if lexique:
         parts.append(lexique)
     if c.get("sources"):
-        parts.append('<h2 id="sources">Sources</h2><details class="acc-block"><summary>Voir les sources '
-                     'scientifiques</summary><div class="acc-block-body"><ul>' +
+        parts.append(f'<h2 id="sources">{L["sources"]}</h2><details class="acc-block"><summary>{L["voir_sources"]}'
+                     '</summary><div class="acc-block-body"><ul>' +
                      "".join(f"<li>{x}</li>" for x in c["sources"]) + "</ul></div></details>")
     new_body = "".join(parts)
 
