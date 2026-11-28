@@ -130,7 +130,7 @@ def build(c):
 
     body_start = s.index("<div class=pg-body>")
     # fin du corps éditorial = début du bloc sources (conservé)
-    m_src = re.search(r'<h2 id="sources"', s)
+    m_src = re.search(c.get("fin", r'<h2 id="sources"'), s)
     if not m_src:
         raise SystemExit("section sources introuvable")
     tail = s[m_src.start():]
@@ -142,9 +142,12 @@ def build(c):
     lexique = grab(s, r'<section id="lexique"', r"(?<=</section>)", required=False)
 
     parts = ['<div class=pg-body><div style="margin:1.2rem 0 1rem 0;">']
-    parts.append(f'<h2 id="essentiel" style="margin-top:0;">{c["essentiel_titre"]}</h2>')
-    parts.append('<div class="cp-intro"><ul style="margin:0;padding-left:1.1rem;">' +
-                 "".join(f"<li>{x}</li>" for x in c["essentiel"]) + "</ul></div></div>")
+    if "reponse" in c:  # modèle C : réponse directe en 2-3 phrases
+        parts.append('<div class="cp-intro" style="font-size:1rem;">' + c["reponse"] + "</div>")
+    else:
+        parts.append(f'<h2 id="essentiel" style="margin-top:0;">{c["essentiel_titre"]}</h2>')
+        parts.append('<div class="cp-intro"><ul style="margin:0;padding-left:1.1rem;">' +
+                     "".join(f"<li>{x}</li>" for x in c["essentiel"]) + "</ul></div>")
     for sec in c["sections"]:
         parts.append(f'<h2 id="{sec["id"]}">{sec["titre"]}</h2>')
         for kind, val in sec["blocs"]:
@@ -166,7 +169,21 @@ def build(c):
     parts.append(faq_html(c["faq"]))
     if lexique:
         parts.append(lexique)
+    if c.get("sources"):
+        parts.append('<h2 id="sources">Sources</h2><details class="acc-block"><summary>Voir les sources '
+                     'scientifiques</summary><div class="acc-block-body"><ul>' +
+                     "".join(f"<li>{x}</li>" for x in c["sources"]) + "</ul></div></details>")
     new_body = "".join(parts)
+
+    # Conserver l'équilibre des <div> d'origine : certaines pages ferment le
+    # conteneur du corps dans la partie conservée (sources / pied de page).
+    def net(t):
+        return len(re.findall(r"<div\b", t)) - t.count("</div>")
+    old_net = net(s[body_start:m_src.start()])
+    extra = net(new_body) - old_net
+    if extra < 0:
+        raise SystemExit(f"équilibre des balises impossible à conserver ({extra})")
+    new_body += "</div>" * extra
 
     s = s[:body_start] + new_body + tail
 

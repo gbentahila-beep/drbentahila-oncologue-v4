@@ -261,11 +261,23 @@ Accueil, À propos, Contact, FAQ, pages légales : refonte au cas par cas (voir 
 
 ---
 
-## 7. Questions à trancher avec la Dr Bentahila avant de commencer
+## 7. Décisions prises (28/11/2026)
 
-1. **Cas cliniques anonymisés** : les garder (un seul, court), ou les retirer ?
-2. **Noms de protocoles et de molécules** (FOLFOX, pembrolizumab…) : les remettre entre parenthèses pour la précision, ou rester au terme générique ?
-3. **Prix** : les pages « prix » donnent-elles des fourchettes chiffrées, ou seulement les mécanismes de prise en charge ?
-4. **Pages en doublon partiel** (signalées dans le tableau) : accepte-t-elle qu'on en fusionne certaines si Search Console montre qu'elles ne reçoivent pas de visites ?
-5. **Numéro d'inscription à l'Ordre des médecins** : à afficher sur la page « À propos » ? C'est un signal de confiance fort pour Google.
-6. **Accès Google Search Console** : nécessaire pour la mesure avant / après.
+| Sujet | Décision |
+|---|---|
+| Cas cliniques anonymisés | **Retirés** de toutes les pages (fait) |
+| RCP / concertation / décision collégiale | **Toutes les références retirées** (fait) |
+| Noms de molécules et protocoles | **Rester générique** : chimiothérapie, immunothérapie, thérapie ciblée, hormonothérapie. Le site sert à s'informer, pas à choisir son traitement (noms de molécules retirés ; reste à simplifier dans les réécritures les cibles techniques type anti-EGFR, PARP…) |
+| Prix | **Prise en charge uniquement** (aucun montant n'était affiché, rien à retirer) |
+| Fusion de pages | **Acceptée si elle améliore le SEO**, à décider avec les données Search Console |
+| Numéro d'inscription à l'Ordre | **Ne pas l'afficher** |
+| Search Console | Accès en cours de mise en place |
+
+## 8. Avancement (branche `claude/refonte-contenu`)
+
+- [x] Vague 0 : arabe retiré (301 vers FR), sauvegardes publiées supprimées, cas cliniques et RCP retirés, molécules génériques
+- [x] Vague 1 : 4 pilotes réécrits (Cancer du sein, Chimiothérapie, Toux persistante, Cancers digestifs) — **à valider par la Dr Bentahila**
+- [ ] Vagues 2 à 5 : application des modèles validés aux 97 autres pages
+- [ ] Vague 6 : contrôle Search Console
+
+Outil : `scripts/refonte/build_page.py` + un fichier de contenu par page dans `scripts/refonte/contenus/`.
