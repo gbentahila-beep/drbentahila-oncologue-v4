@@ -100,6 +100,9 @@ CONTENT = {
             ],
         },
     ],
+    "description": "Toux qui dure plus de 3 semaines : est-ce un cancer ? Causes fréquentes, signes d'alerte et examens "
+                   "utiles. Dr Rita Bentahila, oncologue à Casablanca.",
+    "valide_le": ("novembre 2026", "2026-11-28"),
     "faq_titre": "Questions fréquentes sur la toux persistante",
     "faq": [
         ("À partir de quand une toux est-elle persistante ?",

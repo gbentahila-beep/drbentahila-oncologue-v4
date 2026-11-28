@@ -211,6 +211,8 @@ def build(c):
         assert len(c["description"]) <= 160, "description trop longue"
         s = re.sub(r'<meta content="[^"]*" name=description>', f'<meta content="{d}" name=description>', s, count=1)
         s = re.sub(r'<meta name="?description"? content="[^"]*">', f'<meta name="description" content="{d}">', s, count=1)
+        if not re.search(r'<meta[^>]*name="?description"?[ >]', s):
+            s = s.replace("<title>", f'<meta content="{d}" name=description><title>', 1)
         s = re.sub(r'<meta content="[^"]*" (property=og:description|name=twitter:description)>',
                    lambda m: f'<meta content="{d}" {m.group(1)}>', s)
         # description des données structurées de la page (MedicalWebPage / Article)
