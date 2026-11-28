@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Reconstruit le corps d'une page selon les modèles de la refonte (A, B, C).
+
+Usage : python3 scripts/refonte/build_page.py scripts/refonte/contenus/cancer_sein.py
+
+Le fichier de contenu définit un dict CONTENT (voir contenus/cancer_sein.py).
+Ce qui est conservé de la page existante : <head>, en-tête, H1, image, carte
+du médecin, widget d'avis Google, lexique, sources, navigation précédent/suivant,
+pages liées, pied de page. Ce qui est remplacé : le corps éditorial, le sommaire,
+et la FAQ des données structurées (FAQPage), pour qu'elle corresponde au texte visible.
+"""
+import html
+import importlib.util
+import json
+import re
+import sys
+
+STD_CTA = (
+    '<div class="cta-medical" style="background:linear-gradient(135deg,#002b5c 0%,#0080cc 100%);'
+    'color:#fff;padding:1.4rem 1.6rem;border-radius:10px;margin:1.6rem 0;display:flex;flex-wrap:wrap;'
+    'align-items:center;justify-content:space-between;gap:1rem;"><div style="flex:1;min-width:220px;">'
+    '<div style="font-weight:700;font-size:1.05rem;margin-bottom:.3rem;">{titre}</div>'
+    '<div style="font-size:.92rem;opacity:.92;">{texte}</div></div>'
+    '<a href="contact" style="background:#fff;color:#002b5c;font-weight:700;padding:.7rem 1.3rem;'
+    'border-radius:6px;text-decoration:none;white-space:nowrap;">Prendre rendez-vous →</a></div>'
+)
+
+
+def load(path):
+    spec = importlib.util.spec_from_file_location("contenu", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.CONTENT
+
+
+def grab(s, start_pat, end_pat, required=True):
+    """Extrait s[start:end] entre deux motifs (début inclus, fin exclue)."""
+    m = re.search(start_pat, s, re.S)
+    if not m:
+        if required:
+            raise SystemExit(f"motif introuvable : {start_pat}")
+        return ""
+    e = re.search(end_pat, s[m.end():], re.S)
+    end = m.end() + e.start() if e else len(s)
+    return s[m.start():end]
+
+
+def balanced_div(s, start):
+    """Renvoie l'index de fin du <div> (ou <aside>/<section>) ouvert à `start`."""
+    tag = re.match(r"<(\w+)", s[start:]).group(1)
+    depth = 0
+    for m in re.compile(r"<(/?)%s\b[^>]*>" % tag).finditer(s, start):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            return m.end()
+    raise SystemExit("balise non fermée")
+
+
+def block(s, start_pat):
+    m = re.search(start_pat, s)
+    if not m:
+        return ""
+    return s[m.start():balanced_div(s, m.start())]
+
+
+def faq_html(items):
+    out = ['<div class=faq-mini><div class="acc-list">']
+    for i, (q, a) in enumerate(items):
+        op = " open" if i == 0 else ""
+        out.append(f'<details class="acc-it"{op}><summary>{q}</summary><div class="acc-body">{a}</div></details>')
+    out.append("</div></div>")
+    return "".join(out)
+
+
+def acc_html(items):
+    out = ['<div class="acc-list">']
+    for i, (q, a) in enumerate(items):
+        op = " open" if i == 0 else ""
+        out.append(f'<details class="acc-it"{op}><summary>{q}</summary><div class="acc-body">{a}</div></details>')
+    out.append("</div>")
+    return "".join(out)
+
+
+def table_html(head, rows):
+    th = "".join(f"<th>{h}</th>" for h in head)
+    tr = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
+    return (f'<div style="overflow-x:auto;"><table style="font-size:.92rem;"><thead><tr>{th}</tr></thead>'
+            f"<tbody>{tr}</tbody></table></div>")
+
+
+def strip_tags(t):
+    t = re.sub(r"<[^>]+>", "", t)
+    return html.unescape(t).replace(" ", " ")
+
+
+def replace_faq_jsonld(s, faq, page_url):
+    entities = [{"@type": "Question", "name": strip_tags(q),
+                 "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in faq]
+    done = False
+
+    def fix(obj):
+        nonlocal done
+        if isinstance(obj, dict):
+            if obj.get("@type") == "FAQPage":
+                obj["mainEntity"] = entities
+                done = True
+            for v in obj.values():
+                fix(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                fix(v)
+
+    def repl(m):
+        data = json.loads(m.group(2))
+        fix(data)
+        return m.group(1) + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + m.group(3)
+
+    s = re.sub(r"(<script[^>]*ld\+json[^>]*>)(.*?)(</script>)", repl, s, flags=re.S)
+    if not done:  # pas de FAQPage existante : on en ajoute une
+        data = {"@context": "https://schema.org", "@type": "FAQPage", "@id": page_url + "#faq",
+                "mainEntity": entities}
+        s = s.replace("</head>", '<script type="application/ld+json">' +
+                      json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "</script></head>", 1)
+    return s
+
+
+def build(c):
+    f = c["fichier"]
+    s = open(f, encoding="utf-8").read()
+
+    body_start = s.index("<div class=pg-body>")
+    # fin du corps éditorial = début du bloc sources (conservé)
+    m_src = re.search(r'<h2 id="sources"', s)
+    if not m_src:
+        raise SystemExit("section sources introuvable")
+    tail = s[m_src.start():]
+
+    # composants réutilisés
+    card = block(s, r'<aside class="oncologue-card"')
+    reviews = block(s, r'<div class="gr-widget"')
+    reviews_js = grab(s, r'<script data-widget="google-reviews">', r"(?<=</script>)", required=False)
+    lexique = grab(s, r'<section id="lexique"', r"(?<=</section>)", required=False)
+
+    parts = ['<div class=pg-body><div style="margin:1.2rem 0 1rem 0;">']
+    parts.append(f'<h2 id="essentiel" style="margin-top:0;">{c["essentiel_titre"]}</h2>')
+    parts.append('<div class="cp-intro"><ul style="margin:0;padding-left:1.1rem;">' +
+                 "".join(f"<li>{x}</li>" for x in c["essentiel"]) + "</ul></div></div>")
+    for sec in c["sections"]:
+        parts.append(f'<h2 id="{sec["id"]}">{sec["titre"]}</h2>')
+        for kind, val in sec["blocs"]:
+            if kind == "html":
+                parts.append(val)
+            elif kind == "table":
+                parts.append(table_html(*val))
+            elif kind == "acc":
+                parts.append(acc_html(val))
+            elif kind == "cta":
+                parts.append(STD_CTA.format(**val))
+            elif kind == "medecin":
+                parts.append('<div class="oncologue-block">' + val + card + "</div>")
+            elif kind == "avis":
+                parts.append(reviews + reviews_js)
+            else:
+                raise SystemExit(f"bloc inconnu : {kind}")
+    parts.append(f'<h2 id="faq">{c.get("faq_titre", "Questions fréquentes")}</h2>')
+    parts.append(faq_html(c["faq"]))
+    if lexique:
+        parts.append(lexique)
+    new_body = "".join(parts)
+
+    s = s[:body_start] + new_body + tail
+
+    # sommaire
+    toc = "".join(f'<a href="#{i}">{t}</a>' for i, t in c["sommaire"])
+    s = re.sub(r'(<span class="pg-toc-label">Sur cette page</span>).*?(</div></nav>)',
+               lambda m: m.group(1) + toc + m.group(2), s, count=1, flags=re.S)
+
+    canon = re.search(r'<link rel="canonical" href="([^"]+)"', s).group(1)
+    s = replace_faq_jsonld(s, c["faq"], canon)
+
+    for old, new in c.get("remplacements", []):
+        if old not in s:
+            raise SystemExit(f"remplacement introuvable : {old[:60]}")
+        s = s.replace(old, new)
+
+    open(f, "w", encoding="utf-8").write(s)
+    words = len(strip_tags(re.sub(r"<script.*?</script>", "", new_body, flags=re.S)).split())
+    print(f"{f} : corps reconstruit, ~{words} mots, {len(c['faq'])} questions FAQ")
+
+
+if __name__ == "__main__":
+    for p in sys.argv[1:]:
+        build(load(p))
