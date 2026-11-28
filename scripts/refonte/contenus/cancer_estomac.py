@@ -85,6 +85,8 @@ CONTENT = page_a(
         FAQ_ALD(NOM),
     ],
     coordination="votre gastro-entérologue, votre chirurgien digestif et les autres médecins qui vous suivent",
+    description="Cancer de l'estomac à Casablanca : signes, examens, chimiothérapie et chirurgie, alimentation après "
+                "l'opération. Prise en charge AMO, CNSS, CNOPS.",
     apporter="comptes-rendus de gastroscopie, de biopsie et d'opération si elle a eu lieu, scanner sur CD ou clé USB, "
              "derniers bilans sanguins",
 )
