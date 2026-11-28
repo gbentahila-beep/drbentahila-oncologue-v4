@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Vérifie que tous les liens internes (menu compris) pointent vers une page existante."""
 import collections, glob, os, re, sys
-pages = {f[:-5] for f in glob.glob("*.html")}
+pages = {f[:-5] for f in glob.glob("*.html")} | {f[:-5] for f in glob.glob("ar/*.html")}
 assets = set(os.listdir("."))
 bad = collections.defaultdict(set)
-for f in sorted(glob.glob("*.html")):
+for f in sorted(glob.glob("*.html") + glob.glob("ar/*.html")):
     s = open(f, encoding="utf-8").read()
     for h in re.findall(r'href=(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))', s):
         h = next(x for x in h if x is not None and x != "") if any(h) else ""

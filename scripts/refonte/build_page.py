@@ -195,6 +195,19 @@ def build(c):
     canon = re.search(r'<link rel="canonical" href="([^"]+)"', s).group(1)
     s = replace_faq_jsonld(s, c["faq"], canon)
 
+    if c.get("description"):
+        d = c["description"].replace('"', "&quot;")
+        assert len(c["description"]) <= 160, "description trop longue"
+        s = re.sub(r'<meta content="[^"]*" name=description>', f'<meta content="{d}" name=description>', s, count=1)
+        s = re.sub(r'<meta name="?description"? content="[^"]*">', f'<meta name="description" content="{d}">', s, count=1)
+        s = re.sub(r'<meta content="[^"]*" (property=og:description|name=twitter:description)>',
+                   lambda m: f'<meta content="{d}" {m.group(1)}>', s)
+        # description des données structurées de la page (MedicalWebPage / Article)
+    if c.get("titre_page"):
+        t = c["titre_page"]
+        s = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", s, count=1)
+        s = re.sub(r'<meta content="[^"]*" (property=og:title|name=twitter:title)>',
+                   lambda m: f'<meta content="{t}" {m.group(1)}>', s)
     for old, new in c.get("remplacements", []):
         if old not in s:
             raise SystemExit(f"remplacement introuvable : {old[:60]}")
