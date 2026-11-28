@@ -49,7 +49,7 @@ CONTENT = {
                  "chirurgien et votre hépatologue. <a href=\"a-propos-casablanca\">En savoir plus sur son "
                  "parcours →</a></p>"
                  "<p>Consultations à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
-                 "Universitaire International Mohammed VI (Bouskoura). Le cancer est reconnu comme affection de longue "
+                 "Général de Casablanca (Sidi Bernoussi). Le cancer est reconnu comme affection de longue "
                  "durée (ALD) : AMO, CNSS, CNOPS et mutuelles couvrent une grande partie des soins.</p>"),
             ],
         },

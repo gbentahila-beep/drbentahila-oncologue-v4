@@ -122,7 +122,7 @@ CONTENT = {
                  "les deux traitements ensemble.</p>"
                  "<ul>"
                  "<li><strong>Lieux de consultation :</strong> Hôpital Universitaire International Cheikh Khalifa "
-                 "(Casablanca) et Hôpital Universitaire International Mohammed VI (Bouskoura).</li>"
+                 "(Casablanca) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>"
                  "<li><strong>Prise en charge :</strong> le cancer est reconnu comme affection de longue durée (ALD). "
                  "L'AMO, la CNSS, la CNOPS et la plupart des mutuelles couvrent une grande partie des soins, après accord "
                  "préalable. Voir <a href=\"prix-chimiotherapie-casablanca-maroc\">la prise en charge de la "
