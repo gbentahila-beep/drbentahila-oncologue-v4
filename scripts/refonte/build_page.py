@@ -214,6 +214,21 @@ def build(c):
         s = re.sub(r'<meta content="[^"]*" (property=og:description|name=twitter:description)>',
                    lambda m: f'<meta content="{d}" {m.group(1)}>', s)
         # description des données structurées de la page (MedicalWebPage / Article)
+        def sync(m):
+            data = json.loads(m.group(2))
+
+            def w(o):
+                if isinstance(o, dict):
+                    if o.get("@type") in ("MedicalWebPage", "WebPage", "Article", "BlogPosting") and "description" in o:
+                        o["description"] = c["description"]
+                    for v in o.values():
+                        w(v)
+                elif isinstance(o, list):
+                    for v in o:
+                        w(v)
+            w(data)
+            return m.group(1) + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + m.group(3)
+        s = re.sub(r"(<script[^>]*ld\+json[^>]*>)(.*?)(</script>)", sync, s, flags=re.S)
     if c.get("titre_page"):
         t = c["titre_page"]
         s = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", s, count=1)
