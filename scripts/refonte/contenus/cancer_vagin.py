@@ -74,4 +74,6 @@ CONTENT = page_a(
         FAQ_ALD(NOM),
     ],
     coordination="votre gynécologue et les autres médecins qui vous suivent",
+    description="Cancer du vagin à Casablanca : signes, examens et traitements (curiethérapie, radiothérapie, "
+                "chimiothérapie). Prise en charge AMO, CNSS, CNOPS.",
 )
