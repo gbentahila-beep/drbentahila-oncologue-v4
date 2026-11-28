@@ -242,6 +242,8 @@ def build(c):
         s = re.sub(r'"(dateModified|lastReviewed)":"[0-9-]+"', lambda m: f'"{m.group(1)}":"{iso}"', s)
     for old, new in c.get("remplacements", []):
         if old not in s:
+            if new in s:  # déjà appliqué lors d'une reconstruction précédente
+                continue
             raise SystemExit(f"remplacement introuvable : {old[:60]}")
         s = s.replace(old, new)
 

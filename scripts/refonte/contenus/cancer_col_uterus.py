@@ -99,6 +99,8 @@ CONTENT = page_a(
          "cancer existant. Parlez-en à votre médecin pour vos enfants."),
         FAQ_ALD(NOM),
     ],
+    description="Cancer du col de l'utérus à Casablanca : examens, traitements (chirurgie, radiothérapie, "
+                "curiethérapie) et prise en charge AMO, CNSS, CNOPS.",
     coordination="votre gynécologue et les autres médecins qui vous suivent",
     apporter="comptes-rendus de biopsie et d'opération si elle a eu lieu, IRM et TEP-scanner sur CD ou clé USB, "
              "derniers bilans sanguins",
