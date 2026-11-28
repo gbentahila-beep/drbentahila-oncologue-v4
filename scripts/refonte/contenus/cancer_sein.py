@@ -143,6 +143,9 @@ CONTENT = {
             ],
         },
     ],
+    "description": "Cancer du sein à Casablanca : comprendre le diagnostic, les examens et les traitements. "
+                   "Prise en charge AMO, CNSS, CNOPS. Dr Rita Bentahila.",
+    "valide_le": ("novembre 2026", "2026-11-28"),
     "faq_titre": "Questions fréquentes",
     "faq": [
         ("Le cancer du sein est-il toujours grave ?",

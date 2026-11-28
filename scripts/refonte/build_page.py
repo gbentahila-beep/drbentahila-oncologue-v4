@@ -234,6 +234,10 @@ def build(c):
         s = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", s, count=1)
         s = re.sub(r'<meta content="[^"]*" (property=og:title|name=twitter:title)>',
                    lambda m: f'<meta content="{t}" {m.group(1)}>', s)
+    if c.get("valide_le"):  # page relue et validée par la Dr Bentahila : (mois en lettres, date ISO)
+        mois, iso = c["valide_le"]
+        s = re.sub(r"Mis à jour en [a-zéû]+ 20\d\d", f"Mis à jour en {mois}", s)
+        s = re.sub(r'"(dateModified|lastReviewed)":"[0-9-]+"', lambda m: f'"{m.group(1)}":"{iso}"', s)
     for old, new in c.get("remplacements", []):
         if old not in s:
             raise SystemExit(f"remplacement introuvable : {old[:60]}")
