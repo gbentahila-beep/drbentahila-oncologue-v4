@@ -19,6 +19,17 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # === Version arabe SUPPRIMÉE (nov. 2026) ===
 # Toute URL /ar/... est redirigée en 301 vers la page FR équivalente
 # (transfert des liens et de l'ancienneté vers les pages FR).
+# Pages arabes conservées (servies telles quelles, avant la redirection générale /ar/*)
+/ar/radiotherapie-prix-maroc-casablanca            /ar/radiotherapie-prix-maroc-casablanca.html       200
+/ar/radiotherapie-prix-maroc-casablanca.html       /ar/radiotherapie-prix-maroc-casablanca            301!
+/ar/prix-chimiotherapie-casablanca-maroc           /ar/prix-chimiotherapie-casablanca-maroc.html      200
+/ar/prix-chimiotherapie-casablanca-maroc.html      /ar/prix-chimiotherapie-casablanca-maroc           301!
+/ar/ganglion-gonfle-cancer-casablanca              /ar/ganglion-gonfle-cancer-casablanca.html         200
+/ar/ganglion-gonfle-cancer-casablanca.html         /ar/ganglion-gonfle-cancer-casablanca              301!
+/ar/radiotherapie-alimentation-casablanca          /ar/radiotherapie-alimentation-casablanca.html     200
+/ar/radiotherapie-alimentation-casablanca.html     /ar/radiotherapie-alimentation-casablanca          301!
+/ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
+/ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                               /                                                301!
 /ar/                                              /                                                301!
 /ar/index.html                                    /                                                301!

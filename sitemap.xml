@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Generated: 2026-06-15
-   FR pages: 97 | Total URLs: 97
+   FR pages: 97 | AR pages: 5 | Total URLs: 102
   -->
 
   <!-- ===== Homepage ===== -->
@@ -221,6 +221,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/radiotherapie-alimentation-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca"/>
   </url>
   <url>
@@ -261,6 +262,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/radiotherapie-ou-se-faire-traiter-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca"/>
   </url>
   <url>
@@ -269,6 +271,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/radiotherapie-prix-maroc-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca"/>
   </url>
   <url>
@@ -634,6 +637,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/ganglion-gonfle-cancer-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca"/>
   </url>
   <url>
@@ -658,6 +662,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/prix-chimiotherapie-casablanca-maroc"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc"/>
   </url>
   <url>
@@ -803,4 +808,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/patients-internationaux"/>
   </url>
 
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/radiotherapie-prix-maroc-casablanca</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/radiotherapie-prix-maroc-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/prix-chimiotherapie-casablanca-maroc</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/prix-chimiotherapie-casablanca-maroc"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/ganglion-gonfle-cancer-casablanca</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/ganglion-gonfle-cancer-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/radiotherapie-alimentation-casablanca</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/radiotherapie-alimentation-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-alimentation-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/radiotherapie-ou-se-faire-traiter-casablanca</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://drbentahila-oncologue.ma/ar/radiotherapie-ou-se-faire-traiter-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-ou-se-faire-traiter-casablanca"/>
+  </url>
 </urlset>

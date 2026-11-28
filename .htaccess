@@ -19,6 +19,8 @@ RewriteRule ^(.*)$ https://drbentahila-oncologue.ma/$1 [R=301,L]
 # === Version arabe SUPPRIMÉE (nov. 2026) : 301 vers la page FR équivalente ===
 RewriteRule ^ar/?$ / [R=301,L]
 RewriteRule ^ar/index(\.html)?$ / [R=301,L]
+# Pages arabes conservées : pas de redirection
+RewriteCond %{REQUEST_URI} !^/ar/(radiotherapie-prix-maroc-casablanca|prix-chimiotherapie-casablanca-maroc|ganglion-gonfle-cancer-casablanca|radiotherapie-alimentation-casablanca|radiotherapie-ou-se-faire-traiter-casablanca)(\.html)?$
 RewriteRule ^ar/(.+?)(\.html)?$ /$1 [R=301,L]
 RewriteRule ^ar-index(\.html)?$ / [R=301,L]
 RewriteRule ^ar-(.+?)(\.html)?$ /$1 [R=301,L]
