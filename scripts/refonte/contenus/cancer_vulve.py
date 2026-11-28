@@ -80,4 +80,6 @@ CONTENT = page_a(
         FAQ_ALD(NOM),
     ],
     coordination="votre gynécologue, votre chirurgien et les autres médecins qui vous suivent",
+    description="Cancer de la vulve à Casablanca : signes, examens, chirurgie, ganglion sentinelle et radiothérapie. "
+                "Prise en charge AMO, CNSS, CNOPS.",
 )
