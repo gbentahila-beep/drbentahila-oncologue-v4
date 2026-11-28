@@ -23,6 +23,12 @@ RewriteRule ^ar/(.+?)(\.html)?$ /$1 [R=301,L]
 RewriteRule ^ar-index(\.html)?$ / [R=301,L]
 RewriteRule ^ar-(.+?)(\.html)?$ /$1 [R=301,L]
 
+
+# === Fusions de pages (refonte nov. 2026) ===
+RewriteRule ^radiotherapie-stereotaxique-sbrt-metastases-maroc(\.html)?$ /radiotherapie-stereotaxique-sbrt-casablanca [R=301,L]
+RewriteRule ^continuite-soins-cancer-maroc-afrique(\.html)?$ /patients-africains-cancer-maroc [R=301,L]
+RewriteRule ^cancer-uterus-gynecologique-radiotherapie-maroc(\.html)?$ /cancers-gynecologiques-casablanca [R=301,L]
+
 # === 301 redirects: legacy URLs → new SEO-optimized URLs ===
 Redirect 301 /cancer-sein.html /cancer-sein-casablanca.html
 Redirect 301 /cancer-uro.html /cancer-prostate-casablanca.html

@@ -5,7 +5,7 @@ import glob, json, re, sys
 
 HGC = "Hôpital Général de Casablanca"
 MAPS = "https://maps.app.goo.gl/Lnyy2DgucrrvQGXc9"
-EMBED = "https://www.google.com/maps?q=H%C3%B4pital%20G%C3%A9n%C3%A9ral%20de%20Casablanca%20Sidi%20Bernoussi&output=embed"
+EMBED = "https://www.google.com/maps?q=33.5994557,-7.4835120&z=16&output=embed"
 ADDR = {"@type": "PostalAddress", "streetAddress": "Sidi Bernoussi", "addressLocality": "Casablanca",
         "addressRegion": "Casablanca-Settat", "addressCountry": "MA"}
 

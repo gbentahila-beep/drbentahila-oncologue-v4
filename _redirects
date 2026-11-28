@@ -225,6 +225,16 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-*                                             /:splat                                          301!
 
 # -----------------------------------------------------------------------------
+# Fusions de pages (refonte nov. 2026)
+# -----------------------------------------------------------------------------
+/radiotherapie-stereotaxique-sbrt-metastases-maroc /radiotherapie-stereotaxique-sbrt-casablanca     301!
+/radiotherapie-stereotaxique-sbrt-metastases-maroc.html /radiotherapie-stereotaxique-sbrt-casablanca     301!
+/continuite-soins-cancer-maroc-afrique            /patients-africains-cancer-maroc                 301!
+/continuite-soins-cancer-maroc-afrique.html       /patients-africains-cancer-maroc                 301!
+/cancer-uterus-gynecologique-radiotherapie-maroc  /cancers-gynecologiques-casablanca               301!
+/cancer-uterus-gynecologique-radiotherapie-maroc.html /cancers-gynecologiques-casablanca               301!
+
+# -----------------------------------------------------------------------------
 # Règle globale : strip .html partout (catchall, après les règles spécifiques)
 # -----------------------------------------------------------------------------
 /*.html                                           /:splat                                          301!

@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Generated: 2026-06-15
-   FR pages: 100 | Total URLs: 100
+   FR pages: 97 | Total URLs: 97
   -->
 
   <!-- ===== Homepage ===== -->
@@ -82,30 +82,6 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/continuite-soins-cancer-maroc-afrique</loc>
-    <lastmod>2026-05-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/continuite-soins-cancer-maroc-afrique"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/continuite-soins-cancer-maroc-afrique"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/cancer-uterus-gynecologique-radiotherapie-maroc</loc>
-    <lastmod>2026-05-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/cancer-uterus-gynecologique-radiotherapie-maroc"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-uterus-gynecologique-radiotherapie-maroc"/>
-  </url>
-  <url>
-    <loc>https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-metastases-maroc</loc>
-    <lastmod>2026-05-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-metastases-maroc"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-metastases-maroc"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/cancers-digestifs-traitement-maroc-afrique</loc>
