@@ -88,6 +88,8 @@ CONTENT = page_a(
         FAQ_ALD(NOM),
     ],
     coordination="votre gastro-entérologue, votre chirurgien digestif et les autres médecins qui vous suivent",
+    description="Cancer du côlon à Casablanca : signes, examens, chirurgie, chimiothérapie et autres traitements. "
+                "Prise en charge AMO, CNSS, CNOPS. Dr Rita Bentahila.",
     apporter="comptes-rendus de coloscopie, de biopsie et d'opération si elle a eu lieu, scanner sur CD ou clé USB, "
              "derniers bilans sanguins",
 )
