@@ -16,7 +16,6 @@ Sitemap: https://drbentahila-oncologue.ma/sitemap.xml
 # Major search engines — explicit allow
 User-agent: Googlebot
 Allow: /
-Allow: /ar/
 
 User-agent: Googlebot-Image
 Allow: /
