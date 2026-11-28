@@ -54,6 +54,9 @@ CONTENT = {
             ],
         },
     ],
+    "description": "Cancers digestifs à Casablanca : côlon, rectum, estomac, œsophage, foie, pancréas. Guides patients "
+                   "et prise en charge par le Dr Rita Bentahila.",
+    "valide_le": ("novembre 2026", "2026-11-28"),
     "faq_titre": "Questions fréquentes",
     "faq": [
         ("Quels signes doivent faire penser à un cancer digestif ?",
