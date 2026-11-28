@@ -179,7 +179,16 @@ def build(c):
     parts.append(f'<h2 id="faq">{c.get("faq_titre", L["faq"])}</h2>')
     parts.append(faq_html(c["faq"]))
     if lexique:
-        parts.append(lexique)
+        # ne garder que les définitions des termes présents dans le nouveau texte
+        texte = html.unescape(re.sub(r"<[^>]+>", " ", "".join(parts))).lower()
+        texte = re.sub(r"[«»\u00a0]", " ", re.sub(r"\s+", " ", texte))
+
+        def garder(m):
+            terme = html.unescape(m.group(1)).lower().split(" (")[0].strip()
+            return m.group(0) if terme and terme in texte else ""
+        lexique = re.sub(r"<dt[^>]*><dfn>(.*?)</dfn></dt><dd[^>]*>.*?</dd>", garder, lexique, flags=re.S)
+        if re.search(r"<dfn>", lexique):
+            parts.append(lexique)
     if c.get("sources"):
         parts.append(f'<h2 id="sources">{L["sources"]}</h2><details class="acc-block"><summary>{L["voir_sources"]}'
                      '</summary><div class="acc-block-body"><ul>' +
