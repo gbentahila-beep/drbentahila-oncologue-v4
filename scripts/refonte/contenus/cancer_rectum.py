@@ -88,5 +88,7 @@ CONTENT = page_a(
         FAQ_ALD(NOM),
     ],
     coordination="votre gastro-entérologue, votre chirurgien digestif et les autres médecins qui vous suivent",
+    description="Cancer du rectum à Casablanca : signes, IRM, radiothérapie et chimiothérapie avant la chirurgie, "
+                "préservation du sphincter. Prise en charge AMO, CNSS, CNOPS.",
     apporter="comptes-rendus d'endoscopie et de biopsie, IRM et scanner sur CD ou clé USB, derniers bilans sanguins",
 )
