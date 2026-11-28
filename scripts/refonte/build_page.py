@@ -33,6 +33,10 @@ LIBELLES = {
 
 
 def load(path):
+    import os
+    d = os.path.dirname(os.path.abspath(path))
+    if d not in sys.path:
+        sys.path.insert(0, d)
     spec = importlib.util.spec_from_file_location("contenu", path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
