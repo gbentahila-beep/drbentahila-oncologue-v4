@@ -221,7 +221,7 @@ def build(c):
 
             def w(o):
                 if isinstance(o, dict):
-                    if o.get("@type") in ("MedicalWebPage", "WebPage", "Article", "BlogPosting") and "description" in o:
+                    if o.get("@type") in ("MedicalWebPage", "WebPage", "Article", "BlogPosting", "MedicalScholarlyArticle", "CollectionPage") and "description" in o:
                         o["description"] = c["description"]
                     for v in o.values():
                         w(v)
