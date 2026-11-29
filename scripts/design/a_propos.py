@@ -28,9 +28,11 @@ FAQ_AP = [
      "Casablanca (Sidi Bernoussi), du lundi au vendredi, sur rendez-vous au +212 6 94 15 31 90.",
      ("contact", "Prendre rendez-vous")),
     ("Quelles assurances et mutuelles sont acceptées ?",
-     "Le cancer est reconnu comme affection de longue durée (ALD). L'AMO, la CNSS, la CNOPS et les mutuelles privées "
-     "(AXA, RMA, Wafa Assurance, Sanlam, MGPAP, MAMDA…) prennent en charge une grande partie des soins, après accord "
-     "préalable. Le secrétariat vous aide à préparer le dossier.", None),
+     "La consultation se règle sur place ; le médecin remplit la feuille de soins de votre mutuelle. La radiothérapie "
+     "et la chimiothérapie sont prises en charge par votre caisse (CNSS, qui gère l'AMO, CNOPS, FAR) ou votre "
+     "mutuelle privée (AXA, RMA, Wafa Assurance, Sanlam, MGPAP, MAMDA…), après accord préalable et sans avance de "
+     "frais. La reconnaissance en ALD, à demander à votre caisse, réduit fortement le reste à charge. Le secrétariat "
+     "vous aide à préparer les demandes.", None),
     ("Le Dr Bentahila propose-t-elle un second avis ?",
      "Oui. Le Dr Bentahila relit votre dossier complet et vous dit si le traitement proposé lui paraît adapté ou s'il "
      "peut être discuté.", ("second-avis-cancer-maroc", "En savoir plus sur le second avis")),
@@ -142,7 +144,7 @@ def contenu():
                    f'<div class=avis-tete><span class=avis-note>5,0</span><span><span class=etoiles>★★★★★</span><br>'
                    f'<small>Avis vérifiés Google</small></span></div><div class="avis-grid ap-avis">{av}</div>')
 
-    infos = bloc("infos-pratiques", "Informations pratiques", f'''<ul><li><strong>Lieux</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li><li><strong>Prise en charge</strong>&nbsp;: cancers reconnus en <strong>ALD</strong>, avec accord préalable (<strong>AMO, CNSS, CNOPS</strong>) et mutuelles privées (AXA, RMA, Wafa Assurance, Sanlam…).</li><li><strong>Langues</strong>&nbsp;: consultations en français, arabe et anglais.</li></ul>
+    infos = bloc("infos-pratiques", "Informations pratiques", f'''<ul><li><strong>Lieux</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li><li><strong>Prise en charge</strong>&nbsp;: consultation réglée sur place (le médecin remplit la feuille de soins de votre mutuelle) ; radiothérapie et chimiothérapie couvertes selon votre caisse (<strong>CNSS, CNOPS, FAR</strong>) ou votre mutuelle privée (AXA, RMA, Wafa Assurance, Sanlam…), après accord préalable. La demande d'<strong>ALD</strong> réduit votre reste à charge.</li><li><strong>Langues</strong>&nbsp;: consultations en français, arabe et anglais.</li></ul>
 <div class=cta-medical><div><div>Prendre rendez-vous</div><div>Hôpital Universitaire International Cheikh Khalifa, Casablanca &amp; Hôpital Général de Casablanca, Sidi Bernoussi · Casablanca</div></div><a href=tel:{TEL}>+212 6 94 15 31 90</a></div>''')
 
     fq = ""

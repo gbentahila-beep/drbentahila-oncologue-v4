@@ -66,8 +66,7 @@ FAQ = [
      "Le compte rendu de biopsie, les examens d'imagerie avec les images (CD ou clé USB), les comptes rendus "
      "d'opération s'il y en a eu, une prise de sang récente et la liste de vos médicaments."),
     ("Le traitement est-il pris en charge ?",
-     "Le cancer est reconnu comme affection de longue durée (ALD) : l'AMO, la CNSS, la CNOPS et les mutuelles "
-     "couvrent une grande partie des soins, après accord préalable. Le secrétariat vous aide à préparer le dossier."),
+     "La consultation se règle sur place ; le médecin remplit la feuille de soins de votre mutuelle. La radiothérapie et la chimiothérapie sont prises en charge selon votre caisse (CNSS, CNOPS, FAR ou mutuelle privée), après accord préalable et sans avance de frais. La reconnaissance en ALD, à demander, réduit fortement la part restant à votre charge."),
     ("Puis-je demander un second avis ?",
      "Oui. Le Dr Bentahila relit votre dossier complet et vous dit si le traitement proposé lui paraît adapté ou s'il "
      "peut être discuté."),
@@ -168,7 +167,8 @@ def corps():
         ("La consultation", "Le Dr Bentahila étudie votre dossier, vous examine et vous explique avec des mots simples "
                             "les traitements possibles. Vous repartez avec un plan clair."),
         ("Le traitement et le suivi", "Radiothérapie et traitements médicaux sont organisés à Casablanca, en lien avec "
-                                      "votre chirurgien et votre médecin traitant. Le dossier ALD est préparé avec vous."),
+                                      "votre chirurgien et votre médecin traitant. Les demandes d'accord préalable et d'ALD sont "
+                                      "préparées avec vous."),
     ]
     et = "".join(f"<li><h3>{t}</h3><p>{d}</p></li>" for t, d in etapes)
     sec_etapes = f'''<section class="sec sec-nuit"><div class=ds-wrap><div class=sec-tete-ligne><div class=sec-tete><span class="eyebrow eyebrow-clair">Votre première consultation</span>
@@ -230,7 +230,7 @@ def corps():
         ("quand-consulter-oncologue-casablanca", "Consultation", "Quand consulter un oncologue ?"),
         ("effets-secondaires-radiotherapie-casablanca", "Effets secondaires",
          "Effets secondaires de la radiothérapie : à quoi s'attendre"),
-        ("radiotherapie-prix-maroc-casablanca", "Prise en charge", "Radiothérapie au Maroc : AMO, CNSS et assurances"),
+        ("radiotherapie-prix-maroc-casablanca", "Prise en charge", "Coût de la radiothérapie : CNSS, CNOPS et mutuelles"),
     ]
     gl = "".join(f'<a class=guide href={h}><small>{c}</small><b>{t}</b></a>' for h, c, t in guides)
     sec_guides = f'''<section class="sec sec-blanc"><div class=ds-wrap><div class=sec-tete-ligne><div class=sec-tete><span class=eyebrow>Guides patients</span>
