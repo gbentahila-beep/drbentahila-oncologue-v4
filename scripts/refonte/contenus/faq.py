@@ -139,8 +139,8 @@ CONTENT = {
              "Par e-mail ou via le formulaire de contact : la réponse arrive dès la réouverture. Pour une urgence, "
              "rendez-vous aux urgences de l'hôpital le plus proche."),
             ("Où consulter à Casablanca ?",
-             "À l'Hôpital Universitaire International Cheikh Khalifa (Hay Hassani) et à l'Hôpital Général de "
-             "Casablanca (Sidi Bernoussi). Voir la <a href=\"contact\">page contact</a>."),
+             "À l'Hôpital Universitaire International Cheikh Khalifa (boulevard Mohamed Taïeb Naciri, Hay Hassani) et à "
+             "l'Hôpital Général de Casablanca (boulevard du Maghreb Arabe, Sidi Bernoussi). Voir la <a href=\"contact\">page contact</a>."),
         ]),
     ],
     "faq": [],
