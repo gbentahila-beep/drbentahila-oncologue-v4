@@ -44,10 +44,11 @@ I_PIN = ico('<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z
 
 FAQ = [
     ("Qui est le Dr Rita Bentahila ?",
-     "Le Dr Rita Bentahila est oncologue-radiothérapeute à Casablanca. Docteur en médecine de Sorbonne Université, "
-     "ancienne interne des hôpitaux de Paris, elle a été formée à l'Institut Gustave Roussy, à l'Institut Curie, à "
-     "l'Hôpital Européen Georges-Pompidou, au CHUV de Lausanne et à l'Institut Bergonié. Elle réalise la radiothérapie "
-     "et prescrit les traitements médicaux du cancer."),
+     "Le Dr Rita Bentahila est oncologue-radiothérapeute à Casablanca. Docteur en médecine et spécialiste en "
+     "oncologie-radiothérapie de Sorbonne Université, elle a fait son internat à l'Institut Gustave Roussy, à "
+     "l'Institut Curie, à l'Hôpital Européen Georges-Pompidou, à l'Hôpital Saint-Louis, à la Pitié-Salpêtrière et au "
+     "CHUV de Lausanne, puis a exercé à l'Institut Bergonié de Bordeaux. Elle réalise la radiothérapie et prescrit les "
+     "traitements médicaux du cancer."),
     ("Où consulte le Dr Bentahila à Casablanca ?",
      "À l'Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et à l'Hôpital Général de "
      "Casablanca (Sidi Bernoussi), du lundi au vendredi, sur rendez-vous."),
@@ -185,7 +186,7 @@ def corps():
 <li><span class=n>{I_COEUR}</span><div><h3>Du temps pour vous, à chaque consultation</h3><p>Parce que l'angoisse naît de l'inconnu, nous prenons le temps nécessaire pour traduire le jargon médical en mots simples, analyser vos examens et répondre à <strong>toutes vos questions</strong>, sans jamais presser la consultation.</p></div></li>
 </ul>
 <p class=formations-t>Diplômée de la Sorbonne, formée aux Hôpitaux de Paris, à l'Institut Gustave Roussy, l'Institut Curie, l'Hôpital Européen Georges-Pompidou, l'Hôpital de la Pitié-Salpêtrière, le CHUV Lausanne et l'Institut Bergonié</p>
-<div class=formations><span>Sorbonne Université</span><span>Institut Curie</span><span>Gustave Roussy</span><span>AP-HP</span><span>Institut Bergonié</span><span>CHUV Lausanne</span></div>
+<div class=formations><span>Sorbonne Université</span><span>Institut Curie</span><span>Gustave Roussy</span><span>AP-HP</span><span>Institut Bergonié</span><span>CHUV Lausanne</span><span>Hôpital Saint-Louis</span></div>
 <p class=pq-lien><a class=btn-lien href=a-propos-casablanca>Voir le parcours du Dr Bentahila</a></p>
 </div></div></section>'''
 

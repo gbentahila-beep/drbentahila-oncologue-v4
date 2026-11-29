@@ -672,3 +672,14 @@ html[dir=rtl] .mob-drawer.open{transform:none}
 html[dir=rtl] .wa-fab{right:auto;left:max(20px,env(safe-area-inset-left,0px))}
 html[dir=rtl] .chev{margin-left:0;margin-right:.45rem}
 html[dir=rtl] .acc-block-body dl{grid-template-columns:max-content 1fr}
+
+/* Mise en page étalée (contact, FAQ, pages sans sommaire) */
+.ct-form-wrap{grid-template-columns:minmax(0,1fr)}
+.ct-side{order:-1;grid-template-columns:1fr 1fr;align-items:stretch}
+.ct-form .ct-row{gap:1.2rem}
+.ct-faq{max-width:none}
+.faq-h{max-width:var(--large)}
+.pg-layout-seul{grid-template-columns:minmax(0,1fr)}
+.pg-layout-seul .blk>p,.pg-layout-seul .blk li{max-width:none}
+@media (max-width:640px){.ct-side{grid-template-columns:1fr}}
+.rdv2-iframe iframe{background:var(--fond) url(../assets/logo/logo.svg) center/48px no-repeat}
