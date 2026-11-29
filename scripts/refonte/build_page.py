@@ -242,9 +242,17 @@ def build(c):
         s = re.sub(r"(<script[^>]*ld\+json[^>]*>)(.*?)(</script>)", sync, s, flags=re.S)
     if c.get("titre_page"):
         t = c["titre_page"]
+        ancien = re.search(r"<title>(.*?)</title>", s).group(1)
+        s = s.replace('"name":' + json.dumps(ancien, ensure_ascii=False), '"name":' + json.dumps(t, ensure_ascii=False))
         s = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", s, count=1)
         s = re.sub(r'<meta content="[^"]*" (property=og:title|name=twitter:title)>',
                    lambda m: f'<meta content="{t}" {m.group(1)}>', s)
+    if c.get("headline"):  # titre de l'article dans les données structurées
+        s = re.sub(r'"headline":"[^"]*"', '"headline":' + json.dumps(c["headline"], ensure_ascii=False), s)
+    if c.get("fil"):  # dernier élément visible du fil d'Ariane + texte alternatif de l'image d'en-tête
+        s = re.sub(r"(<a href=articles-cancer-casablanca>Articles</a> › )[^<]*(</nav>)",
+                   lambda m: m.group(1) + c["fil"] + m.group(2), s)
+        s = re.sub(r'<img alt="[^"]*" class=pg-i', f'<img alt="{c["fil"]}" class=pg-i', s)
     if c.get("valide_le"):  # page relue et validée par la Dr Bentahila : (mois en lettres, date ISO)
         mois, iso = c["valide_le"]
         s = re.sub(r"Mis à jour en [a-zéû]+ 20\d\d", f"Mis à jour en {mois}", s)
