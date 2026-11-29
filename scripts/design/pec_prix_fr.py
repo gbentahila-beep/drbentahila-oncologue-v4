@@ -49,7 +49,7 @@ def radiotherapie():
              "traitement. Taux selon votre couverture. Une fois l'accord obtenu, pas d'avance de frais : vous réglez "
              "seulement la part restant à votre charge.</td></tr>"
              '<tr><td data-label="Étape">Techniques IMRT et VMAT</td><td data-label="Comment elle est prise en '
-             'charge">Un supplément peut rester à votre charge, selon le centre et votre couverture.</td></tr>'
+             'charge">En radiothérapie externe, un supplément peut être demandé pour ces techniques, parfois remboursé par les mutuelles privées ou complémentaires.</td></tr>'
              '<tr><td data-label="Étape">Chimiothérapie associée</td><td data-label="Comment elle est prise en '
              'charge">Même principe : accord préalable, taux selon votre couverture.</td></tr>'
              "</tbody></table></div>"
@@ -91,8 +91,8 @@ def radiotherapie():
         ("Combien coûte une radiothérapie au Maroc ?",
          "Le tarif dépend du centre, de la technique et du nombre de séances. Ce que vous payez dépend surtout de "
          "votre couverture : après accord préalable, votre caisse prend en charge l'essentiel, et il reste en général "
-         "5 % du tarif à votre charge avec l'ALD, contre 30 % sans. Certaines techniques (IMRT, VMAT) peuvent "
-         "entraîner un supplément."),
+         "5 % du tarif à votre charge avec l'ALD, contre 30 % sans. En radiothérapie externe, les techniques IMRT et VMAT "
+         "peuvent entraîner un supplément, parfois remboursé par les mutuelles privées ou complémentaires."),
         ("Dois-je avancer les frais ?",
          "Non pour la radiothérapie : une fois l'accord préalable obtenu, vous réglez seulement la part restant à "
          "votre charge au service de facturation. La consultation, elle, se règle sur place ; le médecin remplit la "

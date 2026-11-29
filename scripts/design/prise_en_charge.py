@@ -6,7 +6,8 @@ Règles :
 - radiothérapie et chimiothérapie : accord préalable envoyé avant le début, taux selon la couverture
   (CNSS, qui gère l'AMO, CNOPS, FAR, mutuelle privée ou complémentaire), pas d'avance de frais une fois l'accord obtenu ;
 - ALD : demande à faire auprès de la caisse ; réduit la part restant à charge (en général 5 % contre 30 %) ;
-- certaines techniques de radiothérapie (IMRT, VMAT) peuvent entraîner un supplément ;
+- radiothérapie externe : les techniques IMRT et VMAT peuvent entraîner un supplément, parfois remboursé par
+  les mutuelles privées ou complémentaires (pas de supplément pour la curiethérapie ni la stéréotaxie) ;
 - certaines thérapies ciblées ou hormonothérapies ne sont pas prises en charge ;
 - immunothérapie : pas prise en charge, demande à l'ANAM possible.
 
@@ -24,8 +25,8 @@ EST_GENERAL = ("<li><strong>Est-ce pris en charge ?</strong> En grande partie, s
 
 EST_SPECIFIQUE = {
     "radiotherapie-externe-casablanca.html":
-        EST_GENERAL.replace("</li>", " Selon la technique utilisée (IMRT, VMAT), un supplément peut être demandé ; il "
-                                     "est parfois pris en charge par les mutuelles et complémentaires.</li>"),
+        EST_GENERAL.replace("</li>", " En radiothérapie externe, les techniques IMRT et VMAT peuvent entraîner un "
+                                     "supplément, parfois remboursé par les mutuelles privées ou complémentaires.</li>"),
     "chimiotherapie-casablanca.html":
         "<li><strong>Est-ce pris en charge ?</strong> Oui, selon votre couverture (" + CAISSES + "), après un "
         "accord préalable envoyé avant la première séance : vous n'avancez pas les frais. La reconnaissance en ALD, à "

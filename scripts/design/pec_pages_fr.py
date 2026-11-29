@@ -72,8 +72,8 @@ page("metastases-casablanca.html",
 page("radiotherapie-cancer-casablanca.html",
      Q("Est-elle prise en charge ?",
        "Oui, selon votre couverture (" + CAISSES + "), après accord préalable de votre caisse et sans avance de "
-       "frais. La reconnaissance en ALD réduit le reste à charge. Certaines techniques (IMRT, VMAT) peuvent entraîner "
-       "un supplément. Voir <a href=\"radiotherapie-prix-maroc-casablanca\">le coût de la radiothérapie</a>."))
+       "frais. La reconnaissance en ALD réduit le reste à charge. En radiothérapie externe, les techniques IMRT et VMAT peuvent "
+       "entraîner un supplément, parfois remboursé par les mutuelles privées ou complémentaires. Voir <a href=\"radiotherapie-prix-maroc-casablanca\">le coût de la radiothérapie</a>."))
 
 page("radiotherapie-stereotaxique-sbrt-casablanca.html",
      Q("Est-elle prise en charge ?",
@@ -89,8 +89,8 @@ page("radiotherapie-vs-chimiotherapie-casablanca.html",
 page("radiotherapie-ou-se-faire-traiter-casablanca.html",
      Q("Le traitement est-il pris en charge quel que soit le centre ?",
        "Dans les centres conventionnés, oui : selon votre couverture (" + CAISSES + "), après accord préalable. La "
-       "reconnaissance en ALD, à demander, réduit le reste à charge. Certaines techniques (IMRT, VMAT) peuvent "
-       "entraîner un supplément : renseignez-vous avant de commencer."),
+       "reconnaissance en ALD, à demander, réduit le reste à charge. En radiothérapie externe, les techniques IMRT et VMAT peuvent "
+       "entraîner un supplément, parfois remboursé par les mutuelles privées ou complémentaires : renseignez-vous avant de commencer."),
      R("Prise en charge par l'AMO, la CNSS, la CNOPS et la plupart des mutuelles.",
        "Prise en charge selon votre caisse (" + CAISSES + "), après accord préalable."))
 
@@ -127,7 +127,8 @@ page("faq-casablanca.html",
        "La consultation se règle sur place et vous est remboursée selon votre couverture : le médecin remplit la "
        "feuille de soins. La radiothérapie et la chimiothérapie sont prises en charge après accord préalable, sans "
        "avance de frais, avec un taux qui dépend de votre caisse (CNSS, qui gère l'AMO, CNOPS, FAR ou mutuelle "
-       "privée). Certaines techniques (IMRT, VMAT) peuvent entraîner un supplément, et certains médicaments ne sont "
+       "privée). En radiothérapie externe, les techniques IMRT et VMAT peuvent entraîner un supplément (parfois remboursé par les mutuelles privées ou complémentaires), "
+       "et certains médicaments ne sont "
        "pas couverts. Voir <a href=\"radiotherapie-prix-maroc-casablanca\">la radiothérapie</a> et "
        "<a href=\"prix-chimiotherapie-casablanca-maroc\">la chimiothérapie</a>.",
        "Que couvrent la CNSS, la CNOPS et les mutuelles ?"),
