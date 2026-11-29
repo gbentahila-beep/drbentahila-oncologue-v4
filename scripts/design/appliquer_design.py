@@ -45,7 +45,8 @@ POLICES = ('<link rel=preload href=fonts/PlusJakartaSans-latin-800.woff2 as=font
            '<link rel=preload href=fonts/Inter2-latin-400.woff2 as=font type=font/woff2 crossorigin>')
 FEUILLE = '<link href=css/ds.css?v=1 rel=stylesheet>'
 
-SOURCEMENT = {"Cancers traités": "Cancers traités", "Traitements": "Traitements", "Articles": "Guide patient"}
+SOURCEMENT = {"Cancers traités": "Cancers traités", "Traitements": "Traitements", "Articles": "Guide patient",
+              "مقالات": "دليل المرضى"}
 
 
 # --------------------------------------------------------------------------- contrôles
@@ -102,12 +103,12 @@ def traiter_head(s):
 # --------------------------------------------------------------------------- menu, pied, scripts
 def traiter_commun(s):
     s = s.replace("<script defer src=cookie-consent.js></script>", "")
-    s = re.sub(r'<script[^>]*src="?cookie-consent\.js[^>]*></script>', "", s)
+    s = re.sub(r'<script[^>]*src="?/?cookie-consent\.js[^>]*></script>', "", s)
     # logo du menu
-    s = re.sub(r'<a class=nav-logo href=index>\s*<picture>.*?</picture>',
-               '<a class=nav-logo href=index><img src=assets/logo/logo.svg alt="" width=44 height=44>', s, flags=re.S)
+    s = re.sub(r'(<a class=nav-logo[^>]*>)\s*<picture>.*?</picture>',
+               r'\1<img src=assets/logo/logo.svg alt="" width=44 height=44>', s, count=1, flags=re.S)
     # logo du pied de page
-    s = re.sub(r'<picture><source srcset=img00\.webp type=image/webp><img[^>]*class=ft-logo[^>]*></picture>',
+    s = re.sub(r'<picture><source srcset=/?img00\.webp type=image/webp><img[^>]*class=ft-logo[^>]*></picture>',
                '<img class=ft-logo src=assets/logo/logo-blanc.svg alt="" width=46 height=46 loading=lazy>', s)
     # flèches ▾ du menu remplacées par un chevron dessiné en CSS
     s = s.replace(" ▾</a>", '<span class=chev aria-hidden=true></span></a>')
@@ -146,6 +147,47 @@ def classer_encadres(zone):
             d["class"] = ["callout", "callout-urgence"]
         elif re.search(r"background:#(f5f8fc|eef6fc|f0f7ff|e8f3fc)", st) and not d.get("class"):
             d["class"] = ["callout", "callout-info"]
+
+
+def boutons(zone):
+    """Liens stylés en ligne comme des boutons -> classes de boutons ; leur conteneur flex -> .btns."""
+    for a in zone.find_all("a", style=True):
+        if a.find_parent(class_="cta-medical"):
+            continue
+        st = a["style"].replace(" ", "").lower()
+        if "background:#25d366" in st:
+            a["class"] = ["btn", "btn-wa"]
+        elif "background:var(--sky)" in st or "background:var(--navy)" in st:
+            a["class"] = ["btn", "btn-p"]
+        elif "background:#fff" in st and "border" in st:
+            a["class"] = ["btn", "btn-o"]
+        else:
+            continue
+        par = a.parent
+        if par.name == "div" and "display:flex" in par.get("style", "").replace(" ", ""):
+            par["class"] = ["btns"]
+
+
+def grilles(zone):
+    for d in zone.find_all("div", style=True):
+        if "display:grid" in d["style"].replace(" ", "") and not d.get("class"):
+            d["class"] = ["grille-auto"]
+
+
+def ancres(zone):
+    """Donne une ancre aux h2 qui n'en ont pas, pour le sommaire (le texte des titres ne change pas)."""
+    import unicodedata
+    pris = {h.get("id") for h in zone.find_all(id=True)}
+    for h in zone.find_all("h2"):
+        if h.get("id") or "related-h" in (h.get("class") or []):
+            continue
+        base = unicodedata.normalize("NFKD", h.get_text(" ", strip=True)).encode("ascii", "ignore").decode().lower()
+        base = re.sub(r"[^a-z0-9]+", "-", base).strip("-")[:40].strip("-") or "section"
+        ident, k = base, 2
+        while ident in pris:
+            ident, k = f"{base}-{k}", k + 1
+        pris.add(ident)
+        h["id"] = ident
 
 
 def tableaux(zone):
@@ -206,10 +248,22 @@ def construire_contenu(s):
     pnrow = wrap.find("div", class_="pnrow")
     pnrow = pnrow.extract() if pnrow else None
     related = wrap.find("section", class_="related-articles")
+    if related is None and wrap.find("h2", class_="related-h"):
+        # pages liées sans leur <section> : on les regroupe
+        h = wrap.find("h2", class_="related-h")
+        grille = h.find_next_sibling("div", class_="related-grid")
+        related = soup.new_tag("section", attrs={"class": "related-articles", "aria-label": "Articles liés"})
+        h.insert_before(related)
+        related.append(h.extract())
+        if grille:
+            related.append(grille.extract())
     related = related.extract() if related else None
     scripts = [sc.extract() for sc in wrap.find_all("script")]
 
     classer_encadres(body)
+    boutons(body)
+    grilles(body)
+    ancres(body)
     tableaux(body)
     fiche_medecin(body)
 
@@ -310,6 +364,12 @@ def construire_contenu(s):
     suite = ""
     if related:
         suite = f'<div class=ds-wrap>{related}</div>'
+    # tout autre élément resté dans l'ancien conteneur est conservé tel quel, après le contenu
+    connus = [x for x in (bc, badge, h1, meta, toc, pic, body) if x is not None]
+    restes = [c for c in wrap.find_all(recursive=False) if c not in connus]
+    restes_html = "".join(str(c) for c in restes)
+    if restes_html.strip():
+        suite = f'<div class=ds-wrap>{restes_html}</div>' + suite
     js = "".join(str(x) for x in scripts)
     nouveau = f'<main class=pg-wrap id=contenu>{tete}{disposition}{suite}{js}</main>'
     nouveau_soup = BeautifulSoup(nouveau, "html.parser")
@@ -327,6 +387,39 @@ SCRIPT_TOC = ("<script>(function(){var l=document.querySelectorAll('.toc nav a')
               "</script>")
 
 
+AR = [
+    ('<summary>Sur cette page</summary>', '<summary>في هذه الصفحة</summary>'),
+    ('aria-label="Sur cette page"', 'aria-label="في هذه الصفحة"'),
+    ('<p>Un avis sur votre dossier ?</p>', '<p>هل تريد رأياً في ملفك الطبي؟</p>'),
+    ('<small>Consultations à Casablanca : Hôpital Cheikh Khalifa et Hôpital Général de Casablanca.</small>',
+     '<small>استشارات في الدار البيضاء: مستشفى الشيخ خليفة والمستشفى العام بالدار البيضاء.</small>'),
+    ('Prendre rendez-vous</a>', 'حجز موعد</a>'),
+    ('</svg>WhatsApp</a>', '</svg>واتساب</a>'),
+    ('target="_blank">WhatsApp</a>', 'target="_blank">واتساب</a>'),
+    ('alt="Dr Rita Bentahila, oncologue radiothérapeute à Casablanca"',
+     'alt="الدكتورة غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة بالدار البيضاء"'),
+    ('href="contact"', 'href="/contact"'),
+    ('href=css/ds.css', 'href=/css/ds.css'), ('href=fonts/', 'href=/fonts/'), ('href=favicon.ico', 'href=/favicon.ico'),
+    ('=assets/logo/', '=/assets/logo/'), ('="dr-rita-bentahila-avatar', '="/dr-rita-bentahila-avatar'),
+    ('=dr-rita-bentahila-avatar', '=/dr-rita-bentahila-avatar'),
+]
+
+
+def localiser_ar(n):
+    """Pages arabes : libellés ajoutés traduits, chemins absolus, styles en ligne du menu retirés."""
+    wa_ar = re.search(r'href="?(https://wa\.me/[^" >]+)"? aria-label=واتساب class=tm-wa', n)
+    for a, b in AR:
+        n = n.replace(a, b)
+    if wa_ar:
+        n = n.replace(WA.replace("&", "&amp;"), wa_ar.group(1)).replace(WA, wa_ar.group(1))
+    # styles en ligne (direction, row-reverse) du bandeau, du menu et du tiroir : le sens vient de <html dir=rtl>
+    debut, fin = n.find("<div aria-label=\"إجراءات سريعة\""), n.find("<main")
+    if 0 <= debut < fin:
+        zone = re.sub(r' style=("[^"]*"|[^ >]+)', "", n[debut:fin])
+        n = n[:debut] + zone + n[fin:]
+    return n
+
+
 def appliquer(chemin):
     s = open(chemin, encoding="utf-8").read()
     avant = empreinte(s)
@@ -334,7 +427,9 @@ def appliquer(chemin):
     n = traiter_head(s)
     n = traiter_commun(n)
     n = construire_contenu(n)
-    if "class=toc" in n and SCRIPT_TOC not in n:
+    if chemin.startswith("ar/"):
+        n = localiser_ar(n)
+    if ("class=toc" in n or "class=\"toc\"" in n) and SCRIPT_TOC not in n:
         n = n.replace("</body>", SCRIPT_TOC + "</body>")
     apres = empreinte(n)
     for k in avant:
@@ -352,5 +447,11 @@ def appliquer(chemin):
 
 
 if __name__ == "__main__":
+    echecs = []
     for p in sys.argv[1:]:
-        appliquer(p)
+        try:
+            appliquer(p)
+        except AssertionError as err:
+            echecs.append(str(err))
+    for e in echecs:
+        print("REFUS", e)
