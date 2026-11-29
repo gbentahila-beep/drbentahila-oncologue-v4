@@ -4,6 +4,10 @@ LIEUX = ("<li><strong>Lieux de consultation et de traitement :</strong> Hôpital
          "Khalifa (Casablanca) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>")
 
 
+FEMININ = {"cancer-col-uterus-casablanca.html", "cancer-endometre-casablanca.html", "cancer-ovaire-casablanca.html",
+           "cancer-vagin-casablanca.html", "cancer-vulve-casablanca.html", "sarcome-uterin-casablanca.html"}
+
+
 def page_a(fichier, nom, essentiel, comprendre, examens, traitements, quotidien, faq,
            coordination="les autres médecins qui vous suivent", ald=None, apporter=None,
            cta_titre="Vous venez d'apprendre votre diagnostic ?", examens_note=None, description=None,
@@ -16,8 +20,9 @@ def page_a(fichier, nom, essentiel, comprendre, examens, traitements, quotidien,
     apporter = apporter or ("comptes-rendus de biopsie et d'opération si elle a eu lieu, imageries sur CD ou clé USB, "
                             "derniers bilans sanguins")
     exam_blocs = [("table", (["Examen", "À quoi il sert"], examens))]
+    patient = "patiente" if fichier in FEMININ else "patient"
     exam_blocs.append(("html", "<p>" + (examens_note or "Tous ces examens ne sont pas nécessaires pour chaque "
-                                         "patient : ils sont demandés selon votre situation.") + "</p>"))
+                                         f"{patient} : ils sont demandés selon votre situation.") + "</p>"))
     c = {
         "fichier": fichier,
         "sommaire": [("comprendre", "Comprendre"), ("examens", "Examens"), ("traitements", "Traitements"),
