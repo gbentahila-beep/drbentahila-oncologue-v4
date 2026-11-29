@@ -28,7 +28,7 @@ CONTENT = page_e(
     ],
     durees=[
         ["Avis et examens complémentaires", "Quelques jours"],
-        ["Radiothérapie de la prostate", "De une à six semaines selon le schéma proposé"],
+        ["Radiothérapie de la prostate", "D'une à six semaines selon le schéma proposé"],
         ["Curiethérapie", "Quelques jours, parfois en complément d'une radiothérapie"],
         ["Radiothérapie stéréotaxique", "Une à deux semaines"],
     ],
@@ -45,7 +45,7 @@ CONTENT = page_e(
          "Oui. Le diagnostic et l'hormonothérapie peuvent être faits dans votre pays, et la radiothérapie à "
          "Casablanca."),
         ("Combien de temps faut-il rester ?",
-         "De une à six semaines pour une radiothérapie, selon le schéma proposé. La durée exacte est indiquée après "
+         "D'une à six semaines pour une radiothérapie, selon le schéma proposé. La durée exacte est indiquée après "
          "l'étude du dossier."),
         ("Quels documents envoyer ?",
          "Les PSA avec leurs dates, le compte rendu des biopsies, l'IRM de la prostate et les traitements déjà "

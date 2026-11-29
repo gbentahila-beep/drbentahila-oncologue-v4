@@ -64,7 +64,7 @@ CONTENT = {
             "blocs": [
                 ("table", (["Traitement", "Durée habituelle sur place"], [
                     ["Avis et examens complémentaires", "Quelques jours"],
-                    ["Radiothérapie seule", "De une à six semaines"],
+                    ["Radiothérapie seule", "D'une à six semaines"],
                     ["Radiothérapie associée à une chimiothérapie", "Souvent six à huit semaines"],
                     ["Radiothérapie stéréotaxique", "Une à deux semaines"],
                     ["Chimiothérapie", "Selon le protocole, parfois en alternance avec votre pays"],

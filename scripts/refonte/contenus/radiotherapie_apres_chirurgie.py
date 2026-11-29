@@ -39,7 +39,7 @@ CONTENT = {
                      "la cicatrisation"],
                     ["Chimiothérapie prévue", "Le plus souvent faite d'abord ; la radiothérapie commence ensuite"],
                     ["Hormonothérapie prévue", "Elle peut être commencée avant, pendant ou après la radiothérapie"],
-                    ["Durée du traitement", "De une à six semaines selon le cancer, avec des séances courtes en "
+                    ["Durée du traitement", "D'une à six semaines selon le cancer, avec des séances courtes en "
                      "semaine"],
                 ])),
                 ("html",
