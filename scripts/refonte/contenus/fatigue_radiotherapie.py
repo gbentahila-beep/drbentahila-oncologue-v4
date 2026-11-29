@@ -112,7 +112,7 @@ CONTENT = {
     "faq_titre": "Questions fréquentes sur la fatigue pendant la radiothérapie",
     "faq": [
         ("Est-il normal d'être fatigué pendant la radiothérapie ?",
-         "Oui. C'est l'effet le plus fréquent. Elle augmente progressivement et est plus marquée en fin de traitement."),
+         "Oui. La fatigue est l'effet le plus fréquent. Elle augmente progressivement et est plus marquée en fin de traitement."),
         ("Faut-il se reposer ou bouger ?",
          "Les deux : de courtes siestes si besoin, mais aussi une activité physique douce chaque jour, qui est le moyen "
          "le plus efficace de réduire la fatigue."),
