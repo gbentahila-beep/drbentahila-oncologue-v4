@@ -40,7 +40,7 @@ CONTENT = {
                 ("html",
                  "<ul>"
                  "<li><strong>La mammographie</strong> : une radiographie des seins, l'examen de référence.</li>"
-                 "<li><strong>L'échographie</strong> : souvent ajoutée quand les seins sont denses, fréquent chez les "
+                 "<li><strong>L'échographie</strong> : souvent ajoutée quand les seins sont denses, ce qui est fréquent chez les "
                  "femmes jeunes, ou pour préciser une image.</li>"
                  "<li><strong>L'IRM</strong> : réservée aux femmes à haut risque ou à certaines images difficiles à "
                  "interpréter.</li>"

@@ -24,7 +24,7 @@ CONTENT = {
                  "<li>s'accompagne d'essoufflement, de sueurs, de nausées ou d'un malaise ;</li>"
                  "<li>apparaît brutalement avec un essoufflement important ou des crachats de sang.</li>"
                  "</ul></div>"
-                 "<p>Ces signes peuvent correspondre à un problème du cœur, à une phlébite du poumon (embolie) ou à un "
+                 "<p>Ces signes peuvent correspondre à un problème du cœur, à un caillot dans le poumon (embolie pulmonaire) ou à un "
                  "autre problème urgent. Ne prenez pas la route seul : faites-vous accompagner ou appelez les "
                  "secours.</p>"),
             ],
