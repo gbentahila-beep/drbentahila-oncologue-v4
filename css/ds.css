@@ -693,9 +693,9 @@ html[dir=rtl] .acc-block-body dl{grid-template-columns:max-content 1fr}
 .accueil .hero-t .h1-role{display:block;font-size:.78em;margin-top:.15em}
 .h-portrait figcaption{left:50%;right:auto;transform:translateX(-50%);text-align:center;white-space:nowrap}
 @media (max-width:640px){.h-portrait figcaption{transform:none;left:auto;white-space:normal}}
-.pg-head-fig.portrait{justify-self:end;width:min(100%,420px)}
-.pg-head-fig.portrait img{aspect-ratio:1/1;object-position:50% 18%}
-@media (max-width:960px){.pg-head-fig.portrait{justify-self:start;width:100%}.pg-head-fig.portrait img{aspect-ratio:4/3;object-position:50% 20%}}
+.pg-head-fig.portrait{justify-self:end;width:min(100%,360px)}
+.pg-head-fig.portrait img{aspect-ratio:4/5;object-position:50% 8%}
+@media (max-width:960px){.pg-head-fig.portrait{justify-self:center;width:min(100%,340px)}.pg-head-fig.portrait img{aspect-ratio:1/1;object-position:50% 6%}}
 .k.k-photo{padding:0 0 1rem;overflow:hidden;align-content:start}
 .k.k-photo .k-img{display:block;grid-column:1/-1;margin-bottom:.8rem}
 .k.k-photo .k-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .3s}
