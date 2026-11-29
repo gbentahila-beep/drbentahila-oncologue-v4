@@ -34,7 +34,7 @@
   --doux:#56677b;
   --trait:#dde6f0;
   --trait-2:#c9d6e4;
-  --wa:#1f9d55; --wa-f:#178046;
+  --wa:#178046; --wa-f:#146c3c;   /* vert WhatsApp foncé : contraste 5:1 avec le texte blanc */
   --alerte:#a4480a; --alerte-fond:#fff5e6; --alerte-trait:#e8a13a;
   --urgence:#a61b1b; --urgence-fond:#fdeeee; --urgence-trait:#d94c4c;
   --f-titre:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
@@ -270,7 +270,7 @@ section#lexique{margin-top:1.2rem}
 .rel-card-label{font:800 .66rem/1 var(--f-titre);letter-spacing:.13em;text-transform:uppercase;color:var(--bleu)}
 .rel-card-title{font:700 .98rem/1.35 var(--f-titre);color:var(--nuit)}
 .pg-foot{padding-block:0 1rem}
-.wa-fab{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(31,157,85,.35);z-index:700}
+.wa-fab{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(23,128,70,.35);z-index:700}
 .wa-fab svg{width:30px;height:30px}
 .wa-tip{display:none}
 @media (min-width:1101px){.wa-fab{display:none}}
