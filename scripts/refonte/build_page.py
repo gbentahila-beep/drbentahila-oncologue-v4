@@ -84,6 +84,7 @@ def faq_html(items):
 
 def acc_html(items):
     out = ['<div class="acc-list">']
+    items = [(it["q"], it["a"]) if isinstance(it, dict) else it for it in items]
     for i, (q, a) in enumerate(items):
         op = " open" if i == 0 else ""
         out.append(f'<details class="acc-it"{op}><summary>{q}</summary><div class="acc-body">{a}</div></details>')
