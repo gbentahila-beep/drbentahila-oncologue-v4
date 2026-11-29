@@ -30,7 +30,7 @@ def page_e(fichier, intro, dossier, durees, sur_place, retour, role, faq, descri
             ("table", (["Traitement", "Durée habituelle sur place"], durees)),
             ("html", f"<p>{sur_place}</p>")]},
         {"id": "retour", "titre": "Le suivi au retour dans votre pays", "blocs": [("html", f"<p>{retour}</p>")]},
-        {"id": "medical", "titre": f"Comprendre le {nom}", "blocs": [("html",
+        {"id": "medical", "titre": "Comprendre la maladie et ses traitements", "blocs": [("html",
             f"<p>Les symptômes, les examens et les traitements sont expliqués en détail sur la page "
             f"<a href=\"{page_medicale}\">{nom}</a>.</p>")]},
         {"id": "prise-en-charge", "titre": "Le rôle du Dr Bentahila", "blocs": [("medecin", f"<p>{role}</p>" + LIEUX)]},
