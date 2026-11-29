@@ -62,5 +62,5 @@ CONTENT = page_b(
          "Oui, elle fait partie intégrante de la radiothérapie et est couverte avec elle."),
     ],
     description="IGRT à Casablanca : radiothérapie guidée par l'image pour une précision millimétrique et moins "
-                "d'effets secondaires. Dr Rita Bentahila, oncologue-radiothérapeute.",
+                "d'effets secondaires. Dr Rita Bentahila.",
 )
