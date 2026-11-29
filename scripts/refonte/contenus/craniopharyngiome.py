@@ -54,8 +54,8 @@ CONTENT = page_a(
          "Souvent oui, car l'hypophyse est fréquemment touchée. Ce traitement de remplacement est simple et adapté par "
          "votre endocrinologue."),
         ("Et pour un enfant ?",
-         "La prise en charge tient compte de la croissance et de la scolarité. Un suivi rapproché de la croissance, des "
-         "hormones et des apprentissages est organisé."),
+         "Les enfants sont pris en charge dans des centres pédiatriques spécialisés, qui tiennent compte de la croissance "
+         "et de la scolarité. Le Dr Bentahila reçoit les adultes."),
         ("La tumeur peut-elle revenir ?",
          "C'est possible, surtout après une ablation partielle sans radiothérapie. C'est pourquoi une surveillance par "
          "IRM est faite pendant de nombreuses années."),
