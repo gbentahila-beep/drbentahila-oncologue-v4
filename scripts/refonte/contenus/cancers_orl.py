@@ -43,7 +43,7 @@ CONTENT = page_d(
          "Pour soigner les dents abîmées avant le traitement et limiter les complications, car la radiothérapie peut "
          "rendre la bouche plus sèche et fragile."),
         ("Vais-je pouvoir manger et parler normalement ?",
-         "Le plus souvent oui après le traitement. Pendant, l'alimentation peut être difficile : un suivi nutritionnel "
+         "Le plus souvent oui après le traitement. Pendant le traitement, l'alimentation peut être difficile : un suivi nutritionnel "
          "est organisé."),
         ("Le cancer de la thyroïde est-il grave ?",
          "Dans la grande majorité des cas, il est de très bon pronostic."),
