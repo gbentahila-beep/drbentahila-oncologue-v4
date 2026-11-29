@@ -275,9 +275,19 @@ Accueil, À propos, Contact, FAQ, pages légales : refonte au cas par cas (voir 
 
 ## 8. Avancement (branche `claude/refonte-contenu`)
 
-- [x] Vague 0 : arabe retiré (301 vers FR), sauvegardes publiées supprimées, cas cliniques et RCP retirés, molécules génériques
-- [x] Vague 1 : 4 pilotes réécrits (Cancer du sein, Chimiothérapie, Toux persistante, Cancers digestifs) — **à valider par la Dr Bentahila**
-- [ ] Vagues 2 à 5 : application des modèles validés aux 97 autres pages
-- [ ] Vague 6 : contrôle Search Console
+- [x] Vague 0 : arabe retiré du menu (5 pages AR à fort trafic conservées et relues, les autres en 301 vers le FR), sauvegardes publiées supprimées, cas cliniques et RCP retirés, molécules génériques, emojis retirés
+- [x] Vague 1 : 4 pilotes réécrits et **validés par la Dr Bentahila** (Cancer du sein, Chimiothérapie, Toux persistante, Cancers digestifs)
+- [x] Lieux : Bouskoura remplacé par l'Hôpital Général de Casablanca (Sidi Bernoussi), photos des deux établissements
+- [x] Avis Google retirés de toutes les pages sauf Accueil et À propos
+- [x] Fusions (301 + liens + sitemap) : SBRT métastases → SBRT ; continuité des soins → patients africains ; utérus Afrique → cancers gynécologiques
+- [x] Modèle A : toutes les pages pathologie
+- [x] Modèle B : radiothérapie externe, IGRT, stéréotaxie, curiethérapie, hormonothérapie, immunothérapie, thérapies ciblées
+- [x] Modèle C : tous les articles (dont « radiothérapie vs chimiothérapie », titre recentré sur « différence »)
+- [x] Modèle D : toutes les pages carrefour (répertoires Cancers et Guides patients : textes des cartes simplifiés)
+- [x] Modèle E : patients africains, patients internationaux, guide pratique, sein / prostate / digestifs depuis l'Afrique (angle logistique)
+- [x] Modèle F : Accueil, À propos, Contact (retouches), FAQ (réécrite, 35 questions en 6 rubriques) ; pages légales inchangées
+- [ ] **Relecture par la Dr Bentahila** des pages réécrites hors pilotes, puis mise à jour de leur date « Mis à jour en … »
+- [ ] Vague 6 : contrôle Search Console (4 à 8 semaines après mise en ligne)
 
-Outil : `scripts/refonte/build_page.py` + un fichier de contenu par page dans `scripts/refonte/contenus/`.
+Outil : `scripts/refonte/build_page.py` + un fichier de contenu par page dans `scripts/refonte/contenus/`
+(gabarits `_modele_a.py`, `_modele_d.py`, `_modele_e.py`). Le script se termine par `verifier_liens.py`.
