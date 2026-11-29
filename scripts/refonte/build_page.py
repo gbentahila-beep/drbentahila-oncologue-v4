@@ -179,8 +179,14 @@ def build(c):
                 parts.append(reviews + reviews_js)
             else:
                 raise SystemExit(f"bloc inconnu : {kind}")
-    parts.append(f'<h2 id="faq">{c.get("faq_titre", L["faq"])}</h2>')
-    parts.append(faq_html(c["faq"]))
+    if c.get("faq_groupes"):  # page FAQ : questions regroupées par rubrique ; le balisage FAQPage les reprend toutes
+        c["faq"] = [qa for _, _, qs in c["faq_groupes"] for qa in qs]
+        for gid, gtitre, qs in c["faq_groupes"]:
+            parts.append(f'<h2 id="{gid}">{gtitre}</h2>')
+            parts.append(faq_html(qs))
+    else:
+        parts.append(f'<h2 id="faq">{c.get("faq_titre", L["faq"])}</h2>')
+        parts.append(faq_html(c["faq"]))
     if lexique:
         # ne garder que les définitions des termes présents dans le nouveau texte
         texte = html.unescape(re.sub(r"<[^>]+>", " ", "".join(parts))).lower()
