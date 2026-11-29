@@ -247,6 +247,10 @@ def build(c):
         s = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", s, count=1)
         s = re.sub(r'<meta content="[^"]*" (property=og:title|name=twitter:title)>',
                    lambda m: f'<meta content="{t}" {m.group(1)}>', s)
+    # nom de page générique hérité du gabarit (« … : conseils pratiques pour bien la gérer ») -> titre réel
+    titre = re.search(r"<title>(.*?)</title>", s).group(1)
+    s = re.sub(r'"name":"[^"]*conseils pratiques pour bien la gérer[^"]*"',
+               lambda m: '"name":' + json.dumps(titre, ensure_ascii=False), s)
     if c.get("headline"):  # titre de l'article dans les données structurées
         s = re.sub(r'"headline":"[^"]*"', '"headline":' + json.dumps(c["headline"], ensure_ascii=False), s)
     if c.get("fil"):  # dernier élément visible du fil d'Ariane + texte alternatif de l'image d'en-tête
