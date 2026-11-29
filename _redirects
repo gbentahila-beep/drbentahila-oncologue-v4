@@ -16,6 +16,29 @@ https://dr-rita-bentahila.ma/*                    https://drbentahila-oncologue.
 https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.ma/:splat          301!
 
 # -----------------------------------------------------------------------------
+# Dossiers de travail du dépôt : jamais servis en ligne
+# -----------------------------------------------------------------------------
+/scripts/*                                        /404.html                                        404!
+/scripts                                          /404.html                                        404!
+/.claude/*                                        /404.html                                        404!
+/.gitignore                                       /404.html                                        404!
+
+# -----------------------------------------------------------------------------
+# Accueil : une seule URL (/)
+# -----------------------------------------------------------------------------
+/index                                            /                                                301!
+/index.html                                       /                                                301!
+
+# -----------------------------------------------------------------------------
+# URL avec accents ou tronquées vues dans Search Console (nov. 2026)
+# -----------------------------------------------------------------------------
+/radiothérapie-vs-chimiothérapie-casablanca       /radiotherapie-vs-chimiotherapie-casablanca      301!
+/radioth%C3%A9rapie-vs-chimioth%C3%A9rapie-casablanca /radiotherapie-vs-chimiotherapie-casablanca  301!
+/cancer-prostate-radiothérapie-maroc-afrique      /cancer-prostate-radiotherapie-maroc-afrique     301!
+/cancer-prostate-radioth%C3%A9rapie-maroc-afrique /cancer-prostate-radiotherapie-maroc-afrique     301!
+/radiotherapie-vs-casablanca                      /radiotherapie-vs-chimiotherapie-casablanca      301!
+
+# -----------------------------------------------------------------------------
 # === Version arabe SUPPRIMÉE (nov. 2026) ===
 # Toute URL /ar/... est redirigée en 301 vers la page FR équivalente
 # (transfert des liens et de l'ancienneté vers les pages FR).
