@@ -44,7 +44,7 @@ CONTENT = page_a(
         "<p>Une <a href=\"radiotherapie-apres-chirurgie-casablanca\">radiothérapie</a> du cou est ajoutée quand le "
         "risque de récidive est élevé (marges limites, ganglions touchés…). Elle est souvent associée à une "
         "<a href=\"chimiotherapie-casablanca\">chimiothérapie</a> quand le risque est le plus élevé. Les techniques "
-        "modernes (<a href=\"radiotherapie-externe-casablanca\">IMRT</a>) protègent au mieux les glandes salivaires.</p>"
+        "modernes de <a href=\"radiotherapie-externe-casablanca\">radiothérapie</a> protègent au mieux les glandes salivaires.</p>"
         "<h3>Quand la chirurgie n'est pas possible</h3>"
         "<p>Une radiothérapie associée à une chimiothérapie peut être proposée. Pour certaines petites lésions, une "
         "<a href=\"curietherapie-casablanca\">curiethérapie</a> est parfois possible. Aux stades avancés, "
