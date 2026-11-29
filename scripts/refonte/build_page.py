@@ -139,6 +139,9 @@ def build(c):
     L = LIBELLES[c.get("langue", "fr")]
     s = open(f, encoding="utf-8").read()
 
+    if c.get("retirer_grille_haut"):  # ancienne grille de cartes placée au-dessus du corps (doublon de la nouvelle)
+        j = s.index("<div class=pg-body>")
+        s = re.sub(r'<section aria-label="[^"]*" class=subtype-section>.*?</section>', "", s[:j], flags=re.S) + s[j:]
     body_start = s.index("<div class=pg-body>")
     # fin du corps éditorial = début du bloc sources (conservé)
     m_src = re.search(c.get("fin", r'<h2 id="sources"'), s)
