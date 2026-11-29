@@ -19,12 +19,24 @@ def remplacer(s, ancien, nouveau, n=1):
     return s.replace(ancien, nouveau)
 
 
+def fin_element(s, debut, balise):
+    """Position juste après la balise fermante de l'élément <balise> qui commence à `debut` (sections ou div imbriquées comprises)."""
+    profondeur = 0
+    for m in re.finditer(r"<(/?)" + balise + r"\b[^>]*>", s[debut:]):
+        profondeur += -1 if m.group(1) else 1
+        if profondeur == 0:
+            return debut + m.end()
+    raise AssertionError("balise non fermée : " + balise)
+
+
 def bloc(s, ident, contenu, titre=None):
-    """Remplace le contenu d'un bloc <section class="blk"> repéré par l'ancre de son h2."""
-    m = re.search(r'(<section class="blk[^"]*"><h2 id="' + re.escape(ident) + r'">)(.*?)(</h2>)(.*?)(</section>)', s, re.S)
+    """Remplace le contenu d'un bloc <section class="blk"> repéré par l'ancre de son h2
+    (tout ce qui suit le h2, y compris d'éventuelles sous-sections : à n'utiliser que pour réécrire tout le bloc)."""
+    m = re.search(r'(<section class="blk[^"]*"><h2 id="' + re.escape(ident) + r'">)(.*?)(</h2>)', s, re.S)
     assert m, ident
+    fin = fin_element(s, m.start(), "section")
     t = titre if titre is not None else m.group(2)
-    return s[:m.start()] + m.group(1) + t + m.group(3) + contenu + m.group(5) + s[m.end():]
+    return s[:m.start()] + m.group(1) + t + m.group(3) + contenu + "</section>" + s[fin:]
 
 
 def chapo(s, contenu):
@@ -42,7 +54,16 @@ def faq(s, ident, paires, titre=None):
     det = "".join(
         '<details class="acc-it"' + (' open=""' if k == 0 else "") + f'><summary>{q}</summary>'
         f'<div class="acc-body">{r}</div></details>' for k, (q, r) in enumerate(paires))
-    s = bloc(s, ident, f'<div class="faq-mini"><div class="acc-list">{det}</div></div>', titre)
+    # Ne remplace que la liste de questions (div.faq-mini) : le reste du bloc (lexique, liens…) est conservé.
+    m = re.search(r'<section class="blk[^"]*"><h2 id="' + re.escape(ident) + r'">(.*?)</h2>', s, re.S)
+    assert m, ident
+    fin_sec = fin_element(s, m.start(), "section")
+    i = s.find('<div class="faq-mini">', m.end(), fin_sec)
+    assert i != -1, "liste FAQ introuvable dans le bloc " + ident
+    j = fin_element(s, i, "div")
+    s = s[:i] + f'<div class="faq-mini"><div class="acc-list">{det}</div></div>' + s[j:]
+    if titre is not None:
+        s = s[:m.start(1)] + titre + s[m.end(1):]
 
     def maj(m):
         d = json.loads(m.group(2))
