@@ -703,3 +703,7 @@ html[dir=rtl] .acc-block-body dl{grid-template-columns:max-content 1fr}
 .k.k-photo b,.k.k-photo small,.k.k-photo .k-fl{margin-inline:1.1rem}
 @media (max-width:1100px){.k.k-photo{grid-template-columns:1fr auto}.k.k-photo .k-fl{grid-row:2/span 2;grid-column:2}}
 @media (max-width:640px){.k-grid{grid-template-columns:1fr 1fr}.k.k-photo .k-fl{display:none}.k.k-photo small{display:none}.k.k-photo b{font-size:.92rem}}
+/* marge entre les pages liées et le pied de page (certaines pages gardaient un style en ligne de l'ancien site) */
+.related-articles{margin-bottom:0!important;padding-bottom:4.5rem!important}
+main.pg-wrap{padding-bottom:0}
+@media (max-width:640px){.related-articles{padding-bottom:3rem!important}}
