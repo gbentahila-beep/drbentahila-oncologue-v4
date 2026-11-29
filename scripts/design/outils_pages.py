@@ -63,7 +63,9 @@ def faq(s, ident, paires, titre=None):
         if not trouve[0]:
             return m.group(0)
         return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + "</script>"
-    return re.sub(r'(<script[^>]*type=application/ld\+json[^>]*>)(.*?)</script>', maj, s, flags=re.S)
+    n = re.sub(r'(<script[^>]*type="?application/ld\+json"?[^>]*>)(.*?)</script>', maj, s, flags=re.S)
+    assert json.dumps(texte(paires[-1][1]), ensure_ascii=False)[1:-1] in n, "FAQ des données structurées non mise à jour"
+    return n
 
 
 def faq_reponse(s, question, reponse_html, nouvelle_question=None):
@@ -93,7 +95,9 @@ def faq_reponse(s, question, reponse_html, nouvelle_question=None):
         if not trouve[0]:
             return m.group(0)
         return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + "</script>"
-    return re.sub(r'(<script[^>]*type=application/ld\+json[^>]*>)(.*?)</script>', maj, s, flags=re.S)
+    n = re.sub(r'(<script[^>]*type="?application/ld\+json"?[^>]*>)(.*?)</script>', maj, s, flags=re.S)
+    assert json.dumps(texte(reponse_html), ensure_ascii=False)[1:-1] in n, "FAQ des données structurées non mise à jour"
+    return n
 
 
 def description(s, nouvelle):
