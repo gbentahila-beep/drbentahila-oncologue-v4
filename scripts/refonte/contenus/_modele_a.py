@@ -63,3 +63,21 @@ FAQ_BENIN = ("Comment fonctionne la prise en charge AMO, CNSS ou CNOPS ?",
              "Les consultations, examens et traitements sont pris en charge selon votre couverture. Une demande d'accord "
              "préalable est faite pour la chirurgie ou la radiothérapie ; le secrétariat vous aide à constituer le "
              "dossier.")
+
+
+def page_b(fichier, essentiel, sections, faq, texte_medecin, description, sommaire, cta=None,
+           apporter="comptes-rendus médicaux (biopsie, imageries sur CD ou clé USB, opérations), derniers bilans "
+                    "sanguins, liste de vos médicaments"):
+    """Modèle B (traitement) : sections libres + encart standard de prise en charge."""
+    c = {"fichier": fichier, "sommaire": sommaire, "essentiel_titre": "L'essentiel en 30 secondes",
+         "essentiel": essentiel, "sections": list(sections), "faq_titre": "Questions fréquentes", "faq": faq,
+         "description": description}
+    if cta:
+        c["sections"][-1]["blocs"].append(("cta", cta))
+    c["sections"].append({"id": "prise-en-charge", "titre": "Votre prise en charge avec le Dr Bentahila", "blocs": [
+        ("medecin", "<p>" + texte_medecin + "</p><ul>" + LIEUX +
+         "<li><strong>Prise en charge :</strong> le cancer est reconnu comme affection de longue durée (ALD) : "
+         "l'AMO, la CNSS, la CNOPS et la plupart des mutuelles couvrent une grande partie du traitement, après "
+         "accord préalable.</li>"
+         f"<li><strong>À apporter :</strong> {apporter}.</li></ul>")]})
+    return c
