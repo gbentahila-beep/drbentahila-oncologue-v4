@@ -139,7 +139,6 @@ CONTENT = {
                  "<li><strong>À apporter :</strong> comptes-rendus de biopsie et de chirurgie si elle a eu lieu, "
                  "imageries (mammographie, échographie, IRM) sur CD ou clé USB, derniers bilans sanguins.</li>"
                  "</ul>"),
-                ("avis", None),
             ],
         },
     ],

@@ -40,7 +40,6 @@ def page_a(fichier, nom, essentiel, comprendre, examens, traitements, quotidien,
                  "dossier, vous explique les options de traitement avec des mots simples et coordonne votre parcours "
                  f"avec {coordination}.</p><ul>" + LIEUX + ald +
                  f"<li><strong>À apporter :</strong> {apporter}.</li></ul>"),
-                ("avis", None),
             ]},
         ],
         "faq_titre": "Questions fréquentes",
