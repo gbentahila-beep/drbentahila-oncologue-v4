@@ -1,6 +1,6 @@
 # Page arabe conservée — miroir de radiotherapie_ou_se_faire_traiter.py (requête « أفضل مكان لعلاج السرطان »)
 CHEIKH = "المستشفى الجامعي الدولي الشيخ خليفة بن زايد"
-HGC = "Hôpital Général de Casablanca"
+HGC = "المستشفى العام بالدار البيضاء"
 
 
 def photo(base, legende):

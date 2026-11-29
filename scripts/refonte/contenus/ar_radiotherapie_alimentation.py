@@ -1,6 +1,6 @@
 # Page arabe conservée — miroir de radiotherapie_alimentation.py
 CHEIKH = "المستشفى الجامعي الدولي الشيخ خليفة بن زايد (الدار البيضاء)"
-HGC = "Hôpital Général de Casablanca (سيدي البرنوصي)"
+HGC = "المستشفى العام بالدار البيضاء (Hôpital Général de Casablanca، سيدي البرنوصي)"
 
 CONTENT = {
     "fichier": "ar/radiotherapie-alimentation-casablanca.html",
