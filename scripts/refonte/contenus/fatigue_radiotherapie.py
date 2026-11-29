@@ -5,7 +5,7 @@ H1_NOUVEAU = "<h1 class=pg-h1>Fatigue pendant la radiothérapie : pourquoi et co
 CONTENT = {
     "fichier": "fatigue-radiotherapie-conseils-casablanca.html",
     "fin": r"<div class=pnrow>",
-    "titre_page": "Fatigue pendant la radiothérapie : causes et conseils | Dr Rita Bentahila",
+    "titre_page": "Fatigue pendant la radiothérapie : conseils | Dr Bentahila",
     "headline": "Fatigue pendant la radiothérapie : pourquoi et comment la gérer",
     "fil": "Fatigue pendant la radiothérapie",
     "remplacements": [(H1_ANCIEN, H1_NOUVEAU)],

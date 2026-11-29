@@ -5,7 +5,7 @@ TRAITEMENTS = page_d(
     fichier="traitements-cancer-casablanca.html",
     titre_grille="Choisissez une famille de traitement",
     retirer_grille_haut=True,
-    titre_page="Traitements du cancer à Casablanca : radiothérapie, chimiothérapie | Dr Rita Bentahila",
+    titre_page="Traitements du cancer à Casablanca | Dr Rita Bentahila",
     intro="Le traitement d'un cancer repose sur trois grandes familles : <strong>la chirurgie</strong>, <strong>la "
           "radiothérapie</strong>, qui agissent sur une zone précise, et <strong>les traitements médicaux</strong>, "
           "qui agissent dans tout le corps. Ils sont souvent associés. Choisissez ci-dessous la famille qui vous "
@@ -58,7 +58,7 @@ MEDICAUX = page_d(
     fichier="traitements-medicaux-cancer-casablanca.html",
     titre_grille="Choisissez un traitement",
     retirer_grille_haut=True,
-    titre_page="Traitements médicaux du cancer : chimiothérapie, immunothérapie | Dr Rita Bentahila",
+    titre_page="Chimiothérapie, immunothérapie : traitements médicaux du cancer",
     intro="Les <strong>traitements médicaux du cancer</strong> se donnent en perfusion, en comprimés ou en injection. "
           "Contrairement à la chirurgie et à la radiothérapie, ils agissent <strong>dans tout le corps</strong>. Ils "
           "sont souvent associés aux autres traitements. Choisissez ci-dessous celui qui vous concerne.",
@@ -111,7 +111,7 @@ RADIOTHERAPIE = page_d(
     fichier="radiotherapie-cancer-casablanca.html",
     titre_grille="Choisissez une technique",
     retirer_grille_haut=True,
-    titre_page="Radiothérapie du cancer à Casablanca : techniques et déroulement | Dr Rita Bentahila",
+    titre_page="Radiothérapie du cancer à Casablanca | Dr Rita Bentahila",
     intro="La <strong>radiothérapie</strong> utilise des rayons dirigés avec précision sur la tumeur pour détruire les "
           "cellules cancéreuses, en protégeant au mieux les organes voisins. Elle est utilisée dans plus de la moitié "
           "des cancers, seule ou avec d'autres traitements. Les séances sont courtes et indolores.",

@@ -5,7 +5,7 @@ H1_NOUVEAU = "<h1>Prévention du cancer&nbsp;: les gestes qui réduisent le risq
 CONTENT = {
     "fichier": "prevention-cancer-casablanca.html",
     "fin": r"<div class=pnrow>",
-    "titre_page": "Prévention du cancer : facteurs de risque, vaccins et dépistage | Dr Rita Bentahila",
+    "titre_page": "Prévention du cancer : risques, vaccins, dépistage | Dr Bentahila",
     "headline": "Prévention du cancer : les gestes qui réduisent le risque",
     "fil": "Prévention du cancer",
     "remplacements": [(H1_ANCIEN, H1_NOUVEAU)],

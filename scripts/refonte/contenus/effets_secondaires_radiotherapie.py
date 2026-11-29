@@ -5,7 +5,7 @@ H1_NOUVEAU = "<h1 class=pg-h1>Effets secondaires de la radiothérapie : à quoi 
 CONTENT = {
     "fichier": "effets-secondaires-radiotherapie-casablanca.html",
     "fin": r"<div class=pnrow>",
-    "titre_page": "Effets secondaires de la radiothérapie : fatigue, peau, zone traitée | Dr Rita Bentahila",
+    "titre_page": "Effets secondaires de la radiothérapie | Dr Rita Bentahila",
     "remplacements": [(H1_ANCIEN, H1_NOUVEAU)],
     "headline": "Effets secondaires de la radiothérapie : à quoi s'attendre et comment les soulager",
     "fil": "Effets secondaires de la radiothérapie",

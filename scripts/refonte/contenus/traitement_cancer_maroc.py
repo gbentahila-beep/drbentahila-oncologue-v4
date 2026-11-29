@@ -2,7 +2,7 @@
 CONTENT = {
     "fichier": "traitement-cancer-maroc.html",
     "fin": r"<div class=pnrow>",
-    "titre_page": "Venir se faire soigner d'un cancer au Maroc : guide pratique | Dr Rita Bentahila",
+    "titre_page": "Se soigner d'un cancer au Maroc : guide pratique | Dr Bentahila",
     "headline": "Venir se faire soigner d'un cancer au Maroc : guide pratique",
     "remplacements": [("<h1 class=pg-h1>Venir se faire soigner d'un cancer au Maroc : guide pratique pour patients "
                        "d'Afrique francophone</h1>",

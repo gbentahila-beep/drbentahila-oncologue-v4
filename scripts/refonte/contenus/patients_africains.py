@@ -4,7 +4,7 @@ from _modele_d import grille
 CONTENT = {
     "fichier": "patients-africains-cancer-maroc.html",
     "fin": r"<div class=pnrow>",
-    "titre_page": "Se faire soigner du cancer au Maroc depuis l'Afrique | Dr Rita Bentahila, Casablanca",
+    "titre_page": "Se faire soigner du cancer au Maroc depuis l'Afrique",
     "headline": "Se faire soigner du cancer au Maroc : patients d'Afrique francophone",
     "remplacements": [("<h1 class=pg-h1>Se faire soigner du cancer au Maroc — Patients d'Afrique francophone à "
                        "Casablanca</h1>",

@@ -4,7 +4,7 @@ from _modele_d import page_d
 CONTENT = page_d(
     fichier="cancer-poumon-casablanca.html",
     titre_grille="Choisissez votre type de cancer du poumon",
-    titre_page="Cancer du poumon à Casablanca : types, symptômes et traitements | Dr Rita Bentahila",
+    titre_page="Cancer du poumon à Casablanca : types et traitements | Dr Bentahila",
     intro="Il existe deux grands types de <strong>cancer du poumon</strong>, qui ne se traitent pas de la même façon : "
           "le cancer « non à petites cellules », le plus fréquent, et le cancer « à petites cellules ». C'est la "
           "biopsie qui indique le type. Choisissez ci-dessous celui qui vous concerne pour accéder au guide patient "

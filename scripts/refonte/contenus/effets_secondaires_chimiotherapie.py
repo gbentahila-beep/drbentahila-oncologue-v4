@@ -5,7 +5,7 @@ H1_NOUVEAU = "<h1 class=pg-h1>Effets secondaires de la chimiothérapie : les rec
 CONTENT = {
     "fichier": "effets-secondaires-chimiotherapie-casablanca.html",
     "fin": r"<div class=pnrow>",
-    "titre_page": "Effets secondaires de la chimiothérapie : nausées, fatigue, cheveux | Dr Rita Bentahila",
+    "titre_page": "Effets secondaires de la chimiothérapie | Dr Rita Bentahila",
     "remplacements": [(H1_ANCIEN, H1_NOUVEAU)],
     "sommaire": [],
     "reponse": (
