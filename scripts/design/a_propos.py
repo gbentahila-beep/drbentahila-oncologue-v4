@@ -20,7 +20,7 @@ FAQ_AP = [
      "Le Dr Rita Bentahila est oncologue-radiothérapeute à Casablanca. Docteur en médecine et spécialiste en "
      "oncologie-radiothérapie de Sorbonne Université, elle a fait son internat à l'Institut Gustave Roussy, à "
      "l'Institut Curie, à l'Hôpital Européen Georges-Pompidou, à l'Hôpital Saint-Louis, à la Pitié-Salpêtrière et au "
-     "CHUV de Lausanne, puis a exercé comme assistante spécialisée à l'Institut Bergonié de Bordeaux. Elle est membre "
+     "CHUV de Lausanne, puis a exercé comme médecin à l'Institut Bergonié de Bordeaux. Elle est membre "
      "de la SFjRO, de l'AERIO, de l'ESTRO et de la SSRO.", None),
     ("Quelles langues parle-t-elle ?", "Les consultations se font en français, en arabe et en anglais.", None),
     ("Où consulter le Dr Bentahila à Casablanca ?",
@@ -44,8 +44,8 @@ FAQ_AP = [
 DESCRIPTION = ("Oncologue-radiothérapeute à Casablanca (Hôpital Universitaire International Cheikh Khalifa Ibn Zaid et "
                "Hôpital Général de Casablanca). Docteur en médecine et DES d'oncologie-radiothérapie de Sorbonne "
                "Université (Paris). Internat à l'Institut Gustave Roussy, l'Institut Curie, l'Hôpital Européen "
-               "Georges-Pompidou, l'Hôpital Saint-Louis, la Pitié-Salpêtrière et au CHUV (Lausanne) ; assistante "
-               "spécialisée à l'Institut Bergonié (Bordeaux). Radiothérapie et traitements médicaux du cancer.")
+               "Georges-Pompidou, l'Hôpital Saint-Louis, la Pitié-Salpêtrière et au CHUV (Lausanne) ; médecin à "
+               "l'Institut Bergonié (Bordeaux). Radiothérapie et traitements médicaux du cancer.")
 
 
 def jsonld(t):
@@ -90,7 +90,7 @@ def contenu():
 </div></div>'''
 
     essentiel = '''<section class="blk blk-intro"><h2 id="essentiel">En bref</h2><ul>
-<li><strong>Formation</strong>&nbsp;: Docteur en médecine et spécialiste en oncologie-radiothérapie (Sorbonne Université, Paris) · Internat à l'Institut Gustave Roussy, l'Institut Curie, l'Hôpital Européen Georges-Pompidou, l'Hôpital Saint-Louis, la Pitié-Salpêtrière et au CHUV (Lausanne) · Assistante spécialisée à l'Institut Bergonié (Bordeaux).</li>
+<li><strong>Formation</strong>&nbsp;: Docteur en médecine et spécialiste en oncologie-radiothérapie (Sorbonne Université, Paris) · Internat à l'Institut Gustave Roussy, l'Institut Curie, l'Hôpital Européen Georges-Pompidou, l'Hôpital Saint-Louis, la Pitié-Salpêtrière et au CHUV (Lausanne) · Médecin à l'Institut Bergonié (Bordeaux).</li>
 <li><strong>Consultations</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>
 <li><strong>Contact</strong>&nbsp;: <a href="tel:+212694153190">+212 6 94 15 31 90</a> · <a href="https://wa.me/212694153190" rel="noopener" target="_blank">WhatsApp</a></li>
 </ul></section>'''
@@ -107,7 +107,7 @@ def contenu():
 </ul></span></li>
 <li><b>2022 · Docteur en médecine, Sorbonne Université</b><span>Thèse réalisée à l'<strong>Institut Curie</strong> sur la radiothérapie de rattrapage guidée par l'imagerie après chirurgie du cancer de la prostate.</span></li>
 <li><b>2022 · Certification aux bonnes pratiques de la recherche clinique</b><span>Centre Hospitalier Universitaire Vaudois (CHUV), Lausanne.</span></li><li><b>2023 · Diplôme d'études spécialisées (DES) d'oncologie-radiothérapie</b><span>Sorbonne Université.</span></li><li><b>2023 · Formation nationale à la radioprotection des patients</b><span>Paris.</span></li>
-<li><b>2023 – 2024 · Assistante spécialisée, Institut Bergonié</b><span>Centre de lutte contre le cancer de Bordeaux, service d'oncologie-radiothérapie.</span></li>
+<li><b>2023 – 2024 · Médecin à l'Institut Bergonié</b><span>Centre de lutte contre le cancer de Bordeaux, service d'oncologie-radiothérapie.</span></li>
 <li><b>Aujourd'hui · Casablanca</b><span>Hôpital Universitaire International Cheikh Khalifa Ibn Zaid et Hôpital Général de Casablanca.</span></li>
 </ol>
 <h3>Sociétés savantes</h3>
