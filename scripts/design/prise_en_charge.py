@@ -23,6 +23,9 @@ EST_GENERAL = ("<li><strong>Est-ce pris en charge ?</strong> En grande partie, s
                "(ALD), à demander, réduit fortement la part restant à votre charge.</li>")
 
 EST_SPECIFIQUE = {
+    "radiotherapie-externe-casablanca.html":
+        EST_GENERAL.replace("</li>", " Selon la technique utilisée (IMRT, VMAT), un supplément peut être demandé ; il "
+                                     "est parfois pris en charge par les mutuelles et complémentaires.</li>"),
     "chimiotherapie-casablanca.html":
         "<li><strong>Est-ce pris en charge ?</strong> Oui, selon votre couverture (" + CAISSES + "), après un "
         "accord préalable envoyé avant la première séance : vous n'avancez pas les frais. La reconnaissance en ALD, à "
@@ -42,12 +45,10 @@ EST_SPECIFIQUE = {
         "accord préalable de votre caisse.</li>",
     "radiotherapie-igrt-casablanca.html":
         "<li><strong>Est-ce pris en charge ?</strong> Le guidage par l'image fait partie du traitement de "
-        "radiothérapie et suit les mêmes règles : accord préalable, taux selon votre couverture. Selon la technique, "
-        "un supplément peut rester à votre charge.</li>",
+        "radiothérapie et suit les mêmes règles : accord préalable, taux selon votre couverture.</li>",
     "radiotherapie-stereotaxique-sbrt-casablanca.html":
         "<li><strong>Est-ce pris en charge ?</strong> Comme la radiothérapie classique, après accord préalable de "
-        "votre caisse. Selon la technique, un supplément peut rester à votre charge : renseignez-vous avant de "
-        "commencer.</li>",
+        "votre caisse.</li>",
 }
 
 PEC = ("<li><strong>Prise en charge :</strong> la consultation se règle sur place et le médecin remplit la feuille "

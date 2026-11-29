@@ -28,7 +28,7 @@ FAQ_AP = [
      "Casablanca (Sidi Bernoussi), du lundi au vendredi, sur rendez-vous au +212 6 94 15 31 90.",
      ("contact", "Prendre rendez-vous")),
     ("Quelles assurances et mutuelles sont acceptées ?",
-     "La consultation se règle sur place ; le médecin remplit la feuille de soins de votre mutuelle. La radiothérapie "
+     "La radiothérapie "
      "et la chimiothérapie sont prises en charge par votre caisse (CNSS, qui gère l'AMO, CNOPS, FAR) ou votre "
      "mutuelle privée (AXA, RMA, Wafa Assurance, Sanlam, MGPAP, MAMDA…), après accord préalable et sans avance de "
      "frais. La reconnaissance en ALD, à demander à votre caisse, réduit fortement le reste à charge. Le secrétariat "
@@ -99,14 +99,14 @@ def contenu():
 <li><b>2012 – 2018 · Études de médecine</b><span>Faculté de médecine de l'<strong>Université François-Rabelais</strong> (Tours). Master 1 de biologie cellulaire, physiologie et pathologie (2016) et stage de recherche clinique à l'Université Thammasat (Bangkok, 2016).</span></li>
 <li><b>2018 – 2023 · Internat en oncologie-radiothérapie, Sorbonne Université</b><span>Une formation dans les grands centres de référence&nbsp;:
 <ul class=frise-l>
-<li><strong>Institut Gustave Roussy</strong> (Villejuif)&nbsp;: oncologie médicale, imagerie médicale, curiethérapie gynécologique et urologique</li>
+<li><strong>Institut Gustave Roussy</strong> (Villejuif)&nbsp;:<ul class=frise-l2><li>oncologie médicale</li><li>imagerie médicale</li><li>curiethérapie gynécologique et urologique</li><li>radiothérapie</li></ul></li>
 <li><strong>Institut Curie</strong> (Saint-Cloud) et centre de protonthérapie d'Orsay</li>
 <li><strong>Hôpital Européen Georges-Pompidou</strong> et <strong>Hôpital Saint-Louis</strong>, Paris</li>
 <li><strong>Centre Hospitalier Universitaire Vaudois (CHUV)</strong>, Lausanne&nbsp;: radiothérapie stéréotaxique</li>
 <li><strong>Hôpital de la Pitié-Salpêtrière</strong>, Paris</li>
 </ul></span></li>
 <li><b>2022 · Docteur en médecine, Sorbonne Université</b><span>Thèse réalisée à l'<strong>Institut Curie</strong> sur la radiothérapie de rattrapage guidée par l'imagerie après chirurgie du cancer de la prostate.</span></li>
-<li><b>2023 · Diplôme d'études spécialisées (DES) d'oncologie-radiothérapie</b><span>Sorbonne Université. Formation nationale à la radioprotection des patients (2023) et certification aux bonnes pratiques de la recherche clinique (CHUV, 2022).</span></li>
+<li><b>2022 · Certification aux bonnes pratiques de la recherche clinique</b><span>Centre Hospitalier Universitaire Vaudois (CHUV), Lausanne.</span></li><li><b>2023 · Diplôme d'études spécialisées (DES) d'oncologie-radiothérapie</b><span>Sorbonne Université.</span></li><li><b>2023 · Formation nationale à la radioprotection des patients</b><span>Paris.</span></li>
 <li><b>2023 – 2024 · Assistante spécialisée, Institut Bergonié</b><span>Centre de lutte contre le cancer de Bordeaux, service d'oncologie-radiothérapie.</span></li>
 <li><b>Aujourd'hui · Casablanca</b><span>Hôpital Universitaire International Cheikh Khalifa Ibn Zaid et Hôpital Général de Casablanca.</span></li>
 </ol>
@@ -144,7 +144,7 @@ def contenu():
                    f'<div class=avis-tete><span class=avis-note>5,0</span><span><span class=etoiles>★★★★★</span><br>'
                    f'<small>Avis vérifiés Google</small></span></div><div class="avis-grid ap-avis">{av}</div>')
 
-    infos = bloc("infos-pratiques", "Informations pratiques", f'''<ul><li><strong>Lieux</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li><li><strong>Prise en charge</strong>&nbsp;: consultation réglée sur place (le médecin remplit la feuille de soins de votre mutuelle) ; radiothérapie et chimiothérapie couvertes selon votre caisse (<strong>CNSS, CNOPS, FAR</strong>) ou votre mutuelle privée (AXA, RMA, Wafa Assurance, Sanlam…), après accord préalable. La demande d'<strong>ALD</strong> réduit votre reste à charge.</li><li><strong>Langues</strong>&nbsp;: consultations en français, arabe et anglais.</li></ul>
+    infos = bloc("infos-pratiques", "Informations pratiques", f'''<ul><li><strong>Lieux</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li><li><strong>Prise en charge</strong>&nbsp;: radiothérapie et chimiothérapie couvertes selon votre caisse (<strong>CNSS, CNOPS, FAR</strong>) ou votre mutuelle privée (AXA, RMA, Wafa Assurance, Sanlam…), après accord préalable. La demande d'<strong>ALD</strong> réduit votre reste à charge.</li><li><strong>Langues</strong>&nbsp;: consultations en français, arabe et anglais.</li></ul>
 <div class=cta-medical><div><div>Prendre rendez-vous</div><div>Hôpital Universitaire International Cheikh Khalifa, Casablanca &amp; Hôpital Général de Casablanca, Sidi Bernoussi · Casablanca</div></div><a href=tel:{TEL}>+212 6 94 15 31 90</a></div>''')
 
     fq = ""

@@ -66,7 +66,7 @@ FAQ = [
      "Le compte rendu de biopsie, les examens d'imagerie avec les images (CD ou clé USB), les comptes rendus "
      "d'opération s'il y en a eu, une prise de sang récente et la liste de vos médicaments."),
     ("Le traitement est-il pris en charge ?",
-     "La consultation se règle sur place ; le médecin remplit la feuille de soins de votre mutuelle. La radiothérapie et la chimiothérapie sont prises en charge selon votre caisse (CNSS, CNOPS, FAR ou mutuelle privée), après accord préalable et sans avance de frais. La reconnaissance en ALD, à demander, réduit fortement la part restant à votre charge."),
+     "La radiothérapie et la chimiothérapie sont prises en charge selon votre caisse (CNSS, CNOPS, FAR ou mutuelle privée), après accord préalable et sans avance de frais. La reconnaissance en ALD, à demander, réduit fortement la part restant à votre charge."),
     ("Puis-je demander un second avis ?",
      "Oui. Le Dr Bentahila relit votre dossier complet et vous dit si le traitement proposé lui paraît adapté ou s'il "
      "peut être discuté."),
@@ -116,6 +116,9 @@ CANCERS = [
 ]
 
 
+VIGNETTES = {'cancer-sein-casablanca': 'cancer-du-sein-maroc', 'cancer-prostate-casablanca': 'cancer-de-prostate-casablanca', 'cancer-poumon-casablanca': 'cancer-poumon-casablanca', 'cancers-gynecologiques-casablanca': 'cancer-gynecologique-casablanca', 'cancers-digestifs-casablanca': 'cancer-digestif-casablanca', 'cancers-orl-casablanca': 'cancer-ORL-casablanca', 'cancers-urologiques-casablanca': 'cancers-urologiques-casablanca', 'tumeurs-cerebrales-casablanca': 'tumeur-cerebrale-casablanca', 'metastases-casablanca': 'metastase-casablanca', 'sarcome-casablanca': 'sarcome-casablanca'}
+
+
 def e(t):
     return html.escape(t, quote=False)
 
@@ -126,7 +129,7 @@ def corps():
 
     hero = f'''<section class=h-hero><div class="ds-wrap h-hero-in"><div>
 <span class=eyebrow>Oncologue-radiothérapeute · Casablanca</span>
-<h1 class=hero-t>Dr Rita <span class=ton>Bentahila</span> — Oncologue et Radiothérapeute à Casablanca</h1>
+<h1 class=hero-t>Dr Rita <span class=ton>Bentahila</span> <span class=h1-role>Oncologue et Radiothérapeute à Casablanca</span></h1>
 <p class=h-promesse>Prise en charge de tous les cancers solides : <strong>sein</strong>, <strong>prostate</strong>, <strong>poumon</strong>, <strong>digestifs</strong>, <strong>gynécologiques</strong>, <strong>ORL</strong>, <strong>urologiques</strong>, <strong>tumeurs cérébrales</strong> et <strong>métastases</strong> — à l'<strong>Hôpital Cheikh Khalifa</strong> et à l'<strong>Hôpital Général de Casablanca</strong> (Sidi Bernoussi).</p>
 <div class=btns>{rdv_btn}{wa_btn}<a class=h-tel href=tel:{TEL}>{I_TEL}{TEL_AFF}</a></div>
 <p class=h-second>Déjà un diagnostic ? <a href=second-avis-cancer-maroc>Demander un second avis</a></p>
@@ -136,7 +139,7 @@ def corps():
 <li>{I_ETO}Avis patients : 5,0 sur Google</li>
 </ul></div>
 <figure class=h-portrait><picture><source type=image/webp srcset="dr-rita-bentahila-portrait-480.webp 480w, dr-rita-bentahila-portrait.webp 960w" sizes="(min-width:961px) 470px, 90vw"><img src=dr-rita-bentahila-portrait.jpg alt="Dr Rita Bentahila, oncologue radiothérapeute à Casablanca" width=960 height=1200 fetchpriority=high decoding=async></picture>
-<figcaption><b>Dr Rita Bentahila</b><span>Un accompagnement humain et coordonné, à chaque étape.</span></figcaption></figure>
+<figcaption><b>Dr Rita Bentahila</b><span>Oncologue-radiothérapeute</span></figcaption></figure>
 </div></section>'''
 
     situations = [
@@ -190,8 +193,10 @@ def corps():
 <p class=pq-lien><a class=btn-lien href=a-propos-casablanca>Voir le parcours du Dr Bentahila</a></p>
 </div></div></section>'''
 
-    ks = "".join(f'<a class=k href={h}><b>{t}</b><small>{d}</small><span class=k-fl aria-hidden=true>{I_LIEN}</span></a>'
-                 for h, t, d in CANCERS)
+    ks = "".join(f'<a class="k k-photo" href={h}><span class=k-img><picture><source srcset={VIGNETTES[h]}.webp '
+                 f'type=image/webp><img src={VIGNETTES[h]}.jpg alt="" width=320 height=200 loading=lazy '
+                 f'decoding=async></picture></span><b>{t}</b><small>{d}</small><span class=k-fl aria-hidden=true>'
+                 f'{I_LIEN}</span></a>' for h, t, d in CANCERS)
     sec_cancers = f'''<section class=sec><div class=ds-wrap><div class=sec-tete-ligne><div class=sec-tete><span class=eyebrow>Cancers traités</span>
 <h2>Cancers pris en charge</h2><p>Choisissez votre cancer pour découvrir les examens, les traitements et le déroulement de la prise en charge.</p></div>
 <a class="btn btn-o" href=cancers-casablanca>Voir tous les cancers</a></div><div class=k-grid>{ks}</div></div></section>'''
@@ -304,7 +309,8 @@ def construire(src, dst):
     # contrôles : titre, description, canonical, H1 inchangés
     for motif in [r"<title>.*?</title>", r'<meta content="[^"]*" name=description>', r'<link rel="canonical"[^>]*>']:
         assert re.search(motif, s).group(0) == re.search(motif, n).group(0), motif
-    h1 = lambda x: re.sub(r"<[^>]+>", "", re.search(r"<h1[^>]*>(.*?)</h1>", x, re.S).group(1))
+    # le tiret avant « Oncologue » a été retiré à la demande du client (nov. 2026) : comparaison sans tiret
+    h1 = lambda x: " ".join(re.sub(r"<[^>]+>|—", " ", re.search(r"<h1[^>]*>(.*?)</h1>", x, re.S).group(1)).split())
     assert h1(s) == h1(n), (h1(s), h1(n))
     open(dst, "w", encoding="utf-8").write(n)
     print("ok", dst)

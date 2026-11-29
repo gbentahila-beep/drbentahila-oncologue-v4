@@ -77,8 +77,7 @@ page("radiotherapie-cancer-casablanca.html",
 
 page("radiotherapie-stereotaxique-sbrt-casablanca.html",
      Q("Est-elle prise en charge ?",
-       "Oui, comme la radiothérapie classique : accord préalable de votre caisse, taux selon votre couverture. Selon "
-       "la technique, un supplément peut rester à votre charge."))
+       "Oui, comme la radiothérapie classique : accord préalable de votre caisse, taux selon votre couverture."))
 
 page("radiotherapie-vs-chimiotherapie-casablanca.html",
      Q("Sont-ils pris en charge au Maroc ?",

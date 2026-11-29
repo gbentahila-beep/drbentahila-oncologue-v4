@@ -102,7 +102,7 @@ def radiotherapie():
          "change le tarif, pas le principe de la prise en charge."),
         ("La radiothérapie stéréotaxique (SBRT) et la curiethérapie sont-elles couvertes ?",
          "Elles suivent le même principe que la radiothérapie classique : accord préalable de votre caisse, taux "
-         "selon votre couverture. Selon la technique, un supplément peut être demandé."),
+         "selon votre couverture."),
         ("Pourquoi un supplément peut-il être demandé ?",
          "Certaines techniques, comme l'IMRT ou la radiothérapie en arc (VMAT), peuvent entraîner un supplément qui "
          "n'est pas couvert par votre caisse. Renseignez-vous avant le début du traitement."),
