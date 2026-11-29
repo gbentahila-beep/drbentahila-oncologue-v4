@@ -22,7 +22,7 @@ CONTENT = page_e(
         "le compte rendu de l'endoscopie (coloscopie ou fibroscopie) et de la biopsie (anatomopathologie) ;",
         "le scanner et, pour le rectum, l'IRM du bassin, avec les images ;",
         "le compte rendu d'opération si vous avez été opéré ;",
-        "une prise de sang récente, avec les marqueurs si dosés, vos autres maladies et médicaments.",
+        "une prise de sang récente, avec les marqueurs s'ils ont été dosés, vos autres maladies et médicaments.",
     ],
     durees=[
         ["Avis et examens complémentaires", "Quelques jours"],

@@ -24,7 +24,7 @@ CONTENT = page_e(
     ],
     durees=[
         ["Avis et examens complémentaires", "Quelques jours"],
-        ["Radiothérapie après chirurgie", "Le plus souvent une à quatre semaines"],
+        ["Radiothérapie après chirurgie", "Le plus souvent trois à cinq semaines, parfois une seule"],
         ["Chimiothérapie", "Plusieurs mois : parfois une partie des cures peut se faire dans votre pays"],
     ],
     sur_place="Venir accompagnée est conseillé. Pendant la radiothérapie, les séances ont lieu en semaine : le week-end "
@@ -40,7 +40,7 @@ CONTENT = page_e(
          "Oui. L'opération et la chimiothérapie peuvent être faites dans votre pays, et la radiothérapie à "
          "Casablanca."),
         ("Combien de temps faut-il rester pour une radiothérapie du sein ?",
-         "Le plus souvent une à quatre semaines, selon le schéma proposé."),
+         "Le plus souvent trois à cinq semaines, parfois une seule, selon le schéma proposé."),
         ("Quels documents envoyer ?",
          "Les comptes rendus de biopsie et d'opération, l'imagerie avec les images, et les traitements déjà reçus."),
         ("L'hormonothérapie peut-elle être suivie dans mon pays ?",
