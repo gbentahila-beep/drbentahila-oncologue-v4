@@ -641,3 +641,13 @@ footer strong{color:#fff;font-weight:600}
 .ap-avis .avis{background:var(--fond)}
 .blk .avis-tete{margin-top:-.2rem}
 @media (max-width:640px){.ap-2photos{grid-template-columns:1fr}.ap-2photos img{height:240px}}
+.frise-l{margin:.5rem 0 0;padding-left:1.1rem;font-size:.95rem;color:var(--texte)}
+.frise-l li{margin:.3rem 0}
+.publis{margin:.6rem 0 1rem;padding-left:1.3rem;display:grid;gap:.7rem}
+.publis li{margin:0}
+.publis b{display:block;font:700 .98rem/1.4 var(--f-titre);color:var(--nuit)}
+.publis span{font-size:.9rem;color:var(--doux)}
+.frise .frise-l{list-style:disc}
+.frise .frise-l li{position:static;padding:0;margin:.35rem 0}
+.frise .frise-l li::before{content:none}
+.frise .frise-l li::marker{color:var(--ciel)}
