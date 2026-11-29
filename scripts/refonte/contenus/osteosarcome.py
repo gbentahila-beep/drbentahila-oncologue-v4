@@ -23,7 +23,7 @@ CONTENT = page_a(
         "une douleur osseuse qui ne passe pas en quelques semaines doit faire faire une radiographie.</p>"
         "<h3>Une prise en charge spécialisée</h3>"
         "<p>C'est un cancer rare : la biopsie, la chimiothérapie et la chirurgie doivent être réalisées par une équipe "
-        "habituée aux sarcomes des os.</p>"
+        "habituée aux sarcomes des os. Les enfants sont suivis dans des centres pédiatriques spécialisés ; le Dr Bentahila reçoit les adultes.</p>"
     ),
     examens=[
         ["Radiographie et IRM de l'os", "Voir la tumeur et son étendue"],

@@ -23,7 +23,7 @@ CONTENT = page_a(
         "à la radiothérapie, ce qui permet de combiner ces traitements.</p>"
         "<h3>Une prise en charge spécialisée</h3>"
         "<p>C'est un cancer rare, traité dans un centre habitué aux sarcomes, avec une équipe qui associe chirurgien, "
-        "oncologue et radiothérapeute.</p>"
+        "oncologue et radiothérapeute. Les enfants sont suivis dans des centres pédiatriques spécialisés ; le Dr Bentahila reçoit les adultes.</p>"
     ),
     examens=[
         ["IRM de la zone atteinte", "Voir la tumeur et son étendue"],
