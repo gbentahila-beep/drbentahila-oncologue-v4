@@ -38,7 +38,7 @@ CONTENT = page_a(
     ],
     traitements=(
         "<h3>La radiothérapie, traitement principal</h3>"
-        "<p>Une <a href=\"radiotherapie-externe-casablanca\">radiothérapie de haute précision</a> (IMRT) traite la "
+        "<p>Une <a href=\"radiotherapie-externe-casablanca\">radiothérapie de haute précision</a> traite la "
         "tumeur et les ganglions du cou, en protégeant au mieux les glandes salivaires, l'oreille interne et les nerfs "
         "voisins. Les séances ont lieu tous les jours de la semaine pendant environ 7 semaines, avec un masque sur "
         "mesure qui garantit la précision.</p>"
