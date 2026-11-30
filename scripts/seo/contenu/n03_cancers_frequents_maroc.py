@@ -60,7 +60,8 @@ P = {
     "chapo": "<strong>Au Maroc, le cancer du sein est le plus fréquent et le cancer du poumon le plus mortel.</strong> Selon les "
              "estimations 2024 du Centre international de recherche sur le cancer (CIRC, OMS), 47 944 nouveaux cas de cancer et "
              "26 459 décès sont survenus dans l'année. Voici ce que disent ces chiffres, et ce qu'ils changent pour vous.",
-    "image": {"base": "prevention-depistage-casablanca", "avif": True, "alt": "Les cancers les plus fréquents au Maroc"},
+    "image": {"base": "cancers-plus-frequents-maroc", "avif": True,
+              "alt": "Graphique : les 5 cancers les plus fréquents au Maroc en 2024 (sein, poumon, côlon-rectum, prostate, thyroïde), source CIRC GLOBOCAN 2024"},
     "blocs": [
         {"id": "essentiel", "court": "L'essentiel en 30 secondes", "titre": "L'essentiel en 30 secondes", "html":
             '<div class="cp-intro"><ul>'
@@ -196,4 +197,9 @@ if __name__ == "__main__":
     i, j = h.find("<main"), h.find("</main>")
     m = re.sub(r"(?<=\d) (?=\d{3}\b)", "\u00a0", h[i:j])
     m = re.sub(r"(?<=\d) %", "\u00a0%", m)
+    m = m.replace("Maroc : les chiffres 2024</h1>", "Maroc\u00a0: les chiffres 2024</h1>")
+    # L'image est un graphique : elle ne doit pas être recadrée par le cadre 4/3 (2/1 sur mobile) de l'en-tête.
+    a = 'class="pg-img" decoding="async"'
+    assert m.count(a) == 1
+    m = m.replace(a, 'class="pg-img" height="800" width="1200" style="aspect-ratio:3/2;object-fit:contain" decoding="async"')
     open(f, "w", encoding="utf-8").write(h[:i] + m + h[j:])
