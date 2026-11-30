@@ -2,7 +2,8 @@
 Requêtes couvertes : gray radiothérapie, gy radiothérapie, radiothérapie 50 gy, boost radiothérapie, radiothérapie fractionnée,
 hypofractionnée, schéma, durée du traitement, radiothérapie tous les jours.
 Schémas cités = schémas de référence publiés (START, FAST-Forward, CHHiP, RECORAD) ; cohérents avec les pages du site
-(sein 3 à 5 semaines, prostate 4 à 8 semaines ou 5 séances, rectum 1 à 5 semaines)."""
+(sein 3 à 5 semaines, prostate 4 à 8 semaines ou 5 séances, rectum 1 à 5 semaines).
+Prostate : 20 à 28 séances (précision du Dr, 30/11/2026)."""
 import sys
 sys.path.insert(0, "scripts/seo")
 from nouvelle_page import ecrire_page  # noqa: E402
@@ -18,8 +19,8 @@ TABLEAU = (
     '<div class="tbl-wrap"><table class="empile"><thead><tr>' + "".join(f"<th>{e}</th>" for e in E) + "</tr></thead><tbody>"
     + ligne('<a href="cancer-sein-casablanca">Sein</a>, après une chirurgie conservatrice',
             "15 séances, parfois 5 ; un complément (boost) peut s'ajouter", "3 semaines, parfois 1 semaine")
-    + ligne('<a href="cancer-prostate-casablanca">Prostate</a>', "20 séances environ, ou 5 en stéréotaxie",
-            "4 semaines, ou 1 à 2 semaines")
+    + ligne('<a href="cancer-prostate-casablanca">Prostate</a>', "20 à 28 séances environ, ou 5 en stéréotaxie",
+            "4 à 6 semaines, ou 1 à 2 semaines")
     + ligne('<a href="cancer-rectum-casablanca">Rectum</a>, avant l\'opération',
             "5 séances, ou 25 séances avec une chimiothérapie", "1 semaine, ou 5 semaines")
     + ligne('<a href="cancer-col-uterus-casablanca">Col de l\'utérus</a>',
@@ -35,7 +36,7 @@ P = {
     "titre": "Dose de radiothérapie : le Gray, les séances et le boost",
     "description": "Dose de radiothérapie expliquée : le Gray (Gy), pourquoi des séances chaque jour, combien de séances selon le "
                    "cancer, hypofractionnement et boost.",
-    "ariane": [("Accueil", "/"), ("Traitements", "traitements-cancer-casablanca"), ("Radiothérapie", "radiotherapie-cancer-casablanca")],
+    "ariane": [("Accueil", "/"), ("Articles", "articles-cancer-casablanca")],
     "ariane_courant": "Dose et nombre de séances",
     "surtitre": "Radiothérapie",
     "h1": "Dose de radiothérapie : comprendre le Gray, le nombre de séances et le boost",

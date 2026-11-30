@@ -1,6 +1,7 @@
 """Nouvelle page (Google Ads, nov. 2026) : les types de chimiothérapie selon le moment et le but.
 Requêtes couvertes : chimiothérapie adjuvante, néo adjuvante, palliative, de confort, d'entretien, préventive, curative,
-d'induction, concomitante, « la chimiothérapie est-elle obligatoire ». Aucun nom de molécule."""
+d'induction, concomitante, « la chimiothérapie est-elle obligatoire ». Aucun nom de molécule.
+Place : hub Guides patients seulement (demande de l'utilisateur, 30/11/2026)."""
 import sys
 sys.path.insert(0, "scripts/seo")
 from nouvelle_page import ecrire_page  # noqa: E402
@@ -9,7 +10,7 @@ TABLEAU = (
     '<div class="tbl-wrap"><table class="empile"><thead><tr><th>Nom</th><th>Quand ?</th><th>Dans quel but ?</th></tr></thead><tbody>'
     '<tr><td data-label="Nom">Néoadjuvante</td><td data-label="Quand ?">Avant l\'opération</td>'
     '<td data-label="Dans quel but ?">Réduire la tumeur pour mieux l\'opérer</td></tr>'
-    '<tr><td data-label="Nom">Adjuvante (« préventive »)</td><td data-label="Quand ?">Après l\'opération</td>'
+    '<tr><td data-label="Nom">Adjuvante («\u00a0préventive\u00a0»)</td><td data-label="Quand ?">Après l\'opération</td>'
     '<td data-label="Dans quel but ?">Diminuer le risque de récidive</td></tr>'
     '<tr><td data-label="Nom">Concomitante</td><td data-label="Quand ?">En même temps que la radiothérapie</td>'
     '<td data-label="Dans quel but ?">Rendre la radiothérapie plus efficace</td></tr>'
@@ -25,7 +26,7 @@ P = {
     "titre": "Chimiothérapie adjuvante, néoadjuvante ou palliative ?",
     "description": "Chimiothérapie adjuvante, néoadjuvante, concomitante, palliative, d'entretien : à quel moment, dans quel but, "
                    "et ce que cela change pour vous.",
-    "ariane": [("Accueil", "/"), ("Traitements", "traitements-cancer-casablanca"), ("Chimiothérapie", "chimiotherapie-casablanca")],
+    "ariane": [("Accueil", "/"), ("Articles", "articles-cancer-casablanca")],
     "ariane_courant": "Les types de chimiothérapie",
     "surtitre": "Chimiothérapie",
     "h1": "Chimiothérapie adjuvante, néoadjuvante, palliative : quelles différences ?",
@@ -42,7 +43,8 @@ P = {
             "<li><strong>Concomitante</strong> : en même temps que la radiothérapie, pour la rendre plus efficace.</li>"
             "<li><strong>Palliative</strong> : quand le cancer s'est étendu, pour le contrôler et vivre mieux, parfois pendant des "
             "années. Ce n'est pas un traitement de fin de vie.</li>"
-            "<li><strong>D'entretien</strong> : un traitement plus léger, pour garder le bénéfice obtenu.</li></ul></div>" + TABLEAU},
+            "<li><strong>D'entretien</strong> : un traitement plus léger, pour garder le bénéfice obtenu.</li></ul></div>"},
+        {"id": "tableau", "court": "En un coup d'œil", "titre": "Les cinq types en un coup d'œil", "html": TABLEAU},
         {"id": "neoadjuvante", "court": "Néoadjuvante", "titre": "La chimiothérapie néoadjuvante : avant l'opération", "html":
             "<p>Elle est donnée <strong>avant la chirurgie</strong>. Elle a plusieurs avantages :</p><ul>"
             "<li>réduire la taille de la tumeur, pour rendre l'opération possible ou moins étendue : par exemple, garder le sein au lieu "

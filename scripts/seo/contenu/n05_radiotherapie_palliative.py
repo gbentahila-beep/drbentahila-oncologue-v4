@@ -27,7 +27,7 @@ P = {
     "titre": "Radiothérapie palliative à Casablanca : soulager la douleur",
     "description": "Radiothérapie palliative à Casablanca : soulager une douleur osseuse, un saignement ou une compression, en "
                    "quelques séances. Pour qui, résultats, effets.",
-    "ariane": [("Accueil", "/"), ("Traitements", "traitements-cancer-casablanca"), ("Radiothérapie", "radiotherapie-cancer-casablanca")],
+    "ariane": [("Accueil", "/"), ("Articles", "articles-cancer-casablanca")],
     "ariane_courant": "Radiothérapie palliative",
     "surtitre": "Radiothérapie",
     "h1": "Radiothérapie palliative à Casablanca : soulager la douleur et les symptômes",
