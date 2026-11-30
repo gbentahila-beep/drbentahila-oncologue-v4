@@ -1,0 +1,34 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Cancers les plus fréquents au Maroc</title>
+<style>
+@font-face{font-family:"Inter";src:url(../../../fonts/Inter2-latin-400.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Inter";src:url(../../../fonts/Inter2-latin-600.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Plus Jakarta Sans";src:url(../../../fonts/PlusJakartaSans-latin-800.woff2) format("woff2");font-weight:800}
+@font-face{font-family:"Plus Jakarta Sans";src:url(../../../fonts/PlusJakartaSans-latin-700.woff2) format("woff2");font-weight:700}
+:root{--nuit:#0b2f57;--bleu:#0f5a9e;--ciel:#5db4ee;--fond:#f4f7fb;--texte:#1a2b3f;--doux:#56677b;--trait:#dde6f0}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:800px;background:var(--fond);font-family:Inter,sans-serif;color:var(--texte)}
+.c{position:absolute;inset:40px;background:#fff;border-radius:28px;padding:56px 64px 48px;border:1px solid var(--trait);display:flex;flex-direction:column}
+.eb{font:600 20px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--bleu)}
+h1{font:800 50px/1.1 "Plus Jakarta Sans";color:var(--nuit);margin-top:14px;letter-spacing:-.01em}
+.st{font:400 24px Inter;color:var(--doux);margin-top:12px}
+.bars{margin-top:40px;display:flex;flex-direction:column;gap:22px;flex:1}
+.r{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:24px}
+.n{font:700 28px "Plus Jakarta Sans";color:var(--texte);text-align:right}
+.t{display:flex;align-items:center;gap:18px}
+.b{height:44px;background:var(--nuit);border-radius:0 6px 6px 0}
+.v{font:600 26px Inter;color:var(--texte);white-space:nowrap}
+.v small{font:400 22px Inter;color:var(--doux);margin-left:6px}
+.f{display:flex;justify-content:space-between;font:400 19px Inter;color:var(--doux);border-top:1px solid var(--trait);padding-top:18px}
+.f b{font-weight:600;color:var(--nuit)}
+</style></head><body><div class="c">
+<div class="eb">Maroc · estimations 2024</div>
+<h1>Les 5 cancers les plus fréquents au Maroc</h1>
+<p class="st">Nouveaux cas estimés en 2024, hommes et femmes confondus</p>
+<div class="bars" id="bars"></div>
+<div class="f"><span>Source : CIRC (OMS), GLOBOCAN 2024 · 47 944 nouveaux cas au total</span><b>drbentahila-oncologue.ma</b></div>
+</div>
+<script>
+const d=[["Sein",10410,"21,7"],["Poumon",6101,"12,7"],["Côlon-rectum",4040,"8,4"],["Prostate",3533,"7,4"],["Thyroïde",3209,"6,7"]];
+const max=10410,W=560,fmt=n=>n.toLocaleString("fr-FR").replace(/ /g," ");
+document.getElementById("bars").innerHTML=d.map(([n,v,p])=>`<div class="r"><div class="n">${n}</div><div class="t"><div class="b" style="width:${Math.round(v/max*W)}px"></div><div class="v">${fmt(v)}<small>(${p} %)</small></div></div></div>`).join("");
+</script></body></html>

@@ -1,42 +1,19 @@
-# Robots.txt — Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
+# Robots.txt — Dr Rita Bentahila — Oncologue radiothérapeute à Casablanca
 # https://drbentahila-oncologue.ma
+#
+# Une seule règle pour tous les robots (moteurs de recherche et moteurs IA compris) :
+# tout le site est ouvert, sauf les adresses techniques ci-dessous.
 
 User-agent: *
 Allow: /
 Disallow: /tmp/
+Disallow: /scripts/
 Disallow: /*.json$
 Disallow: /*?sort=
 Disallow: /*?filter=
 Disallow: /*?envoye=
-Crawl-delay: 1
 
-# Sitemap declared once for all crawlers
-Sitemap: https://drbentahila-oncologue.ma/sitemap.xml
-
-# Major search engines — explicit allow
-User-agent: Googlebot
-Allow: /
-Allow: /ar/
-
-User-agent: Googlebot-Image
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: Slurp
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-# Aggressive SEO/scraping bots — throttled
+# Robots d'outils SEO très gourmands : ralentis (sans effet sur Google ni sur les moteurs IA)
 User-agent: AhrefsBot
 Crawl-delay: 10
 
@@ -51,3 +28,5 @@ Crawl-delay: 10
 
 User-agent: PetalBot
 Crawl-delay: 10
+
+Sitemap: https://drbentahila-oncologue.ma/sitemap.xml

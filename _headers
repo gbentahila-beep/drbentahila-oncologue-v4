@@ -1,31 +1,37 @@
-# Self-hosted fonts — immutable cache (hashed filenames)
+# En-têtes de sécurité — toutes les réponses
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+# Polices auto-hébergées — cache long (changer le nom du fichier si la police change)
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Deferred CSS — short cache + revalidate so content updates propagate
-# (filenames are hashed but currently not regenerated on content change)
+# Feuille de style — cache court, revalidée (le paramètre ?v=N force le rechargement)
 /css/*
   Cache-Control: public, max-age=600, must-revalidate
 
-# Drawer / nav JS — short cache + revalidate (small file, frequent fixes)
+# Script du menu — cache court, revalidé
 /js/*
   Cache-Control: public, max-age=600, must-revalidate
 
-# AVIF / WebP image variants — long cache
+# Images — 7 jours (une photo remplacée sous le même nom est vue en moins d'une semaine)
 /*.avif
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=604800
 /*.webp
-  Cache-Control: public, max-age=31536000, immutable
-
-# JS assets
-/cookie-consent.js
+  Cache-Control: public, max-age=604800
+/*.jpg
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=604800
+/assets/*
   Cache-Control: public, max-age=604800
 
-# HTML — short cache, must revalidate
-/*.html
-  Cache-Control: public, max-age=3600, must-revalidate
+# Pages HTML : réglage par défaut de Netlify (toujours revalidées), aucune règle ici.
 
-# Sitemap & robots — short cache
+# Sitemap et robots — cache court
 /sitemap.xml
   Cache-Control: public, max-age=3600
 /robots.txt

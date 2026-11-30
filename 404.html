@@ -4,212 +4,44 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="robots" content="noindex,follow">
-<title>Page introuvable — Dr Rita Bentahila, Oncologue Radiothérapeute Casablanca</title>
+<title>Page introuvable | Dr Rita Bentahila</title>
 <meta name="description" content="La page demandée est introuvable. Retournez à l'accueil du site du Dr Rita Bentahila, oncologue radiothérapeute à Casablanca.">
-
+<link rel=icon href=/favicon.ico sizes=48x48><link rel=icon href=/assets/logo/logo.svg type=image/svg+xml><link rel=apple-touch-icon href=/assets/logo/apple-touch-icon.png><meta name=theme-color content="#0b2f57">
+<link rel=preload href=/fonts/PlusJakartaSans-latin-800.woff2 as=font type=font/woff2 crossorigin>
+<link href=/css/ds.css?v=5 rel=stylesheet>
 <style>
-:root{
-  --navy:#002b5c;
-  --accent:#00a3e0;
-  --sky:#0080cc;
-  --teal:#007b8a;
-  --bg:#f5f8fc;
-  --text:#1b2a3b;
-  --gray:#5e6e82;
-  --border:#d8e4ee;
-  --light:#eef6fc;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html,body{height:100%}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  display:flex;
-  flex-direction:column;
-  min-height:100vh;
-  line-height:1.55;
-  -webkit-font-smoothing:antialiased;
-}
-.wrap{
-  flex:1;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:2rem 1.25rem;
-}
-.card{
-  max-width:640px;
-  width:100%;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:3rem 2.25rem;
-  text-align:center;
-  box-shadow:0 4px 24px rgba(0,43,92,.06);
-}
-.brand{
-  font-size:.78rem;
-  letter-spacing:.18em;
-  text-transform:uppercase;
-  color:var(--gray);
-  margin-bottom:1.5rem;
-  font-weight:600;
-}
-.code{
-  font-size:4.5rem;
-  font-weight:700;
-  color:var(--navy);
-  line-height:1;
-  letter-spacing:-.02em;
-  margin-bottom:.4rem;
-}
-.bar{
-  width:60px;
-  height:3px;
-  background:var(--accent);
-  margin:1rem auto 1.5rem;
-  border-radius:2px;
-}
-h1{
-  font-size:1.5rem;
-  font-weight:600;
-  color:var(--navy);
-  margin-bottom:.85rem;
-  letter-spacing:-.01em;
-}
-.lead{
-  color:var(--gray);
-  font-size:1rem;
-  margin-bottom:2rem;
-  max-width:480px;
-  margin-left:auto;
-  margin-right:auto;
-}
-.actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:.75rem;
-  justify-content:center;
-  margin-bottom:2.25rem;
-}
-.btn{
-  display:inline-flex;
-  align-items:center;
-  gap:.5rem;
-  padding:.85rem 1.5rem;
-  border-radius:8px;
-  font-size:.95rem;
-  font-weight:600;
-  text-decoration:none;
-  transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
-  border:1px solid transparent;
-}
-.btn-primary{
-  background:var(--navy);
-  color:#fff;
-}
-.btn-primary:hover{
-  background:var(--sky);
-  transform:translateY(-1px);
-  box-shadow:0 4px 12px rgba(0,43,92,.18);
-}
-.btn-ghost{
-  background:transparent;
-  color:var(--navy);
-  border-color:var(--border);
-}
-.btn-ghost:hover{
-  background:var(--light);
-  border-color:var(--accent);
-}
-.divider{
-  height:1px;
-  background:var(--border);
-  margin:2rem 0 1.75rem;
-}
-.ar-block{
-  font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
-  direction:rtl;
-  text-align:center;
-  color:var(--gray);
-}
-.ar-block h2{
-  color:var(--navy);
-  font-size:1.15rem;
-  font-weight:600;
-  margin-bottom:.6rem;
-}
-.ar-block p{
-  font-size:.95rem;
-  margin-bottom:1.1rem;
-}
-.ar-block a{
-  display:inline-block;
-  padding:.65rem 1.25rem;
-  background:#fff;
-  color:var(--navy);
-  border:1px solid var(--border);
-  border-radius:8px;
-  text-decoration:none;
-  font-weight:600;
-  font-size:.9rem;
-  transition:background .15s ease,border-color .15s ease;
-}
-.ar-block a:hover{
-  background:var(--light);
-  border-color:var(--accent);
-}
-footer{
-  text-align:center;
-  padding:1.25rem;
-  font-size:.8rem;
-  color:var(--gray);
-  border-top:1px solid var(--border);
-  background:#fff;
-}
-footer a{color:var(--sky);text-decoration:none}
-footer a:hover{text-decoration:underline}
-@media (max-width:480px){
-  .card{padding:2.25rem 1.5rem;border-radius:10px}
-  .code{font-size:3.5rem}
-  h1{font-size:1.25rem}
-  .lead{font-size:.95rem}
-}
-@media(min-width:769px){.ham-btn{display:none}}</style>
-<script defer src=js/drawer.js?v=5></script></head>
+.p404{min-height:calc(100vh - 160px);display:grid;place-items:center;padding-block:3rem}
+.p404-in{max-width:760px;text-align:center}
+.p404 .code{font:800 clamp(4rem,3rem + 6vw,7rem)/1 var(--f-titre);color:var(--ciel);letter-spacing:-.03em}
+.p404 h1{margin:.6rem 0 1rem}
+.p404 p{color:var(--doux);font-size:1.1rem;margin:0 auto 1.8rem;max-width:56ch}
+.p404 .btns{justify-content:center}
+.p404-liens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin-top:2.4rem;text-align:start}
+.p404-tete{display:flex;justify-content:center;padding:1.4rem 0;border-bottom:1px solid var(--trait);background:#fff}
+.p404-tete .nav-logo{margin:0}
+@media (max-width:640px){.p404-liens{grid-template-columns:1fr 1fr}body{padding-bottom:0}}
+.p404-pied{background:none;text-align:center;padding:1.6rem 0;color:var(--doux);font-size:.9rem}
+</style>
+</head>
 <body>
-<main class="wrap">
-  <section class="card" role="alert" aria-labelledby="t404">
-    <div class="brand">Dr Rita Bentahila · Oncologue Radiothérapeute</div>
-    <div class="code">404</div>
-    <div class="bar" aria-hidden="true"></div>
-    <h1 id="t404">Page introuvable</h1>
-    <p class="lead">
-      La page que vous recherchez n'existe pas ou a été déplacée.
-      Pour toute information médicale, nous vous invitons à revenir à l'accueil
-      ou à nous contacter directement.
-    </p>
-    <div class="actions">
-      <a class="btn btn-primary" href="/" aria-label="Retour à l'accueil">
-        ← Retour à l'accueil
-      </a>
-      <a class="btn btn-ghost" href="/contact" aria-label="Contacter le cabinet">
-        Nous contacter
-      </a>
+<header class=p404-tete><a class=nav-logo href=/><img src=/assets/logo/logo.svg alt="" width=44 height=44><div><div class=nav-logo-t1>Dr Rita Bentahila</div><div class=nav-logo-t2>Oncologue-Radiothérapeute</div></div></a></header>
+<main class="ds-wrap p404">
+  <section class=p404-in role=alert aria-labelledby=t404>
+    <div class=code aria-hidden=true>404</div>
+    <h1 id=t404>Page introuvable</h1>
+    <p>La page que vous recherchez n'existe pas ou a été déplacée. Pour toute information médicale, nous vous invitons à revenir à l'accueil ou à nous contacter directement.</p>
+    <div class=btns>
+      <a class="btn btn-p" href=/>Retour à l'accueil</a>
+      <a class="btn btn-o" href=/contact>Nous contacter</a>
     </div>
-
-    <div class="divider" aria-hidden="true"></div>
-
-    <div class="/ar/block" lang="ar" dir="rtl">
-      <h2>الصفحة غير موجودة</h2>
-      <p>الصفحة المطلوبة غير موجودة أو تم نقلها. يمكنكم العودة إلى الصفحة الرئيسية.</p>
-      <a href="/ar/" aria-label="العودة إلى الصفحة الرئيسية">العودة إلى الرئيسية ←</a>
-    </div>
+    <nav class=p404-liens aria-label="Pages utiles">
+      <a class=rel-card href=/cancers-casablanca><span class=rel-card-label>Cancers</span><span class=rel-card-title>Cancers pris en charge</span></a>
+      <a class=rel-card href=/traitements-cancer-casablanca><span class=rel-card-label>Traitements</span><span class=rel-card-title>Les traitements du cancer</span></a>
+      <a class=rel-card href=/articles-cancer-casablanca><span class=rel-card-label>Guides</span><span class=rel-card-title>Guides patients</span></a>
+      <a class=rel-card href=/faq-casablanca><span class=rel-card-label>FAQ</span><span class=rel-card-title>Questions fréquentes</span></a>
+    </nav>
   </section>
 </main>
-<footer>
-  © Dr Rita Bentahila · <a href="/">drbentahila-oncologue.ma</a>
-</footer>
+<footer class=p404-pied>© Dr Rita Bentahila · <a href=/>drbentahila-oncologue.ma</a></footer>
 </body>
 </html>

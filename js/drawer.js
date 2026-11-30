@@ -33,3 +33,18 @@
     if (e.key === 'Escape' || e.keyCode === 27) window.dClose();
   });
 })();
+
+// Sommaire latéral : collant seulement s'il tient entièrement dans l'écran
+(function () {
+  function ajuster() {
+    var a = document.querySelector('.pg-aside');
+    if (!a) return;
+    a.classList.remove('non-collant');
+    var nav = document.querySelector('.site-nav');
+    var h = nav ? nav.offsetHeight : 0;
+    if (a.offsetHeight > window.innerHeight - h - 32) a.classList.add('non-collant');
+  }
+  window.addEventListener('load', ajuster);
+  window.addEventListener('resize', ajuster);
+  document.addEventListener('toggle', ajuster, true);
+})();
