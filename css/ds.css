@@ -135,7 +135,8 @@ table{border-collapse:separate;border-spacing:0}
 .md-sub a{padding:.55rem .2rem;color:var(--texte);text-decoration:none;font-size:.96rem}
 .md-flat{list-style:none;margin:0;padding:.4rem 0}
 .md-flat a{display:block;padding:.85rem 0;color:var(--nuit);text-decoration:none;font:700 1rem/1.2 var(--f-titre);border-bottom:1px solid var(--trait)}
-.mob-drawer-cta{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:1rem 1.2rem;border-top:1px solid var(--trait)}
+.mob-drawer-cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;padding:1rem 1.2rem;border-top:1px solid var(--trait)}
+.mob-drawer-cta a{padding-inline:.7rem;white-space:normal;text-align:center;line-height:1.2}
 .topbar-mobile{display:none}
 body.menu-open{overflow:hidden}
 
