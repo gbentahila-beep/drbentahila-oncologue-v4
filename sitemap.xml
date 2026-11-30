@@ -125,7 +125,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca"/>
@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/metastases-casablanca</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/metastases-casablanca"/>
@@ -193,11 +193,19 @@
   <!-- ===== Treatment techniques ===== -->
   <url>
     <loc>https://drbentahila-oncologue.ma/chimiotherapie-casablanca</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/curietherapie-casablanca</loc>
@@ -258,11 +266,19 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-externe-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/radiotherapie-igrt-casablanca</loc>
@@ -297,6 +313,14 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-stereotaxique-sbrt-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca</loc>
@@ -558,7 +582,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/metastases-osseuses-casablanca</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/metastases-osseuses-casablanca"/>
@@ -624,7 +648,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/effets-secondaires-radiotherapie-casablanca"/>
@@ -654,6 +678,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/fatigue-radiotherapie-conseils-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/apres-radiotherapie-casablanca</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/apres-radiotherapie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/apres-radiotherapie-casablanca"/>
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/ganglion-gonfle-cancer-casablanca</loc>

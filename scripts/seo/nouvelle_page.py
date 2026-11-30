@@ -70,7 +70,7 @@ def construire(gabarit, p):
     entete = (
         '<div class="pg-head"><div class="ds-wrap pg-head-in"><div class="pg-head-txt">'
         f'<nav class="breadcrumb">{ariane}</nav><span class="eyebrow">{p["surtitre"]}</span>'
-        f'<h1 class="pg-h1">{p["h1"]}</h1><p class="pg-lead">{p["chapo"]}</p>'
+        f'<h1 class="pg-h1">{p["h1"].replace(" :", "\u00a0:").replace(" ?", "\u00a0?")}</h1><p class="pg-lead">{p["chapo"]}</p>'
         '<div class="article-meta"><img alt="" class="am-av" height="44" src="dr-rita-bentahila-avatar-88.jpg" width="44"/>'
         '<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br/>Mis à jour en novembre 2026</span></div>'
     )
