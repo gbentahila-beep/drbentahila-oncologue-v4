@@ -854,3 +854,28 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
 .anim .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .anim .reveal.vu{opacity:1;transform:none}
 @media print{.anim .reveal{opacity:1!important;transform:none!important}}
+/* Menu Cancers (ordinateur) : bas du menu en bande claire — lien « Voir tous les cancers → » à gauche,
+   bouton « Demander un second avis » à droite */
+.nav-dd-mega .mega-foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:.7rem -1rem -1rem;padding:.75rem 1rem;background:var(--fond);border-top:1px solid var(--trait);border-radius:0 0 var(--r) var(--r)}
+.nav-dd-mega .mega-foot a.mega-prev{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .75rem;font:700 .93rem/1.2 var(--f-titre);color:var(--nuit);background:none}
+.nav-dd-mega .mega-foot a.mega-prev::after{content:"→";color:var(--bleu);transition:transform .2s}
+.nav-dd-mega .mega-foot a.mega-prev:hover{background:none;color:var(--bleu)}
+.nav-dd-mega .mega-foot a.mega-prev:hover::after{transform:translateX(3px)}
+.nav-dd-mega .mega-foot a.mega-second{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.1rem;border-radius:var(--r-pill);background:var(--nuit);color:#fff;font:700 .88rem/1 var(--f-titre)}
+.nav-dd-mega .mega-foot a.mega-second::before{content:"";width:16px;height:16px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 3v5h5M9 14l2 2 4-4'/%3E%3C/svg%3E") center/16px no-repeat}
+.nav-dd-mega .mega-foot a.mega-second:hover{background:var(--bleu);color:#fff}
+
+/* Blocs bleus « Appeler / WhatsApp » : plus compacts — boutons plus petits, lien d'écriture discret sur une ligne */
+.cta-medical{padding:1.3rem 1.5rem;gap:1rem 1.6rem}
+.cta-actions{gap:.6rem;justify-items:start}
+.cta-actions .btns{gap:.5rem;flex-wrap:nowrap}
+.cta-actions .btn{padding:.75rem 1.15rem;font-size:.9rem}
+.cta-form,.bande-form{font-size:.86rem;padding-inline-start:.3rem}
+.cta-form a,.bande-form a{font-weight:600;color:#dceaf8;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:rgba(220,234,248,.45)}
+.cta-form a:hover,.bande-form a:hover{color:#fff;text-decoration-color:#fff}
+@media (max-width:640px){
+  .cta-medical{padding:1.2rem 1.1rem}
+  .cta-actions{justify-items:stretch}
+  .cta-actions .btns .btn{flex:1 1 0;padding-inline:.6rem}
+  .cta-form{text-align:center;padding:0}
+}
