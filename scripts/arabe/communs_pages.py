@@ -281,9 +281,14 @@ GABARIT.update({"Voir les adresses des hôpitaux": "عناوين المستشف�
 
 
 # Pages cancers : nœud MedicalCondition (nom, autres noms, listes de noms dans l'ordre du français)
-def maladie(nom, autres, **listes):
-    """listes : possibleTreatment=[…], typicalTest=[…], riskFactor=[…], signOrSymptom=[…] (noms arabes)."""
+def maladie(nom, autres, anatomie=None, **listes):
+    """listes : possibleTreatment=[…], typicalTest=[…], riskFactor=[…], signOrSymptom=[…] (noms arabes).
+
+    anatomie : nom arabe de associatedAnatomy, quand le nœud français en a une.
+    """
     def f(n):
+        if anatomie:
+            n["associatedAnatomy"]["name"] = anatomie
         # noms arabes d'abord, puis nom français et synonymes non arabes (liens entre langues pour Google)
         etrangers = [n["name"]] + [x for x in n.get("alternateName", []) if not re.search("[\u0600-\u06ff]", x)]
         n["name"] = nom
@@ -506,4 +511,25 @@ def fil_metastases(nom_fr, nom_ar):
     return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="metastases-casablanca">Métastases</a> › '
             f"{nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="metastases-casablanca">{METASTASES}</a> › '
+            f"{nom_ar}</nav>")
+
+# Sarcomes : fil d'Ariane des pages de la rubrique et libellés communs
+SARCOMES = "الساركومات"
+GABARIT.update({
+    "Sarcomes": SARCOMES,
+    "Liposarcome": "الساركوما الشحمية",
+    "Ostéosarcome": "الساركوما العظمية",
+    "Chondrosarcome": "الساركوما الغضروفية",
+    "Sarcome d'Ewing": "ساركوما يوينغ",
+    "Sarcome de l'utérus": "ساركوما الرحم",
+    "Sarcome utérin": "ساركوما الرحم",
+    "Choisissez votre type de sarcome": "اختر نوع الساركوما الذي يخصّك",
+})
+
+
+def fil_sarcome(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages sarcomes (Accueil › Sarcomes › …)."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="sarcome-casablanca">Sarcomes</a> › '
+            f"{nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="sarcome-casablanca">{SARCOMES}</a> › '
             f"{nom_ar}</nav>")

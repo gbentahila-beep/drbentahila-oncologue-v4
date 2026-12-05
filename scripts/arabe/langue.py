@@ -93,6 +93,10 @@ PAGES_AR = [
     "oligometastases-casablanca",
     "metastases-osseuses-casablanca",
     "metastases-vertebrales-casablanca",
+    "metastases-pulmonaires-casablanca",
+    "sarcome-casablanca",
+    "osteosarcome-casablanca",
+    "chondrosarcome-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
