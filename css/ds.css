@@ -892,3 +892,7 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
 /* « Ou faire une demande en ligne » centré sous les boutons, aussi sur ordinateur */
 .cta-form,.bande-form{text-align:center;padding-inline:0}
 @media (min-width:641px){.cta-actions{justify-items:center}.bande-actions{width:fit-content;max-width:100%}.bande-form{justify-self:stretch}}
+/* Fiches cancers (accueil) : plus de rond fléché en bas, fiche plus courte ; au survol le titre passe en bleu */
+.k-grid .k.k-photo .k-fl{display:none}
+.k.k-photo{padding-bottom:1.1rem}
+.k.k-photo:hover b{color:var(--bleu)}
