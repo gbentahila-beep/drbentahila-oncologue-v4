@@ -10,7 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from communs_pages import (ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, ESSENTIEL_PEC, faq_pec,  # noqa: E402
                            maladie, redige)
-from moteur import SITE, mois, page  # noqa: E402
+from moteur import mois, page  # noqa: E402
 
 SLUG = "cancer-rectum-casablanca"
 DATE = "2026-12-05"
@@ -22,7 +22,7 @@ DESCRIPTION = (f"{NOM} بالدار البيضاء: العلامات، والر�
 
 T = [
     redige(mois(DATE)),
-    ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancer-colon-casablanca">Cancers digestifs</a> › Cancer '
+    ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-digestifs-casablanca">Cancers digestifs</a> › Cancer '
      "du rectum</nav>",
      f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-digestifs-casablanca">{DIGESTIFS}</a> › '
      f"{NOM}</nav>"),
@@ -210,8 +210,3 @@ if __name__ == "__main__":
                           "الرنين المغناطيسي للحوض (التقييم الموضعي والجهوي)", "سكانير الصدر والبطن والحوض",
                           "الواسم الورمي ACE", "حالة MSI/MMR (عدم استقرار السواتل الدقيقة)",
                           "البحث عن الطفرات (RAS، BRAF) في المرحلة النقيلية"])})
-    # fil d'Ariane des données structurées : même correction que le lien visible
-    f = f"ar/{SLUG}.html"
-    s = open(f, encoding="utf-8").read()
-    s = s.replace(f'"item":"{SITE}/cancer-colon-casablanca"', f'"item":"{SITE}/cancers-digestifs-casablanca"')
-    open(f, "w", encoding="utf-8").write(s)
