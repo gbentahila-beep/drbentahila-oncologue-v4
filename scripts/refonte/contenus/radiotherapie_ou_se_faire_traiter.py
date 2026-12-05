@@ -102,7 +102,7 @@ CONTENT = {
          "permet de vous faire votre propre avis."),
         ("Où consulte le Dr Rita Bentahila ?",
          "À l'Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani, Casablanca) et à l'Hôpital "
-         "Général de Casablanca (Sidi Bernoussi). Le secrétariat est joignable au +212 6 94 15 31 90."),
+         "Général de Casablanca (Sidi Bernoussi). Le secrétariat est joignable au +212 7 82 42 68 08."),
         ("Public ou privé : que choisir ?",
          "Les deux secteurs ont leurs atouts. L'essentiel reste la qualité de la prise en charge, la coordination du "
          "parcours et la proximité, plus que le statut de l'établissement."),

@@ -21,7 +21,7 @@ import re
 import sys
 from bs4 import BeautifulSoup, NavigableString, Tag
 
-WA = ("https://wa.me/212694153190?text=Bonjour%20Dr%20Bentahila%2C%20je%20souhaite%20prendre%20rendez-vous.")
+WA = ("https://wa.me/212782426808?text=Bonjour%20Dr%20Bentahila%2C%20je%20souhaite%20prendre%20rendez-vous.")
 SVG_CAL = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
            'stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/>'
            '<path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg>')

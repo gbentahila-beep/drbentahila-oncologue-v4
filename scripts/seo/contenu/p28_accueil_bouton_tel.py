@@ -6,6 +6,6 @@ from outils_pages import lire, ecrire, remplacer  # noqa: E402
 
 F = "index.html"
 s = lire(F)
-s = remplacer(s, "<a class=h-tel href=tel:+212694153190>", '<a class="btn btn-o" href=tel:+212694153190>')
+s = remplacer(s, "<a class=h-tel href=tel:+212782426808>", '<a class="btn btn-o" href=tel:+212782426808>')
 ecrire(F, s)
 print("ok", F)

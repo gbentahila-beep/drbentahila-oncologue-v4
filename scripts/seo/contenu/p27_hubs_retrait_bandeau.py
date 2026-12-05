@@ -12,6 +12,6 @@ i = s.find('<div class="pg-cta">')
 j = fin_element(s, i, "div")
 assert s[i - len("</section>"):i] == "</section>"
 s = s[:i] + s[j:]
-assert "mailto:ritabentahila@gmail.com" in s and "tel:+212694153190" in s
+assert "mailto:ritabentahila@gmail.com" in s and "tel:+212782426808" in s
 ecrire(F, s)
 print("ok", F)
