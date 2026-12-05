@@ -91,6 +91,7 @@ def controle(c, permis=()):
     """Liste les textes visibles encore en français (hors avis Google)."""
     avis = " ".join(re.findall(r"<blockquote dir=ltr lang=fr>(.*?)</blockquote>", c, re.S))
     reste = []
+    c = re.sub(r"<bdi>[^<]*</bdi>|<em dir=ltr>[^<]*</em>", "", c)  # latin voulu (sigles, titres de revues)
     for t in re.findall(r">([^<>]+)<", re.sub(r"<(script|style)\b.*?</\1>", "", c, flags=re.S)):
         t = t.strip()
         if (t and re.search(r"[A-Za-zÀ-ÿ]{4,}", t) and not re.search(r"[؀-ۿ]", t)
@@ -163,6 +164,8 @@ def fil_ariane(noms):
 
 
 def faq_jsonld(c, url):
+    if 'id="faq"' in c:  # seulement la section FAQ (pas les autres accordéons de la page)
+        c = c[c.index('id="faq"'):]
     items = re.findall(r'<summary>((?:(?!</summary>).)*)</summary>\s*<div class="?(?:acc-body|ct-faq-a)"?>(.*?)</div></details>',
                        c, re.S)
     return {"@type": "FAQPage", "@id": f"{url}#faq", "inLanguage": "ar-MA",

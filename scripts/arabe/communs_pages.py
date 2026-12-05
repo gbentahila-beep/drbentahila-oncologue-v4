@@ -167,3 +167,52 @@ FRAGMENTS_GUIDE += [
     ('data-label="Exemples"', 'data-label="أمثلة"'),
 ]
 GUIDE.update({"Objectif": "الهدف", "Exemples": "أمثلة"})
+
+# Pages curiethérapie gynécologique / prostate
+def OU_CURIE(patients_fr, patients_ar):
+    """Puce « Où : » (curiethérapie à Cheikh Khalifa ou en clinique partenaire)."""
+    suivis = "المتابَعات" if patients_ar == "المريضات" else "المتابَعين"
+    return (f"<li><strong>Où :</strong> à l'Hôpital Universitaire International Cheikh Khalifa ; pour les {patients_fr} "
+            "suivi" + ("e" if patients_fr == "patientes" else "") + "s à l'Hôpital Général de Casablanca, dans une clinique "
+            "partenaire.</li>",
+            "<li><strong>أين:</strong> في المستشفى الجامعي الدولي الشيخ خليفة؛ وبالنسبة لل" + patients_ar[2:] + f" {suivis} "
+            "في المستشفى العام بالدار البيضاء، في مصحة شريكة.</li>")
+
+
+PRISE_EN_CHARGE_CURIE = (
+    "<li><strong>Prise en charge :</strong> comme pour la radiothérapie, une demande d'accord préalable est envoyée à votre "
+    "caisse (CNSS qui gère l'AMO, CNOPS, FAR, mutuelle ou assurance privée) avant de commencer. La reconnaissance en "
+    "affection de longue durée (ALD), à demander, réduit fortement la part restant à votre charge.</li>",
+    "<li><strong>التكفّل:</strong> كما في العلاج بالأشعة، يُرسل طلب موافقة مسبقة إلى صندوقك (CNSS التي تدبّر التأمين "
+    "الإجباري عن المرض، أو CNOPS، أو FAR، أو التعاضدية، أو التأمين الخاص) قبل البدء. والاعتراف بالمرض المزمن طويل الأمد، "
+    "الذي يجب طلبه، يقلّص كثيرًا المبلغ الباقي على عاتقك.</li>")
+GABARIT.update({
+    "Cancers gynécologiques": "السرطانات النسائية",
+    "Symptômes du cancer de la prostate": "أعراض سرطان البروستاتا",
+    "Deuxième avis": "الرأي الطبي الثاني",
+})
+ETIQUETTES.update({"Article": "مقال", "Avis": "رأي"})
+
+# Pages « article » (guide patient) : fil d'Ariane, sources génériques, pages liées
+ETIQUETTES.update({"Technique": "تقنية"})
+GABARIT.update({
+    "Articles": "مقالات",
+    "Guide patient": "دليل المرضى",
+    "Sources": "المراجع",
+    "Voir les sources scientifiques": "عرض المراجع العلمية",
+    "Vous allez commencer une radiothérapie ?": "هل ستبدأ علاجًا بالأشعة؟",
+    "Gérer la fatigue": "التعامل مع التعب",
+    "Travailler pendant la radiothérapie": "العمل خلال العلاج بالأشعة",
+    "Alimentation": "التغذية",
+    "Radiothérapie — guide général": "العلاج بالأشعة: الدليل العام",
+    "Tous les articles santé": "جميع المقالات الصحية",
+    "Dépistage du cancer du sein": "الكشف المبكر عن سرطان الثدي",
+})
+SOURCES_RADIO = [
+    ("<li><strong>Institut National du Cancer (INCa)</strong> — Comprendre la radiothérapie.</li>",
+     "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: فهم العلاج بالأشعة.</li>"),
+    ("<li><strong>SFRO</strong> — Société Française de Radiothérapie Oncologique, informations pour les patients.</li>",
+     "<li><strong>الجمعية الفرنسية للعلاج بالأشعة في الأورام (SFRO)</strong>: معلومات للمرضى.</li>"),
+    ("<li><strong>ESTRO</strong> — European Society for Radiotherapy and Oncology.</li>",
+     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO)</strong>.</li>"),
+]

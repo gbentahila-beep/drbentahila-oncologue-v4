@@ -39,6 +39,10 @@ PAGES_AR = [
     "radiotherapie-stereotaxique-sbrt-casablanca",
     "radiotherapie-igrt-casablanca",
     "curietherapie-casablanca",
+    "curietherapie-gynecologique-casablanca",
+    "curietherapie-prostate-casablanca",
+    "radiotherapie-deroulement-seance-casablanca",
+    "effets-secondaires-radiotherapie-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
