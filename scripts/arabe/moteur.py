@@ -137,7 +137,7 @@ def entete(head, slug, titre, description, date, image_alt=None, noeuds=None):
                 n["url"] = url
             if "inLanguage" in n:
                 n["inLanguage"] = "ar-MA"
-            for k in ("breadcrumb", "isPartOf", "mainEntity"):
+            for k in list(n):
                 if isinstance(n.get(k), dict) and str(n[k].get("@id", "")).startswith(f"{SITE}/{slug}#"):
                     n[k] = {"@id": n[k]["@id"].replace(f"{SITE}/{slug}#", f"{url}#")}
             if i.endswith("#webpage"):
@@ -175,16 +175,20 @@ def mois(date):
     return f"{MOIS[m]} {a}"
 
 
-def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None):
+def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None, fragments_opt=(), noeuds=None):
     """Page au gabarit standard (<main>…</main>) : textes T (fragments) puis D (textes entiers).
 
     optionnels : libellés communs à plusieurs pages, remplacés seulement s'ils sont présents.
+    fragments_opt : fragments (français, arabe) communs, remplacés seulement s'ils sont présents.
+    noeuds : fonctions supplémentaires par type de donnée structurée (voir entete).
     """
     fr = open(f"{slug}.html", encoding="utf-8").read()
     i, j = fr.index("<main"), fr.index("</main>") + len("</main>")
     c = fr[i:j].replace("&nbsp;", " ").replace("\xa0", " ").replace("\u202f", " ")
     for avant, apres in T:
         c = remplacer(c, avant, apres)
+    for avant, apres in fragments_opt:
+        c = c.replace(avant, apres)
     c = textes(c, D)
     if optionnels:
         c = textes(c, {k: v for k, v in optionnels.items() if re.search(r">\s*" + re.escape(k) + r"\s*<", c)})
@@ -193,7 +197,7 @@ def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None):
     c = chemins_absolus(c)
     controle(c, permis)
     url = f"{SITE}/ar/{slug}"
-    noeuds = {"BreadcrumbList": fil_ariane(fil)}
+    noeuds = dict(noeuds or {}, BreadcrumbList=fil_ariane(fil))
     if "FAQPage" in fr[:i]:
         noeuds["FAQPage"] = lambda n: faq_jsonld(c, url)
     head = entete(fr[:fr.index("<body")], slug, titre, description, date, noeuds=noeuds)

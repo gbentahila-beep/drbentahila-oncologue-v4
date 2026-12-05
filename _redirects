@@ -67,6 +67,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/traitements-medicaux-cancer-casablanca.html    /ar/traitements-medicaux-cancer-casablanca         301!
 /ar/second-avis-cancer-maroc                       /ar/second-avis-cancer-maroc.html                  200
 /ar/second-avis-cancer-maroc.html                  /ar/second-avis-cancer-maroc                       301!
+/ar/chimiotherapie-casablanca                      /ar/chimiotherapie-casablanca.html                 200
+/ar/chimiotherapie-casablanca.html                 /ar/chimiotherapie-casablanca                      301!
+/ar/immunotherapie-casablanca                      /ar/immunotherapie-casablanca.html                 200
+/ar/immunotherapie-casablanca.html                 /ar/immunotherapie-casablanca                      301!
+/ar/therapies-ciblees-casablanca                   /ar/therapies-ciblees-casablanca.html              200
+/ar/therapies-ciblees-casablanca.html              /ar/therapies-ciblees-casablanca                   301!
+/ar/hormonotherapie-casablanca                     /ar/hormonotherapie-casablanca.html                200
+/ar/hormonotherapie-casablanca.html                /ar/hormonotherapie-casablanca                     301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -136,12 +144,12 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-poumon                                 /cancer-poumon-casablanca                        301
 /ar-traitement-radio-ext                          /radiotherapie-externe-casablanca                301
 /ar-traitement-igrt                               /radiotherapie-igrt-casablanca                   301
-/ar-traitement-ciblee                             /therapies-ciblees-casablanca                    301
+/ar-traitement-ciblee                             /ar/therapies-ciblees-casablanca                 301
 /ar-traitement-curie                              /curietherapie-casablanca                        301
-/ar-traitement-chimio                             /chimiotherapie-casablanca                       301
-/ar-traitement-immuno                             /immunotherapie-casablanca                       301
-/ar-traitement-hormono                            /hormonotherapie-casablanca                      301
-/ar-hormonotherapie                               /hormonotherapie-casablanca                      301
+/ar-traitement-chimio                             /ar/chimiotherapie-casablanca                    301
+/ar-traitement-immuno                             /ar/immunotherapie-casablanca                    301
+/ar-traitement-hormono                            /ar/hormonotherapie-casablanca                   301
+/ar-hormonotherapie                               /ar/hormonotherapie-casablanca                   301
 /ar-traitement-sbrt                               /radiotherapie-stereotaxique-sbrt-casablanca     301
 /ar-sbrt-radiotherapie-stereotaxique-casablanca   /radiotherapie-stereotaxique-sbrt-casablanca     301
 
@@ -157,12 +165,12 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-poumon.html                            /cancer-poumon-casablanca                        301
 /ar-traitement-radio-ext.html                     /radiotherapie-externe-casablanca                301
 /ar-traitement-igrt.html                          /radiotherapie-igrt-casablanca                   301
-/ar-traitement-ciblee.html                        /therapies-ciblees-casablanca                    301
+/ar-traitement-ciblee.html                        /ar/therapies-ciblees-casablanca                 301
 /ar-traitement-curie.html                         /curietherapie-casablanca                        301
-/ar-traitement-chimio.html                        /chimiotherapie-casablanca                       301
-/ar-traitement-immuno.html                        /immunotherapie-casablanca                       301
-/ar-traitement-hormono.html                       /hormonotherapie-casablanca                      301
-/ar-hormonotherapie.html                          /hormonotherapie-casablanca                      301
+/ar-traitement-chimio.html                        /ar/chimiotherapie-casablanca                    301
+/ar-traitement-immuno.html                        /ar/immunotherapie-casablanca                    301
+/ar-traitement-hormono.html                       /ar/hormonotherapie-casablanca                   301
+/ar-hormonotherapie.html                          /ar/hormonotherapie-casablanca                   301
 /ar-traitement-sbrt.html                          /radiotherapie-stereotaxique-sbrt-casablanca     301
 /ar-sbrt-radiotherapie-stereotaxique-casablanca.html /radiotherapie-stereotaxique-sbrt-casablanca     301!
 

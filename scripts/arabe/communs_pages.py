@@ -67,3 +67,74 @@ def redige(date_ar, br="<br/>"):
             f"novembre 2026</span>",
             f"<span>بقلم <strong>الدكتورة غيثة بنتهيلة</strong> (طبيبة الأورام والعلاج بالأشعة){br}آخر تحديث: "
             f"{date_ar}</span>")
+
+# Pages « guide traitement » (chimiothérapie, immunothérapie, thérapies ciblées, hormonothérapie…)
+FRAGMENTS_GUIDE = ATTRIBUTS + [
+    ('<section aria-label="Articles connexes"', '<section aria-label="مقالات ذات صلة"'),
+    ('<aside aria-label="Profil du médecin" class="oncologue-card">',
+     '<aside aria-label="بطاقة الطبيبة" class="oncologue-card">'),
+    ('alt="Dr Rita Bentahila, oncologue radiothérapeute à Casablanca"',
+     'alt="الدكتورة غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة بالدار البيضاء"'),
+    ('<a class="oc-link" href="a-propos-casablanca">Voir le parcours ', '<a class="oc-link" href="a-propos-casablanca">المسار '),
+    ('<section aria-label="Lexique" id="lexique">', '<section aria-label="المصطلحات" id="lexique">'),
+    ("<li><strong>Lieux de consultation et de traitement :</strong> Hôpital Universitaire International Cheikh Khalifa "
+     "(Casablanca) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>",
+     "<li><strong>أماكن الاستشارة والعلاج:</strong> المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام "
+     "بالدار البيضاء (سيدي البرنوصي).</li>"),
+    ("<li><strong>À apporter :</strong> comptes-rendus médicaux (biopsie, imageries sur CD ou clé USB, opérations), "
+     "derniers bilans sanguins, liste de vos médicaments.</li>",
+     "<li><strong>ما يجب إحضاره:</strong> التقارير الطبية (الخزعة، وفحوصات التصوير على قرص مدمج أو مفتاح USB، "
+     "والعمليات الجراحية)، وآخر تحاليل الدم، وقائمة أدويتك.</li>"),
+    ("<strong>Qu'est-ce que c'est ?</strong>", "<strong>ما هو؟</strong>"),
+    ("<strong>Comment ça se passe ?</strong>", "<strong>كيف يجري؟</strong>"),
+    ("<strong>Les effets secondaires ?</strong>", "<strong>الآثار الجانبية؟</strong>"),
+    ("<strong>Est-ce pris en charge ?</strong>", "<strong>هل يُتكفَّل به؟</strong>"),
+    ("<strong>Pour quels cancers ?</strong>", "<strong>لأي سرطانات؟</strong>"),
+    ('data-label="Ce qui aide"', 'data-label="ما الذي يساعد"'),
+    ('data-label="Effet possible"', 'data-label="الأثر المحتمل"'),
+    ('data-label="Cancer"', 'data-label="السرطان"'),
+]
+
+GUIDE = {
+    "Traitements": "العلاجات",
+    "L'essentiel en 30 secondes": "الأساسي في 30 ثانية",
+    "Comment ça marche": "كيف يعمل",
+    "Pour quels cancers": "لأي سرطانات",
+    "Pour quels cancers ?": "لأي سرطانات؟",
+    "Déroulement": "مراحل العلاج",
+    "Le déroulement": "مراحل العلاج",
+    "Effets secondaires": "الآثار الجانبية",
+    "Prise en charge": "التكفّل",
+    "FAQ": "أسئلة شائعة",
+    "Sources scientifiques et ce qui change pour vous": "المراجع العلمية وما الذي تغيّره بالنسبة لك",
+    "Voir les références scientifiques": "عرض المراجع العلمية",
+    "Lexique : les mots techniques expliqués": "المصطلحات: شرح الكلمات التقنية",
+    "Votre prise en charge avec le Dr Bentahila": "تكفّلك مع الدكتورة بنتهيلة",
+    "Les effets secondaires et comment les gérer": "الآثار الجانبية وكيفية التعامل معها",
+    "Combien de temps dure le traitement ?": "كم تدوم مدة العلاج؟",
+    "Effet possible": "الأثر المحتمل",
+    "Ce qui aide": "ما الذي يساعد",
+    "Cancer": "السرطان",
+    "Fatigue": "التعب",
+    "Diarrhée": "الإسهال",
+    "Catégorie": "فئة",
+    "Oncologue-Radiothérapeute": "طبيبة اختصاصية في الأورام والعلاج بالأشعة",
+    "Hôpital Universitaire International Cheikh Khalifa Ibn Zaid": "المستشفى الجامعي الدولي الشيخ خليفة بن زايد",
+    "Hôpital Général de Casablanca, Sidi Bernoussi": "المستشفى العام بالدار البيضاء، سيدي البرنوصي",
+    "Thérapies ciblées": "العلاجات الموجّهة",
+    "Hormonothérapie": "العلاج الهرموني",
+    "Effets secondaires de la radiothérapie": "الآثار الجانبية للعلاج بالأشعة",
+    "ANAM": "الوكالة الوطنية للتأمين الصحي (ANAM)",
+}
+
+# Phrase commune des sources : « Ce qui change pour vous : »
+CHANGE = (" Ce qui change pour vous : ", " ما الذي تغيّره بالنسبة لك: ")
+
+
+def therapie(nom, autres):
+    """Nœud MedicalTherapy en arabe (nom et autres noms)."""
+    def f(n):
+        n["name"] = nom
+        n["alternateName"] = autres
+        return n
+    return f
