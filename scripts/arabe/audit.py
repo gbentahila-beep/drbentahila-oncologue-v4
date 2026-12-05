@@ -204,7 +204,7 @@ for slug in PAGES_AR:
             pb(slug, f"attribut {a} en français : {v[:60]}")
 
     # 8. Nom du médecin, numéro, bidi
-    if re.search(r"ريتا", c):
+    if re.search(r"(?<![\u0600-\u06FF])ريتا(?![\u0600-\u06FF])", c):  # « موريتانيا » contient « ريتا »
         pb(slug, "« ريتا » trouvé (le nom arabe est غيثة)")
     if re.search(r"و[A-Za-z]", re.sub(r"<[^>]+>", " ", corps)):
         for m in re.finditer(r"\S*و[A-Za-z]\S*", re.sub(r"<[^>]+>", " ", corps)):

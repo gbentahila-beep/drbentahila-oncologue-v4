@@ -275,6 +275,8 @@ FRAGMENTS_GUIDE += [
      "الكيميائي، ماذا تتوقع.</li>"),
     ('data-label="Situation"', 'data-label="الحالة"'),
     ('data-label="En général"', 'data-label="عمومًا"'),
+    ('data-label="Traitement"', 'data-label="العلاج"'),
+    ('data-label="Durée habituelle sur place"', 'data-label="المدة المعتادة للإقامة"'),
 ]
 GUIDE.update({"Situation": "الحالة", "En général": "عمومًا", "Sources": "المراجع"})
 GABARIT.update({"Voir les adresses des hôpitaux": "عناوين المستشفيات"})
@@ -599,3 +601,34 @@ GABARIT.update({"Chimiothérapie — guide complet": "العلاج الكيمي�
                 "Effets secondaires de la chimiothérapie": "الآثار الجانبية للعلاج الكيميائي"})
 GABARIT.update({"Effets secondaires de la chimio": "الآثار الجانبية للعلاج الكيميائي",
                 "Travailler pendant la chimiothérapie": "العمل خلال العلاج الكيميائي"})
+# Pages « patients internationaux »
+PATIENTS_INTERNATIONAUX = "المرضى الدوليون"
+GABARIT.update({
+    "Patients internationaux": PATIENTS_INTERNATIONAUX,
+    "Patients d'Afrique francophone": "المرضى القادمون من إفريقيا الفرنكوفونية",
+    "Marocains du monde (MRE)": "مغاربة العالم",
+    "Guide pratique du voyage": "الدليل العملي للسفر",
+    "Lire le guide": "اقرأ الدليل",
+    "Préparer votre venue": "التحضير لقدومك",
+    "Cancer du sein — venir de l'étranger": "سرطان الثدي: القدوم من الخارج",
+    "Cancer de la prostate — venir de l'étranger": "سرطان البروستاتا: القدوم من الخارج",
+    "Cancers digestifs — patients d'Afrique": "السرطانات الهضمية: المرضى القادمون من إفريقيا",
+    "Cancer du sein — patientes d'Afrique": "سرطان الثدي: المريضات القادمات من إفريقيا",
+    "Venir se soigner au Maroc — pratique": "القدوم للعلاج في المغرب: معلومات عملية",
+    "Guide pratique : venir se soigner au Maroc": "دليل عملي: القدوم للعلاج في المغرب",
+    "Dr Rita Bentahila — Parcours": "الدكتورة غيثة بنتهيلة: المسار",
+    "Durée habituelle sur place": "المدة المعتادة للإقامة",
+    "Consultation et avis, avec examens complémentaires": "الاستشارة والرأي، مع الفحوصات التكميلية",
+    "Avis et examens complémentaires": "الرأي والفحوصات التكميلية",
+    "Quelques jours": "بضعة أيام",
+    "Radiothérapie seule": "العلاج بالأشعة وحده",
+    "D'une à six semaines selon le cancer": "من أسبوع إلى ستة أسابيع حسب نوع السرطان",
+    "D'une à six semaines": "من أسبوع إلى ستة أسابيع",
+    "Radiothérapie associée à une chimiothérapie": "العلاج بالأشعة مع العلاج الكيميائي",
+    "Souvent six à huit semaines": "غالبًا من ستة إلى ثمانية أسابيع",
+    "Une à deux semaines": "من أسبوع إلى أسبوعين",
+    "Cancers gynécologiques": "السرطانات النسائية",
+    "Cancers digestifs": "السرطانات الهضمية",
+})
+ETIQUETTES.update({"Guide": "دليل", "Profil": "الملف التعريفي"})
+GABARIT.update({"Se soigner au Maroc": "العلاج في المغرب"})

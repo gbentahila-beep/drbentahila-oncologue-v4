@@ -56,7 +56,7 @@ if F == "traitement-cancer-maroc.html":
     s = remplacer(s, "Pour les étapes du parcours médical, voir <a href=\"patients-africains-cancer-maroc\">patients d'Afrique "
                      "francophone</a>. Vous vivez en Europe ou au Canada ? Voir <a href=\"marocains-du-monde-cancer-casablanca\">"
                      "Marocains du monde (MRE)</a>.</p>",
-                  f"Il s'adresse à tous les patients qui viennent de l'étranger. Pour les étapes du parcours, voir le guide qui "
+                  f"Elle s'adresse à tous les patients qui viennent de l'étranger. Pour les étapes du parcours, voir le guide qui "
                   f"vous correspond : {MRE} ou {AFR} et d'autres pays.</p>")
     s = remplacer(s, 'alt="Guide pratique pour venir se faire soigner d\'un cancer au Maroc — Casablanca, Dr Rita Bentahila, '
                      'patients d\'Afrique francophone"',

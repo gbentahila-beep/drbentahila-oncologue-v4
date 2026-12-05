@@ -113,6 +113,10 @@ PAGES_AR = [
     "cancers-plus-frequents-maroc",
     "effets-secondaires-chimiotherapie-casablanca",
     "travailler-pendant-chimiotherapie-casablanca",
+    "faq-casablanca",
+    "traitement-cancer-maroc",
+    "patients-africains-cancer-maroc",
+    "patients-internationaux",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
