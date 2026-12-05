@@ -137,6 +137,20 @@ table{border-collapse:separate;border-spacing:0}
 .md-flat a{display:block;padding:.85rem 0;color:var(--nuit);text-decoration:none;font:700 1rem/1.2 var(--f-titre);border-bottom:1px solid var(--trait)}
 .mob-drawer-cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;padding:1rem 1.2rem;border-top:1px solid var(--trait)}
 .mob-drawer-cta a{padding-inline:.7rem;white-space:normal;text-align:center;line-height:1.2}
+/* Bouton de langue FR | عربي (pages existant dans les deux langues) */
+.nav-links>li.nav-lang{margin-inline-start:.5rem}
+.nav-links>li>a.lang-sw{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1.5px solid var(--trait-2);border-radius:var(--r-pill);background:#fff;font:700 .78rem/1 var(--f-titre);color:var(--doux);transition:border-color .2s}
+.nav-links>li>a.lang-sw:hover{background:#fff;border-color:var(--bleu)}
+.lang-sw span{display:inline-flex;align-items:center;min-height:30px;padding:0 .6rem;border-radius:var(--r-pill);letter-spacing:.04em;transition:background .2s,color .2s}
+.lang-sw span[lang=ar]{font:700 .86rem/1 "Cairo",var(--f-titre);letter-spacing:0}
+.lang-sw span.on{background:var(--nuit);color:#fff}
+.lang-sw:hover span:not(.on){color:var(--nuit);background:var(--ciel-pale)}
+.md-lang-sw{display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px;margin:.5rem 0 .4rem;border:1.5px solid var(--trait-2);border-radius:var(--r-pill);background:#fff}
+.md-lang-sw>*{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:var(--r-pill);font:700 .92rem/1 var(--f-titre);color:var(--doux);text-decoration:none}
+.md-lang-sw>[lang=ar]{font-family:"Cairo",var(--f-titre);font-size:1rem}
+.md-lang-sw>.on{background:var(--nuit);color:#fff}
+.md-lang-sw>a:active{background:var(--ciel-pale)}
+@media (min-width:1101px) and (max-width:1279px){html:not([dir=rtl]) .site-nav:has(.nav-lang) .nav-logo-t2{display:none}html:not([dir=rtl]) .site-nav:has(.nav-lang){gap:1rem}.site-nav:has(.nav-lang) .nav-links{gap:.1rem}}
 .topbar-mobile{display:none}
 body.menu-open{overflow:hidden}
 
@@ -765,7 +779,7 @@ html[dir=rtl] .call-fab{right:auto;left:14px}
   .topbar-mobile{grid-template-columns:repeat(2,1fr)}
   .topbar-mobile .tm-call{background:var(--nuit);color:#fff;border:1.5px solid var(--nuit)}
 }
-@media (min-width:1101px) and (max-width:1200px){.nav-links>li>a{padding:.6rem .55rem}.nav-links>li>a.nav-call,.nav-links>li>a.nav-cta-wa{padding:.8rem 1rem}}
+@media (min-width:1101px) and (max-width:1200px){.nav-links>li>a{padding:.6rem .55rem}.nav-links>li.nav-lang{margin-inline-start:.25rem}.nav-links>li>a.nav-call,.nav-links>li>a.nav-cta-wa{padding:.8rem 1rem}}
 /* Accueil, bloc « Parlons de votre dossier » : lien discret vers le formulaire */
 .bande-actions{flex:0 1 auto;min-width:0;display:grid;gap:.85rem}
 @media (max-width:640px){.bande-actions{flex:1 1 100%}}

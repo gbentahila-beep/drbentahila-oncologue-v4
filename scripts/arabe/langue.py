@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Version arabe du site : menu, pied de page et bouton de langue FR ⇄ عربي.
+
+Usage : python3 scripts/arabe/langue.py
+
+À relancer après chaque nouvelle page arabe (l'ajouter d'abord à PAGES_AR).
+
+- Le menu et le pied de page arabes sont générés à partir de ceux d'une page
+  française (identiques partout) : un lien mène vers /ar/<page> si elle existe
+  en arabe, sinon vers la page française.
+- Le bouton de langue n'apparaît que sur les pages qui existent dans les deux
+  langues (ordinateur : à côté de WhatsApp ; mobile : en haut du menu burger).
+"""
+import glob
+import re
+import sys
+from urllib.parse import quote
+
+# Pages traduites (même nom que la page française, sous /ar/). "index" = accueil.
+PAGES_AR = [
+    "radiotherapie-prix-maroc-casablanca",
+    "prix-chimiotherapie-casablanca-maroc",
+    "ganglion-gonfle-cancer-casablanca",
+    "radiotherapie-alimentation-casablanca",
+    "radiotherapie-ou-se-faire-traiter-casablanca",
+]
+MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
+CSS_V = "16"
+
+WA_FR = ("https://wa.me/212782426808?text=" + quote("Bonjour Dr Bentahila, je souhaite prendre rendez-vous.\n"
+                                                    "السلام عليكم دكتورة بنتهيلة، أود حجز موعد.", safe=""))
+WA_AR = ("https://wa.me/212782426808?text=" + quote("السلام عليكم دكتورة بنتهيلة، أود حجز موعد.\n"
+                                                    "Bonjour Dr Bentahila, je souhaite prendre rendez-vous.", safe=""))
+
+NOM_AR = "د. غيثة بنتهيلة"
+
+# Textes du menu et du pied de page (arabe standard). Ordre : du plus long au plus court
+# n'est pas nécessaire, chaque texte est remplacé entre balises (>texte<) ou dans un attribut.
+TEXTES = {
+    # en-tête
+    "Dr\xa0Rita Bentahila": NOM_AR,
+    "Oncologue-Radiothérapeute": "طبيبة اختصاصية في الأورام والعلاج بالأشعة",
+    "Cancers": "السرطانات",
+    "Les + fréquents": "الأكثر شيوعًا",
+    "Cancer du sein": "سرطان الثدي",
+    "Cancer de la prostate": "سرطان البروستاتا",
+    "Cancer du poumon": "سرطان الرئة",
+    "Cancer du côlon": "سرطان القولون",
+    "Cancer du col de l'utérus": "سرطان عنق الرحم",
+    "Glioblastome": "الورم الأرومي الدبقي",
+    "Par localisation": "حسب الموضع",
+    "Cancers gynécologiques": "السرطانات النسائية",
+    "Cancers ORL & thyroïde": "سرطانات الأنف والأذن والحنجرة والغدة الدرقية",
+    "Cancers ORL": "سرطانات الأنف والأذن والحنجرة",
+    "Cancers digestifs": "السرطانات الهضمية",
+    "Tumeurs cérébrales": "أورام الدماغ",
+    "Cancers urologiques": "السرطانات البولية",
+    "Métastases": "النقائل",
+    "Sarcome": "الساركوما",
+    "Voir tous les cancers": "جميع السرطانات",
+    "→ Voir tous les cancers": "← جميع السرطانات",
+    "Traitements": "العلاجات",
+    "Traitements médicaux": "العلاجات الدوائية",
+    "Chimiothérapie": "العلاج الكيميائي",
+    "Immunothérapie": "العلاج المناعي",
+    "Thérapies ciblées": "العلاجات الموجّهة",
+    "Hormonothérapie": "العلاج الهرموني",
+    "Radiothérapie": "العلاج بالأشعة",
+    "Radiothérapie externe": "العلاج بالأشعة الخارجية",
+    "Radiothérapie stéréotaxique": "العلاج بالأشعة التجسيمي",
+    "Radiothérapie guidée par l'image": "العلاج بالأشعة الموجَّه بالصور",
+    "Curiethérapie": "العلاج الإشعاعي الموضعي",
+    "Voir tous les traitements": "جميع العلاجات",
+    "→ Voir tous les traitements": "← جميع العلاجات",
+    "Informations Patients": "معلومات للمرضى",
+    "Guides patients": "أدلة المرضى",
+    "Guide patient": "دليل المريض",
+    "Patients internationaux": "المرضى القادمون من الخارج",
+    "Dr\xa0Bentahila": "د. بنتهيلة",
+    "Le Dr\xa0Bentahila": NOM_AR,
+    "Parcours & expertise": "المسار والخبرة",
+    "FAQ": "أسئلة شائعة",
+    "Contact & accès": "الاتصال والعنوان",
+    "Contact &amp; accès": "الاتصال والعنوان",
+    "Demander un second avis": "طلب رأي طبي ثانٍ",
+    "Appeler": "اتصال",
+    "WhatsApp": "واتساب",
+    "MENU": "القائمة",
+    "Cancers traités": "السرطانات التي نعالجها",
+    "Actions rapides mobile": "إجراءات سريعة",
+    "Appeler le +212 7 82 42 68 08": "اتصال بالرقم ‎+212 7 82 42 68 08",
+    "Ouvrir le menu": "فتح القائمة",
+    "Menu mobile": "القائمة",
+    "Fermer": "إغلاق",
+    # pied de page
+    "Oncologue-Radiothérapeute · Docteur en Médecine": "طبيبة اختصاصية في الأورام والعلاج بالأشعة · دكتوراه في الطب",
+    "Navigation": "التصفح",
+    "Accueil": "الرئيسية",
+    "Articles": "المقالات",
+    "Contact": "اتصل بنا",
+    "Accès rapide": "روابط سريعة",
+    "Second avis cancer Maroc": "رأي طبي ثانٍ في السرطان بالمغرب",
+    "Métastases osseuses": "النقائل العظمية",
+    "Lun–Ven · Sur rendez-vous": "من الإثنين إلى الجمعة · بموعد مسبق",
+    "Lieux de consultation": "أماكن الاستشارة",
+    "Hôpital Universitaire International Cheikh Khalifa, Casablanca": "المستشفى الجامعي الدولي الشيخ خليفة، الدار البيضاء",
+    "Hôpital Général de Casablanca, Sidi Bernoussi": "المستشفى العام بالدار البيضاء، سيدي البرنوصي",
+    "© 2026 Dr\xa0Rita Bentahila — Tous droits réservés": f"© 2026 {NOM_AR} — جميع الحقوق محفوظة",
+    "Sitemap": "خريطة الموقع",
+    "Mentions légales": "الإشعار القانوني",
+    "Confidentialité": "الخصوصية",
+    "Cookies": "ملفات تعريف الارتباط",
+    "Avis Google Dr Bentahila": "تقييمات Google للدكتورة بنتهيلة",
+}
+# Textes laissés tels quels (noms propres, adresses, réseaux sociaux)
+GARDES = {"Facebook", "Instagram", "YouTube", "secretariat.drbentahila@gmail.com"}
+
+SLUGS_FR = {f[:-5] for f in glob.glob("*.html")}
+
+
+def lien(cible):
+    """Lien d'une page arabe vers une page du site."""
+    if cible in ("/", ""):
+        return "/ar/" if "index" in PAGES_AR else "/"
+    base, _, ancre = cible.partition("#")
+    if base in PAGES_AR:
+        return f"/ar/{base}" + (f"#{ancre}" if ancre else "")
+    if base in SLUGS_FR or base in ("sitemap.xml",):
+        return "/" + cible
+    return cible
+
+
+def traduire(fr):
+    s = fr.replace(WA_FR, WA_AR)
+    # liens internes
+    s = re.sub(r'href=("?)((?:[a-z0-9-]+(?:\.xml)?)(?:#[\w-]+)?|/)\1(?=[\s>])',
+               lambda m: f'href={m.group(1)}{lien(m.group(2))}{m.group(1)}', s)
+    s = s.replace("src=assets/", "src=/assets/")
+    # textes entre balises et attributs
+    def txt(m):
+        t = m.group(1)
+        brut = t.strip()
+        if brut in TEXTES:
+            return ">" + t.replace(brut, TEXTES[brut]) + "<"
+        return m.group(0)
+    s = re.sub(r">([^<>]+)<", txt, s)
+
+    def attr(m):
+        nom, q, v = m.group(1), m.group(2), m.group(3)
+        if v in TEXTES:
+            v = TEXTES[v]
+            q = '"'
+        return f'{nom}={q}{v}{q}'
+    s = re.sub(r'(aria-label|title)=("?)((?<=")[^"]*|[^\s>"]+)\2', attr, s)
+    # numéro de téléphone lisible de gauche à droite
+    s = re.sub(r">(\+212[\s\xa0\d]+)<", r"><span dir=ltr>\1</span><", s)
+    s = s.replace("<aside class=mob-drawer id=frDr", "<aside class=mob-drawer id=arDr dir=rtl")
+    return s
+
+
+def reste_francais(s):
+    """Textes visibles encore en français (contrôle)."""
+    out = []
+    for t in re.findall(r">([^<>]+)<", s):
+        t = t.strip()
+        if t and re.search(r"[A-Za-zÀ-ÿ]{3,}", t) and t not in GARDES and not re.search(r"[؀-ۿ]", t):
+            out.append(t)
+    return out
+
+
+def bouton_nav(cible, langue):
+    """Pastille FR | عربي (ordinateur). langue = langue de la page courante."""
+    if langue == "fr":
+        return (f'<li class=nav-lang><a class=lang-sw dir=ltr href=/ar/{cible} hreflang=ar '
+                f'aria-label="النسخة العربية — Version arabe"><span class=on lang=fr>FR</span>'
+                f'<span lang=ar>عربي</span></a></li>')
+    href = "/" if cible == "index" else f"/{cible}"
+    return (f'<li class=nav-lang><a class=lang-sw dir=ltr href={href} hreflang=fr lang=fr '
+            f'aria-label="Version française — النسخة الفرنسية"><span>FR</span>'
+            f'<span class=on lang=ar>عربي</span></a></li>')
+
+
+def bouton_tiroir(cible, langue):
+    """Sélecteur Français | العربية en haut du menu burger (mobile)."""
+    href_fr = "/" if cible == "index" else f"/{cible}"
+    href_ar = "/ar/" if cible == "index" else f"/ar/{cible}"
+    fr = ('<span class=on lang=fr aria-current=true>Français</span>' if langue == "fr"
+          else f'<a href={href_fr} hreflang=fr lang=fr>Français</a>')
+    ar = ('<span class=on lang=ar aria-current=true>العربية</span>' if langue == "ar"
+          else f'<a href={href_ar} hreflang=ar lang=ar>العربية</a>')
+    return f'<div class=md-lang-sw dir=ltr role=group aria-label="Langue — اللغة">{fr}{ar}</div>'
+
+
+def poser_boutons(s, cible, langue):
+    s = re.sub(r"<li class=nav-lang>.*?</li>", "", s)
+    s = re.sub(r"<div class=md-lang-sw.*?</div>", "", s)
+    # ancien lien « FR » / « Français » des pages arabes
+    s = re.sub(r'<li><a aria-label="FR, version française"[^>]*>FR</a></li>', "", s)
+    s = re.sub(r'<li><a href=[^ >]+ class=md-lang [^>]*>Français</a></li>', "", s)
+    # ordinateur : juste après le bouton WhatsApp du menu
+    m = re.search(r'(<li><a href="https://wa\.me/[^"]*"[^>]*class=nav-cta-wa.*?</a></li>)', s, re.S)
+    assert m, "bouton WhatsApp du menu introuvable"
+    s = s[:m.end()] + bouton_nav(cible, langue) + s[m.end():]
+    # mobile : en haut du menu burger
+    k = s.find("<div class=mob-drawer-body>")
+    assert k > 0, "menu burger introuvable"
+    k += len("<div class=mob-drawer-body>")
+    s = s[:k] + bouton_tiroir(cible, langue) + s[k:]
+    return s
+
+
+def main():
+    modele = open(MODELE_FR, encoding="utf-8").read()
+    i = modele.find("<body")
+    i = modele.find(">", i) + 1
+    entete_fr = modele[i:modele.find("<main", i)]
+    entete_fr = re.sub(r"<li class=nav-lang>.*?</li>", "", entete_fr)
+    entete_fr = re.sub(r"<div class=md-lang-sw.*?</div>", "", entete_fr)
+    pied_fr = modele[modele.find("<footer"):modele.find("</footer>") + len("</footer>")]
+    entete_ar = traduire(entete_fr)
+    pied_ar = traduire(pied_fr)
+    reste = reste_francais(entete_ar + pied_ar)
+    if reste:
+        sys.exit("Textes non traduits : " + repr(reste))
+
+    for slug in PAGES_AR:
+        f_ar = "index.html" if slug == "index" else f"{slug}.html"
+        # page arabe : nouvel en-tête et pied de page
+        p = f"ar/{f_ar}"
+        s = open(p, encoding="utf-8").read()
+        i = s.find(">", s.find("<body")) + 1
+        j = s.find("<main", i)
+        s = s[:i] + poser_boutons(entete_ar, slug, "ar") + s[j:]
+        a, b = s.find("<footer"), s.find("</footer>") + len("</footer>")
+        s = s[:a] + pied_ar + s[b:]
+        s = re.sub(r"ds\.css\?v=\d+", f"ds.css?v={CSS_V}", s)
+        open(p, "w", encoding="utf-8").write(s)
+        # page française : bouton de langue
+        s = open(f_ar, encoding="utf-8").read()
+        s = poser_boutons(s, slug, "fr")
+        open(f_ar, "w", encoding="utf-8").write(s)
+
+    # version de la feuille de style sur toutes les pages
+    for f in glob.glob("*.html") + glob.glob("ar/*.html"):
+        s = open(f, encoding="utf-8").read()
+        n = re.sub(r"ds\.css\?v=\d+", f"ds.css?v={CSS_V}", s)
+        if n != s:
+            open(f, "w", encoding="utf-8").write(n)
+    print(f"{len(PAGES_AR)} pages arabes à jour")
+
+
+if __name__ == "__main__":
+    main()
