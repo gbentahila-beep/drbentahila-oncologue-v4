@@ -27,6 +27,8 @@ PAGES_AR = [
     "contact",
     "cancers-casablanca",
     "traitements-cancer-casablanca",
+    "radiotherapie-cancer-casablanca",
+    "articles-cancer-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
