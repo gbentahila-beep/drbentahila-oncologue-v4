@@ -75,6 +75,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/therapies-ciblees-casablanca.html              /ar/therapies-ciblees-casablanca                   301!
 /ar/hormonotherapie-casablanca                     /ar/hormonotherapie-casablanca.html                200
 /ar/hormonotherapie-casablanca.html                /ar/hormonotherapie-casablanca                     301!
+/ar/radiotherapie-externe-casablanca               /ar/radiotherapie-externe-casablanca.html          200
+/ar/radiotherapie-externe-casablanca.html          /ar/radiotherapie-externe-casablanca               301!
+/ar/radiotherapie-stereotaxique-sbrt-casablanca    /ar/radiotherapie-stereotaxique-sbrt-casablanca.html 200
+/ar/radiotherapie-stereotaxique-sbrt-casablanca.html /ar/radiotherapie-stereotaxique-sbrt-casablanca    301!
+/ar/radiotherapie-igrt-casablanca                  /ar/radiotherapie-igrt-casablanca.html             200
+/ar/radiotherapie-igrt-casablanca.html             /ar/radiotherapie-igrt-casablanca                  301!
+/ar/curietherapie-casablanca                       /ar/curietherapie-casablanca.html                  200
+/ar/curietherapie-casablanca.html                  /ar/curietherapie-casablanca                       301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -142,16 +150,16 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-meta                                   /metastases-casablanca                           301
 /ar-cancer-prev                                   /prevention-cancer-casablanca                    301
 /ar-cancer-poumon                                 /cancer-poumon-casablanca                        301
-/ar-traitement-radio-ext                          /radiotherapie-externe-casablanca                301
-/ar-traitement-igrt                               /radiotherapie-igrt-casablanca                   301
+/ar-traitement-radio-ext                          /ar/radiotherapie-externe-casablanca             301
+/ar-traitement-igrt                               /ar/radiotherapie-igrt-casablanca                301
 /ar-traitement-ciblee                             /ar/therapies-ciblees-casablanca                 301
-/ar-traitement-curie                              /curietherapie-casablanca                        301
+/ar-traitement-curie                              /ar/curietherapie-casablanca                     301
 /ar-traitement-chimio                             /ar/chimiotherapie-casablanca                    301
 /ar-traitement-immuno                             /ar/immunotherapie-casablanca                    301
 /ar-traitement-hormono                            /ar/hormonotherapie-casablanca                   301
 /ar-hormonotherapie                               /ar/hormonotherapie-casablanca                   301
-/ar-traitement-sbrt                               /radiotherapie-stereotaxique-sbrt-casablanca     301
-/ar-sbrt-radiotherapie-stereotaxique-casablanca   /radiotherapie-stereotaxique-sbrt-casablanca     301
+/ar-traitement-sbrt                               /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
+/ar-sbrt-radiotherapie-stereotaxique-casablanca   /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
 
 # Variantes legacy AR avec extension .html
 /ar-cancer-sein.html                              /cancer-sein-casablanca                          301
@@ -163,16 +171,16 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-meta.html                              /metastases-casablanca                           301
 /ar-cancer-prev.html                              /prevention-cancer-casablanca                    301
 /ar-cancer-poumon.html                            /cancer-poumon-casablanca                        301
-/ar-traitement-radio-ext.html                     /radiotherapie-externe-casablanca                301
-/ar-traitement-igrt.html                          /radiotherapie-igrt-casablanca                   301
+/ar-traitement-radio-ext.html                     /ar/radiotherapie-externe-casablanca             301
+/ar-traitement-igrt.html                          /ar/radiotherapie-igrt-casablanca                301
 /ar-traitement-ciblee.html                        /ar/therapies-ciblees-casablanca                 301
-/ar-traitement-curie.html                         /curietherapie-casablanca                        301
+/ar-traitement-curie.html                         /ar/curietherapie-casablanca                     301
 /ar-traitement-chimio.html                        /ar/chimiotherapie-casablanca                    301
 /ar-traitement-immuno.html                        /ar/immunotherapie-casablanca                    301
 /ar-traitement-hormono.html                       /ar/hormonotherapie-casablanca                   301
 /ar-hormonotherapie.html                          /ar/hormonotherapie-casablanca                   301
-/ar-traitement-sbrt.html                          /radiotherapie-stereotaxique-sbrt-casablanca     301
-/ar-sbrt-radiotherapie-stereotaxique-casablanca.html /radiotherapie-stereotaxique-sbrt-casablanca     301!
+/ar-traitement-sbrt.html                          /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
+/ar-sbrt-radiotherapie-stereotaxique-casablanca.html /ar/radiotherapie-stereotaxique-sbrt-casablanca  301!
 
 # -----------------------------------------------------------------------------
 # Mappings article-artXX → slugs longs (FR)
@@ -247,8 +255,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art11.html                            /radiotherapie-deroulement-seance-casablanca     301
 /ar-article-art12                                 /effets-secondaires-radiotherapie-casablanca     301!
 /ar-article-art12.html                            /effets-secondaires-radiotherapie-casablanca     301
-/ar-article-art13                                 /radiotherapie-stereotaxique-sbrt-casablanca     301!
-/ar-article-art13.html                            /radiotherapie-stereotaxique-sbrt-casablanca     301
+/ar-article-art13                                 /ar/radiotherapie-stereotaxique-sbrt-casablanca  301!
+/ar-article-art13.html                            /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
 /ar-article-art14                                 /cancer-prostate-symptomes-casablanca            301!
 /ar-article-art14.html                            /cancer-prostate-symptomes-casablanca            301
 /ar-article-art15                                 /radiotherapie-vs-chimiotherapie-casablanca      301!

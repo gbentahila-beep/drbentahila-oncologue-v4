@@ -201,5 +201,7 @@ def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None, 
     if "FAQPage" in fr[:i]:
         noeuds["FAQPage"] = lambda n: faq_jsonld(c, url)
     head = entete(fr[:fr.index("<body")], slug, titre, description, date, noeuds=noeuds)
-    open(f"ar/{slug}.html", "w", encoding="utf-8").write(head + fr[fr.index("<body"):i] + c + fr[j:])
+    fin = communs(fr[j:]).replace('aria-label="Contacter le Dr Bentahila sur WhatsApp"',
+                                  'aria-label="تواصل مع د. بنتهيلة عبر واتساب"')
+    open(f"ar/{slug}.html", "w", encoding="utf-8").write(head + fr[fr.index("<body"):i] + c + fin)
     print(f"ar/{slug}.html écrit")

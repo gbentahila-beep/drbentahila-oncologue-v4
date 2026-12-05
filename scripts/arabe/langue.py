@@ -35,6 +35,10 @@ PAGES_AR = [
     "immunotherapie-casablanca",
     "therapies-ciblees-casablanca",
     "hormonotherapie-casablanca",
+    "radiotherapie-externe-casablanca",
+    "radiotherapie-stereotaxique-sbrt-casablanca",
+    "radiotherapie-igrt-casablanca",
+    "curietherapie-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
@@ -268,6 +272,9 @@ def liens_corps_ar():
                 s = s.replace(f'"item":"{SITE}/{b}"', f'"item":"{SITE}/ar/{b}"')
         if "index" in PAGES_AR:
             s = s.replace(f'"item":"{SITE}/"', f'"item":"{SITE}/ar/"')
+        # boutons flottants (appel, WhatsApp)
+        s = s.replace('aria-label="Appeler le +212 7 82 42 68 08"', 'aria-label="اتصال بالرقم \u200e+212 7 82 42 68 08"')
+        s = s.replace('aria-label="Contacter le Dr Bentahila sur WhatsApp"', 'aria-label="تواصل مع د. بنتهيلة عبر واتساب"')
         open(p, "w", encoding="utf-8").write(s)
 
 

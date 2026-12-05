@@ -138,3 +138,32 @@ def therapie(nom, autres):
         n["alternateName"] = autres
         return n
     return f
+
+# Pages radiothérapie (externe, stéréotaxie, IGRT, curiethérapie) : titres de pages liées et libellés
+ETIQUETTES.update({"Stratégie": "استراتيجية", "Localisation": "الموضع"})
+GABARIT.update({
+    "Une radiothérapie vous a été proposée ?": "هل اقتُرح عليك علاج بالأشعة؟",
+    "Radiothérapie externe (IMRT/VMAT)": "العلاج بالأشعة الخارجية (IMRT/VMAT)",
+    "SBRT stéréotaxique": "العلاج بالأشعة التجسيمي (SBRT)",
+    "Radiothérapie stéréotaxique": "العلاج بالأشعة التجسيمي",
+    "Radiothérapie guidée par l'image": "العلاج بالأشعة الموجَّه بالصور",
+    "Curiethérapie": "العلاج الإشعاعي الموضعي",
+    "Curiethérapie gynécologique": "العلاج الإشعاعي الموضعي النسائي",
+    "Curiethérapie de la prostate": "العلاج الإشعاعي الموضعي للبروستاتا",
+    "Déroulement d'une séance": "مراحل الجلسة",
+    "Oligométastases": "النقائل المحدودة العدد",
+    "Métastases vertébrales": "النقائل الفقرية",
+    "Métastases cérébrales": "النقائل الدماغية",
+    "Métastases osseuses": "النقائل العظمية",
+    "Cancer du col de l'utérus": "سرطان عنق الرحم",
+    "Cancer de l'endomètre": "سرطان بطانة الرحم",
+    "Cancer de la prostate": "سرطان البروستاتا",
+})
+FRAGMENTS_GUIDE += [
+    ("<strong>Est-ce douloureux ?</strong>", "<strong>هل هو مؤلم؟</strong>"),
+    ("<strong>Pour qui ?</strong>", "<strong>لمن؟</strong>"),
+    ("<strong>À quoi ça sert ?</strong>", "<strong>ما فائدته؟</strong>"),
+    ('data-label="Objectif"', 'data-label="الهدف"'),
+    ('data-label="Exemples"', 'data-label="أمثلة"'),
+]
+GUIDE.update({"Objectif": "الهدف", "Exemples": "أمثلة"})
