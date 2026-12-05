@@ -34,6 +34,19 @@ def remplacer(s, avant, apres):
     return s.replace(avant, apres)
 
 
+def textes(c, D):
+    """Remplace des textes entiers entre deux balises (>texte<), espaces autour conservés.
+
+    Pratique pour les cartes et libellés répétés ; chaque texte doit exister au moins une fois.
+    """
+    for avant, apres in D.items():
+        motif = re.compile(r">(\s*)" + re.escape(avant) + r"(\s*)<")
+        if not motif.search(c):
+            sys.exit(f"Texte introuvable ou modifié dans la page française : {avant[:100]}")
+        c = motif.sub(lambda m: f">{m.group(1)}{apres}{m.group(2)}<", c)
+    return c
+
+
 def texte(h):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip()
 
@@ -150,7 +163,8 @@ def fil_ariane(noms):
 
 
 def faq_jsonld(c, url):
-    items = re.findall(r"<summary>((?:(?!</summary>).)*)</summary>\s*<div class=(?:acc-body|ct-faq-a)>(.*?)</div></details>", c, re.S)
+    items = re.findall(r'<summary>((?:(?!</summary>).)*)</summary>\s*<div class="?(?:acc-body|ct-faq-a)"?>(.*?)</div></details>',
+                       c, re.S)
     return {"@type": "FAQPage", "@id": f"{url}#faq", "inLanguage": "ar-MA",
             "mainEntity": [{"@type": "Question", "name": texte(q),
                             "acceptedAnswer": {"@type": "Answer", "text": texte(r)}} for q, r in items]}
@@ -159,3 +173,29 @@ def faq_jsonld(c, url):
 def mois(date):
     a, m, _ = date.split("-")
     return f"{MOIS[m]} {a}"
+
+
+def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None):
+    """Page au gabarit standard (<main>…</main>) : textes T (fragments) puis D (textes entiers).
+
+    optionnels : libellés communs à plusieurs pages, remplacés seulement s'ils sont présents.
+    """
+    fr = open(f"{slug}.html", encoding="utf-8").read()
+    i, j = fr.index("<main"), fr.index("</main>") + len("</main>")
+    c = fr[i:j].replace("&nbsp;", " ").replace("\xa0", " ").replace("\u202f", " ")
+    for avant, apres in T:
+        c = remplacer(c, avant, apres)
+    c = textes(c, D)
+    if optionnels:
+        c = textes(c, {k: v for k, v in optionnels.items() if re.search(r">\s*" + re.escape(k) + r"\s*<", c)})
+    c = communs(c)
+    c = avis_arabe_en_premier(c)
+    c = chemins_absolus(c)
+    controle(c, permis)
+    url = f"{SITE}/ar/{slug}"
+    noeuds = {"BreadcrumbList": fil_ariane(fil)}
+    if "FAQPage" in fr[:i]:
+        noeuds["FAQPage"] = lambda n: faq_jsonld(c, url)
+    head = entete(fr[:fr.index("<body")], slug, titre, description, date, noeuds=noeuds)
+    open(f"ar/{slug}.html", "w", encoding="utf-8").write(head + fr[fr.index("<body"):i] + c + fr[j:])
+    print(f"ar/{slug}.html écrit")

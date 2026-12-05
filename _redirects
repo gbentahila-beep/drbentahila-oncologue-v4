@@ -55,6 +55,10 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/a-propos-casablanca.html                       /ar/a-propos-casablanca                            301!
 /ar/contact                                        /ar/contact.html                                   200
 /ar/contact.html                                   /ar/contact                                        301!
+/ar/cancers-casablanca                             /ar/cancers-casablanca.html                        200
+/ar/cancers-casablanca.html                        /ar/cancers-casablanca                             301!
+/ar/traitements-cancer-casablanca                  /ar/traitements-cancer-casablanca.html             200
+/ar/traitements-cancer-casablanca.html             /ar/traitements-cancer-casablanca                  301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
