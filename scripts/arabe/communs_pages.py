@@ -454,3 +454,24 @@ def fil_digestif(nom_fr, nom_ar):
             f"digestifs</a> › {nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-digestifs-casablanca">{DIGESTIFS}</a> › '
             f"{nom_ar}</nav>")
+
+
+ORL = "سرطانات الأنف والأذن والحنجرة"
+GABARIT.update({
+    "Cancer de l'oropharynx": "سرطان البلعوم الفموي",
+    "Cancer du nasopharynx": "سرطان البلعوم الأنفي",
+    "Cancer de la cavité buccale": "سرطان تجويف الفم",
+    "Cancer de l'oropharynx — HPV": "سرطان البلعوم الفموي وفيروس HPV",
+    "Cancer du nasopharynx (cavum)": "سرطان البلعوم الأنفي",
+    "Tous les cancers ORL": "جميع سرطانات الأنف والأذن والحنجرة",
+    "Chimiothérapie concomitante": "العلاج الكيميائي المتزامن",
+})
+ETIQUETTES.update({"Sous-type ORL": "نوع فرعي"})
+
+
+def fil_orl(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages de cancers ORL."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-orl-casablanca">Cancers ORL</a> › '
+            f"{nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-orl-casablanca">{ORL}</a> › '
+            f"{nom_ar}</nav>")
