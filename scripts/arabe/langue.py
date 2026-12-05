@@ -101,6 +101,10 @@ PAGES_AR = [
     "sarcome-ewing-casablanca",
     "sarcome-uterin-casablanca",
     "cancer-prostate-symptomes-casablanca",
+    "symptomes-cancer-poumon-casablanca",
+    "symptomes-cancer-sein-casablanca",
+    "toux-persistante-cancer-casablanca",
+    "douleur-thoracique-oncologue-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

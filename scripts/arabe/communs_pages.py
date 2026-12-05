@@ -557,3 +557,27 @@ GABARIT.update({
     "Cancer de la prostate — guide complet": "سرطان البروستاتا: الدليل الكامل",
     "Curiethérapie HDR / LDR": "العلاج الإشعاعي الموضعي بمعدل جرعة عالٍ أو منخفض",
 })
+# Articles « symptômes »
+GABARIT.update({
+    "Toux persistante": "السعال المستمر",
+    "Toux persistante : quand consulter ?": "السعال المستمر: متى تستشير الطبيب؟",
+    "Toux persistante : signes à connaître": "السعال المستمر: علامات ينبغي معرفتها",
+    "Essoufflement et fatigue": "ضيق التنفس والتعب",
+    "Douleur thoracique": "ألم الصدر",
+    "Perte de poids inexpliquée": "فقدان الوزن غير المبرَّر",
+    "Ganglion gonflé : faut-il consulter ?": "العقدة اللمفاوية المنتفخة: هل يجب استشارة الطبيب؟",
+    "Ganglion gonflé : signes à connaître": "العقدة اللمفاوية المنتفخة: علامات ينبغي معرفتها",
+    "Cancer du poumon — guide complet": "سرطان الرئة: الدليل الكامل",
+    "Cancer du poumon — guide": "سرطان الرئة: الدليل",
+    "Cancer du sein — guide complet": "سرطان الثدي: الدليل الكامل",
+    "Dépistage et mammographie": "الكشف والتصوير الشعاعي للثدي",
+    "Demander un second avis": "طلب رأي طبي ثانٍ",
+    "Quel médecin consulter ?": "أيّ طبيب أستشير؟",
+    "Les facteurs de risque": "عوامل الخطر",
+    "Scanner du thorax": "سكانير الصدر",
+})
+FRAGMENTS_GUIDE += [
+    ("<strong>Consultez si vous avez :</strong>", "<strong>استشر الطبيب إذا كانت لديك:</strong>"),
+    ("<li><strong>Institut National du Cancer (INCa)</strong> — Les cancers du poumon.</li>",
+     "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: سرطانات الرئة.</li>"),
+]

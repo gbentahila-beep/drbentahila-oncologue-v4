@@ -203,6 +203,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/sarcome-uterin-casablanca.html                 /ar/sarcome-uterin-casablanca                      301!
 /ar/cancer-prostate-symptomes-casablanca           /ar/cancer-prostate-symptomes-casablanca.html      200
 /ar/cancer-prostate-symptomes-casablanca.html      /ar/cancer-prostate-symptomes-casablanca           301!
+/ar/symptomes-cancer-poumon-casablanca             /ar/symptomes-cancer-poumon-casablanca.html        200
+/ar/symptomes-cancer-poumon-casablanca.html        /ar/symptomes-cancer-poumon-casablanca             301!
+/ar/symptomes-cancer-sein-casablanca               /ar/symptomes-cancer-sein-casablanca.html          200
+/ar/symptomes-cancer-sein-casablanca.html          /ar/symptomes-cancer-sein-casablanca               301!
+/ar/toux-persistante-cancer-casablanca             /ar/toux-persistante-cancer-casablanca.html        200
+/ar/toux-persistante-cancer-casablanca.html        /ar/toux-persistante-cancer-casablanca             301!
+/ar/douleur-thoracique-oncologue-casablanca        /ar/douleur-thoracique-oncologue-casablanca.html   200
+/ar/douleur-thoracique-oncologue-casablanca.html   /ar/douleur-thoracique-oncologue-casablanca        301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -351,20 +359,20 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # -----------------------------------------------------------------------------
 # Mappings article-artXX → slugs longs (AR)
 # -----------------------------------------------------------------------------
-/ar-article-art01                                 /symptomes-cancer-poumon-casablanca              301!
-/ar-article-art01.html                            /symptomes-cancer-poumon-casablanca              301
-/ar-article-art02                                 /toux-persistante-cancer-casablanca              301!
-/ar-article-art02.html                            /toux-persistante-cancer-casablanca              301
-/ar-article-art03                                 /douleur-thoracique-oncologue-casablanca         301!
-/ar-article-art03.html                            /douleur-thoracique-oncologue-casablanca         301
+/ar-article-art01                                 /ar/symptomes-cancer-poumon-casablanca           301!
+/ar-article-art01.html                            /ar/symptomes-cancer-poumon-casablanca           301
+/ar-article-art02                                 /ar/toux-persistante-cancer-casablanca           301!
+/ar-article-art02.html                            /ar/toux-persistante-cancer-casablanca           301
+/ar-article-art03                                 /ar/douleur-thoracique-oncologue-casablanca      301!
+/ar-article-art03.html                            /ar/douleur-thoracique-oncologue-casablanca      301
 /ar-article-art04                                 /essoufflement-fatigue-cancer-casablanca         301!
 /ar-article-art04.html                            /essoufflement-fatigue-cancer-casablanca         301
 /ar-article-art05                                 /perte-poids-cancer-casablanca                   301!
 /ar-article-art05.html                            /perte-poids-cancer-casablanca                   301
 /ar-article-art06                                 /ar/ganglion-gonfle-cancer-casablanca            301!
 /ar-article-art06.html                            /ar/ganglion-gonfle-cancer-casablanca            301
-/ar-article-art07                                 /symptomes-cancer-sein-casablanca                301!
-/ar-article-art07.html                            /symptomes-cancer-sein-casablanca                301
+/ar-article-art07                                 /ar/symptomes-cancer-sein-casablanca             301!
+/ar-article-art07.html                            /ar/symptomes-cancer-sein-casablanca             301
 /ar-article-art08                                 /depistage-cancer-sein-casablanca                301!
 /ar-article-art08.html                            /depistage-cancer-sein-casablanca                301
 /ar-article-art09                                 /depistage-cancer-sein-casablanca                301!
