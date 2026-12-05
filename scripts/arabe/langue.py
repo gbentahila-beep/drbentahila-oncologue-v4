@@ -89,6 +89,10 @@ PAGES_AR = [
     "schwannome-casablanca",
     "craniopharyngiome-casablanca",
     "metastases-cerebrales-casablanca",
+    "metastases-casablanca",
+    "oligometastases-casablanca",
+    "metastases-osseuses-casablanca",
+    "metastases-vertebrales-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

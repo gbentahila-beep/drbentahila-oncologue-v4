@@ -496,3 +496,14 @@ def fil_cerveau(nom_fr, nom_ar):
             f"cérébrales</a> › {nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="tumeurs-cerebrales-casablanca">{CERVEAU}</a> › '
             f"{nom_ar}</nav>")
+
+# Métastases : fil d'Ariane des pages de la rubrique
+METASTASES = "النقائل"
+
+
+def fil_metastases(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages métastases (Accueil › Métastases › …)."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="metastases-casablanca">Métastases</a> › '
+            f"{nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="metastases-casablanca">{METASTASES}</a> › '
+            f"{nom_ar}</nav>")
