@@ -163,6 +163,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/cancer-poumon-nsclc-casablanca.html            /ar/cancer-poumon-nsclc-casablanca                 301!
 /ar/cancer-poumon-sclc-casablanca                  /ar/cancer-poumon-sclc-casablanca.html             200
 /ar/cancer-poumon-sclc-casablanca.html             /ar/cancer-poumon-sclc-casablanca                  301!
+/ar/tumeurs-cerebrales-casablanca                  /ar/tumeurs-cerebrales-casablanca.html             200
+/ar/tumeurs-cerebrales-casablanca.html             /ar/tumeurs-cerebrales-casablanca                  301!
+/ar/glioblastome-casablanca                        /ar/glioblastome-casablanca.html                   200
+/ar/glioblastome-casablanca.html                   /ar/glioblastome-casablanca                        301!
+/ar/gliomes-bas-grade-casablanca                   /ar/gliomes-bas-grade-casablanca.html              200
+/ar/gliomes-bas-grade-casablanca.html              /ar/gliomes-bas-grade-casablanca                   301!
+/ar/adenome-hypophyse-casablanca                   /ar/adenome-hypophyse-casablanca.html              200
+/ar/adenome-hypophyse-casablanca.html              /ar/adenome-hypophyse-casablanca                   301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -226,7 +234,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-digestif                               /ar/cancers-digestifs-casablanca                 301
 /ar-cancer-gyneco                                 /ar/cancers-gynecologiques-casablanca            301
 /ar-cancer-orl                                    /ar/cancers-orl-casablanca                       301
-/ar-cancer-neuro                                  /tumeurs-cerebrales-casablanca                   301
+/ar-cancer-neuro                                  /ar/tumeurs-cerebrales-casablanca                301
 /ar-cancer-meta                                   /metastases-casablanca                           301
 /ar-cancer-prev                                   /prevention-cancer-casablanca                    301
 /ar-cancer-poumon                                 /ar/cancer-poumon-casablanca                     301
@@ -247,7 +255,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-digestif.html                          /ar/cancers-digestifs-casablanca                 301
 /ar-cancer-gyneco.html                            /ar/cancers-gynecologiques-casablanca            301
 /ar-cancer-orl.html                               /ar/cancers-orl-casablanca                       301
-/ar-cancer-neuro.html                             /tumeurs-cerebrales-casablanca                   301
+/ar-cancer-neuro.html                             /ar/tumeurs-cerebrales-casablanca                301
 /ar-cancer-meta.html                              /metastases-casablanca                           301
 /ar-cancer-prev.html                              /prevention-cancer-casablanca                    301
 /ar-cancer-poumon.html                            /ar/cancer-poumon-casablanca                     301

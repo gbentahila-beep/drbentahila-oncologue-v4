@@ -81,6 +81,10 @@ PAGES_AR = [
     "cancer-nasopharynx-casablanca",
     "cancer-poumon-nsclc-casablanca",
     "cancer-poumon-sclc-casablanca",
+    "tumeurs-cerebrales-casablanca",
+    "glioblastome-casablanca",
+    "gliomes-bas-grade-casablanca",
+    "adenome-hypophyse-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

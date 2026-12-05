@@ -475,3 +475,24 @@ def fil_orl(nom_fr, nom_ar):
             f"{nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-orl-casablanca">{ORL}</a> › '
             f"{nom_ar}</nav>")
+
+# Tumeurs cérébrales : fil d'Ariane des pages de la rubrique et libellés communs
+CERVEAU = "أورام الدماغ"
+GABARIT.update({
+    "Glioblastome": "الورم الأرومي الدبقي",
+    "Gliomes de bas grade": "الأورام الدبقية منخفضة الدرجة",
+    "Méningiome": "الورم السحائي",
+    "Schwannome": "الورم الشفاني",
+    "Adénome de l'hypophyse": "الورم الغدي النخامي",
+    "Craniopharyngiome": "الورم القحفي البلعومي",
+    "Choisissez votre type de tumeur": "اختر نوع الورم الذي يخصّك",
+    "Radio-chirurgie stéréotaxique (SRS)": "الجراحة الإشعاعية التجسيمية",
+})
+
+
+def fil_cerveau(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages tumeurs cérébrales (Accueil › Tumeurs cérébrales › …)."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="tumeurs-cerebrales-casablanca">Tumeurs '
+            f"cérébrales</a> › {nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="tumeurs-cerebrales-casablanca">{CERVEAU}</a> › '
+            f"{nom_ar}</nav>")
