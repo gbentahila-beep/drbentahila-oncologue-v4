@@ -281,16 +281,21 @@ GABARIT.update({"Voir les adresses des hôpitaux": "عناوين المستشف�
 
 
 # Pages cancers : nœud MedicalCondition (nom, autres noms, listes de noms dans l'ordre du français)
-def maladie(nom, autres, anatomie=None, **listes):
+def maladie(nom, autres, anatomie=None, epidemiologie=None, **listes):
     """listes : possibleTreatment=[…], typicalTest=[…], riskFactor=[…], signOrSymptom=[…] (noms arabes).
 
     anatomie : nom arabe de associatedAnatomy, quand le nœud français en a une.
+    epidemiologie : texte arabe de epidemiology, quand le nœud français en a un.
     """
     def f(n):
         if anatomie:
             n["associatedAnatomy"]["name"] = anatomie
+        if epidemiologie:
+            n["epidemiology"] = epidemiologie
+        alt = n.get("alternateName", [])
+        alt = [alt] if isinstance(alt, str) else alt
         # noms arabes d'abord, puis nom français et synonymes non arabes (liens entre langues pour Google)
-        etrangers = [n["name"]] + [x for x in n.get("alternateName", []) if not re.search("[\u0600-\u06ff]", x)]
+        etrangers = [n["name"]] + [x for x in alt if not re.search("[\u0600-\u06ff]", x)]
         n["name"] = nom
         n["alternateName"] = autres + [x for x in etrangers if x not in autres]
         for cle, noms in listes.items():
@@ -586,3 +591,11 @@ GABARIT.update({"Ganglion gonflé": "العقدة اللمفاوية المنت�
                 "Les causes possibles": "الأسباب المحتملة"})
 GABARIT.update({"Déroulement d'une séance de radiothérapie": "كيف تجري جلسة العلاج بالأشعة",
                 "Prévention des cancers": "الوقاية من السرطانات"})
+GABARIT.update({"À propos du Dr Rita Bentahila": "عن الدكتورة غيثة بنتهيلة",
+                "Deuxième avis cancer au Maroc": "الرأي الطبي الثاني في السرطان بالمغرب"})
+ETIQUETTES.update({"Médecin": "الطبيبة"})
+GABARIT.update({"Cancers pris en charge": "السرطانات التي يُتكفَّل بها"})
+GABARIT.update({"Chimiothérapie — guide complet": "العلاج الكيميائي: الدليل الكامل",
+                "Effets secondaires de la chimiothérapie": "الآثار الجانبية للعلاج الكيميائي"})
+GABARIT.update({"Effets secondaires de la chimio": "الآثار الجانبية للعلاج الكيميائي",
+                "Travailler pendant la chimiothérapie": "العمل خلال العلاج الكيميائي"})

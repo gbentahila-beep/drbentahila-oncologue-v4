@@ -109,6 +109,10 @@ PAGES_AR = [
     "perte-poids-cancer-casablanca",
     "quand-consulter-oncologue-casablanca",
     "depistage-cancer-sein-casablanca",
+    "prevention-cancer-casablanca",
+    "cancers-plus-frequents-maroc",
+    "effets-secondaires-chimiotherapie-casablanca",
+    "travailler-pendant-chimiotherapie-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

@@ -163,6 +163,15 @@ def fil_ariane(noms):
     return f
 
 
+def nombres_ltr(c):
+    """Garde de gauche à droite les nombres à milliers groupés (10 410), que le sens arabe inverserait (410 10)."""
+    morceaux = re.split(r"(<[^>]+>)", c)
+    for k in range(0, len(morceaux), 2):
+        morceaux[k] = re.sub(r"(?<![\d.,])(\d{1,3}(?:[ \xa0]\d{3})+)(?!\d)",
+                             lambda m: "<span dir=ltr>" + m.group(1).replace(" ", "\xa0") + "</span>", morceaux[k])
+    return "".join(morceaux)
+
+
 def faq_jsonld(c, url):
     if 'id="faq"' in c:  # seulement la section FAQ (pas les autres accordéons de la page)
         c = c[c.index('id="faq"'):]
@@ -199,6 +208,7 @@ def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None, 
     c = avis_arabe_en_premier(c)
     c = chemins_absolus(c)
     controle(c, permis)
+    c = nombres_ltr(c)
     url = f"{SITE}/ar/{slug}"
     noeuds = dict(noeuds or {}, BreadcrumbList=fil_ariane(fil))
     if "FAQPage" in fr[:i]:
