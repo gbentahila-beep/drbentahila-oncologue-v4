@@ -106,7 +106,7 @@ T = [
      "توحّد المصطلحات التشريحية المرضية (السرطانة الحرشفية، والسرطانة الغدية، وأشكالهما) المدرجة في تقريرك.</li>"),
     ("<li><strong>ASPEN / ESPEN — Recommandations nutritionnelles en oncologie digestive.</strong> Ce que ça change : "
      "encadre l'évaluation et le soutien nutritionnel (suppléments oraux, jéjunostomie) qui est un pilier du parcours.</li>",
-     "<li><strong>الجمعيتان الأمريكية والأوروبية للتغذية السريرية (<bdi>ASPEN / ESPEN</bdi>): توصيات التغذية في أورام "
+     "<li><strong>الجمعيتان الأمريكية والأوروبية للتغذية السريرية (<span class=nw><bdi>ASPEN / ESPEN</bdi></span>): توصيات التغذية في أورام "
      "الجهاز الهضمي.</strong> ما الذي تغيّره: تؤطّر التقييم والدعم الغذائي (المكمّلات الفموية، وفغر الصائم للتغذية)، "
      "وهو ركيزة من ركائز المسار العلاجي.</li>"),
 ]

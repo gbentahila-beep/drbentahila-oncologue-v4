@@ -23,6 +23,7 @@ ETIQUETTES = {
     "Traitement": "علاج",
     "À propos": "من نحن",
     "FAQ": "أسئلة",
+    "Tumeur": "ورم",
 }
 
 # Fragments d'attributs

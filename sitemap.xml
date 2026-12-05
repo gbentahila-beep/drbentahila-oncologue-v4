@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Mis à jour : 2026-12-05
-   FR pages: 105 | AR pages: 50 | Total URLs: 155
+   FR pages: 105 | AR pages: 54 | Total URLs: 159
   -->
 
   <!-- ===== Homepage ===== -->
@@ -537,6 +537,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-rein-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca"/>
   </url>
   <url>
@@ -562,6 +563,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-vagin-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca"/>
   </url>
   <url>
@@ -570,6 +572,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-vessie-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca"/>
   </url>
   <url>
@@ -578,6 +581,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-vulve-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca"/>
   </url>
   <url>
@@ -1366,5 +1370,41 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-pancreas-casablanca"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-pancreas-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-pancreas-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/cancer-vulve-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-vulve-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vulve-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/cancer-vagin-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-vagin-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vagin-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/cancer-vessie-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-vessie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-vessie-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/cancer-rein-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancer-rein-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-rein-casablanca"/>
   </url>
 </urlset>

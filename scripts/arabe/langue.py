@@ -69,6 +69,10 @@ PAGES_AR = [
     "cancer-oesophage-casablanca",
     "cancer-foie-casablanca",
     "cancer-pancreas-casablanca",
+    "cancer-vulve-casablanca",
+    "cancer-vagin-casablanca",
+    "cancer-vessie-casablanca",
+    "cancer-rein-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

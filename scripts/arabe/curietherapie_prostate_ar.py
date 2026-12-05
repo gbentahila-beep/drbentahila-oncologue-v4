@@ -126,7 +126,7 @@ T = [
      "الذي تغيّره بالنسبة لك: تحدّد دواعي العلاج الإشعاعي الموضعي حسب فئة الخطورة.</li>"),
     ("<li><strong>GEC-ESTRO / ESTRO-ACROP — Recommandations pour la curiethérapie de prostate à haut débit.</strong> Ce qui "
      "change pour vous : décrivent la technique, le calcul de dose et les contre-indications.</li>",
-     "<li><strong>توصيات <bdi>GEC-ESTRO / ESTRO-ACROP</bdi> للعلاج الإشعاعي الموضعي عالي الجرعة للبروستاتا.</strong> ما "
+     "<li><strong>توصيات <span class=nw><bdi>GEC-ESTRO / ESTRO-ACROP</bdi></span> للعلاج الإشعاعي الموضعي عالي الجرعة للبروستاتا.</strong> ما "
      "الذي تغيّره بالنسبة لك: تصف التقنية وحساب الجرعة وموانع الاستعمال.</li>"),
     ("<li><strong>SFRO — RECORAD, recommandations françaises de radiothérapie et de curiethérapie (2022).</strong> Ce qui "
      "change pour vous : fixent les doses et les associations de référence.</li>",

@@ -102,7 +102,7 @@ T = [
     ("<li><strong>ESTRO ACROP / GEC-ESTRO — Recommandations sur curiethérapie gynécologique (col, endomètre).</strong> Ce "
      "qui change pour vous : standardisent l'utilisation de l'imagerie pour la planification, indispensables "
      "aujourd'hui.</li>",
-     "<li><strong>توصيات <bdi>ESTRO ACROP / GEC-ESTRO</bdi> حول العلاج الإشعاعي الموضعي النسائي (عنق الرحم، وبطانة "
+     "<li><strong>توصيات <span class=nw><bdi>ESTRO ACROP / GEC-ESTRO</bdi></span> حول العلاج الإشعاعي الموضعي النسائي (عنق الرحم، وبطانة "
      "الرحم).</strong> ما الذي تغيّره بالنسبة لك: توحّد استعمال التصوير في التخطيط، وهو أمر لا غنى عنه اليوم.</li>"),
     ("<li><strong>NCCN Guidelines — Cervical Cancer, Endometrial Cancer, Prostate Cancer.</strong> Ce qui change pour vous "
      ": les recommandations majeures incluent la curiethérapie comme étape clé.</li>",
@@ -114,7 +114,7 @@ T = [
      "الإشعاعي الموضعي للبروستاتا (بجرعة منخفضة أو عالية).</li>"),
     ("<li><strong>ESTRO / EORTC — Recommandations sur curiethérapie ORL et du sein.</strong> Ce qui change pour vous : "
      "cadrent les indications très sélectionnées.</li>",
-     "<li><strong>توصيات <bdi>ESTRO / EORTC</bdi> حول العلاج الإشعاعي الموضعي للأنف والأذن والحنجرة وللثدي.</strong> ما "
+     "<li><strong>توصيات <span class=nw><bdi>ESTRO / EORTC</bdi></span> حول العلاج الإشعاعي الموضعي للأنف والأذن والحنجرة وللثدي.</strong> ما "
      "الذي تغيّره بالنسبة لك: تؤطّر دواعي العلاج المنتقاة بعناية.</li>"),
     # précédent / suivant
     ('<span class="pnl">Précédent</span>IGRT</div>', '<span class="pnl">السابق</span>العلاج الموجَّه بالصور (IGRT)</div>'),

@@ -102,16 +102,16 @@ T = [
     ("<li><strong>ESGO / ESTRO / ESP — Recommandations pour la prise en charge du cancer du col de l'utérus "
      "(2023).</strong> Ce qui change pour vous : confirment que la curiethérapie guidée par l'image est indispensable après "
      "la radio-chimiothérapie, et que le traitement doit être mené sans retard.</li>",
-     "<li><strong>توصيات <bdi>ESGO / ESTRO / ESP</bdi> للتكفّل بسرطان عنق الرحم (2023).</strong> ما الذي تغيّره بالنسبة "
+     "<li><strong>توصيات <span class=nw><bdi>ESGO / ESTRO / ESP</bdi></span> للتكفّل بسرطان عنق الرحم (2023).</strong> ما الذي تغيّره بالنسبة "
      "لك: تؤكد أن العلاج الإشعاعي الموضعي الموجَّه بالصور لا غنى عنه بعد العلاج بالأشعة مع العلاج الكيميائي، وأن العلاج "
      "يجب أن يتم دون تأخير.</li>"),
     ("<li><strong>ESGO / ESTRO / ESP — Recommandations pour la prise en charge du cancer de l'endomètre (2021).</strong> Ce "
      "qui change pour vous : précisent quand proposer une curiethérapie du fond vaginal après la chirurgie.</li>",
-     "<li><strong>توصيات <bdi>ESGO / ESTRO / ESP</bdi> للتكفّل بسرطان بطانة الرحم (2021).</strong> ما الذي تغيّره "
+     "<li><strong>توصيات <span class=nw><bdi>ESGO / ESTRO / ESP</bdi></span> للتكفّل بسرطان بطانة الرحم (2021).</strong> ما الذي تغيّره "
      "بالنسبة لك: تحدّد متى يُقترح العلاج الإشعاعي الموضعي لعمق المهبل بعد الجراحة.</li>"),
     ("<li><strong>GEC-ESTRO / ESTRO-ACROP — Recommandations pour la curiethérapie gynécologique guidée par l'image.</strong> "
      "Ce qui change pour vous : imposent une planification sur IRM ou scanner, adaptée à chaque séance.</li>",
-     "<li><strong>توصيات <bdi>GEC-ESTRO / ESTRO-ACROP</bdi> للعلاج الإشعاعي الموضعي النسائي الموجَّه بالصور.</strong> "
+     "<li><strong>توصيات <span class=nw><bdi>GEC-ESTRO / ESTRO-ACROP</bdi></span> للعلاج الإشعاعي الموضعي النسائي الموجَّه بالصور.</strong> "
      "ما الذي تغيّره بالنسبة لك: تفرض تخطيطًا على الرنين المغناطيسي أو السكانير، يُكيَّف مع كل جلسة.</li>"),
     ("<li><strong>Étude PORTEC-2 (The Lancet, 2010).</strong> Ce qui change pour vous : a montré que la curiethérapie "
      "vaginale protège aussi bien qu'une radiothérapie du bassin contre la récidive vaginale, avec moins d'effets "

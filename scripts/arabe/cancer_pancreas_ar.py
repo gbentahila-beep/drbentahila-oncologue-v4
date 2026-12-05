@@ -117,7 +117,7 @@ T = [
      "بالنظائر المشعة).</li>"),
     ("<li><strong>ASPEN / ESPEN — Recommandations nutritionnelles en oncologie digestive.</strong> Ce que ça change : "
      "encadre l'évaluation et le soutien nutritionnel, central dans le cancer du pancréas.</li>",
-     "<li><strong>الجمعيتان الأمريكية والأوروبية للتغذية السريرية (<bdi>ASPEN / ESPEN</bdi>): توصيات التغذية في أورام "
+     "<li><strong>الجمعيتان الأمريكية والأوروبية للتغذية السريرية (<span class=nw><bdi>ASPEN / ESPEN</bdi></span>): توصيات التغذية في أورام "
      "الجهاز الهضمي.</strong> ما الذي تغيّره: تؤطّر التقييم والدعم الغذائي، وهو محوري في سرطان البنكرياس.</li>"),
 ]
 
