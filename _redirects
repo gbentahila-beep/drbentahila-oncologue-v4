@@ -111,6 +111,10 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/cancer-sein-casablanca.html                    /ar/cancer-sein-casablanca                         301!
 /ar/cancer-prostate-casablanca                     /ar/cancer-prostate-casablanca.html                200
 /ar/cancer-prostate-casablanca.html                /ar/cancer-prostate-casablanca                     301!
+/ar/cancer-poumon-casablanca                       /ar/cancer-poumon-casablanca.html                  200
+/ar/cancer-poumon-casablanca.html                  /ar/cancer-poumon-casablanca                       301!
+/ar/cancer-col-uterus-casablanca                   /ar/cancer-col-uterus-casablanca.html              200
+/ar/cancer-col-uterus-casablanca.html              /ar/cancer-col-uterus-casablanca                   301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -177,7 +181,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-neuro                                  /tumeurs-cerebrales-casablanca                   301
 /ar-cancer-meta                                   /metastases-casablanca                           301
 /ar-cancer-prev                                   /prevention-cancer-casablanca                    301
-/ar-cancer-poumon                                 /cancer-poumon-casablanca                        301
+/ar-cancer-poumon                                 /ar/cancer-poumon-casablanca                     301
 /ar-traitement-radio-ext                          /ar/radiotherapie-externe-casablanca             301
 /ar-traitement-igrt                               /ar/radiotherapie-igrt-casablanca                301
 /ar-traitement-ciblee                             /ar/therapies-ciblees-casablanca                 301
@@ -198,7 +202,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-neuro.html                             /tumeurs-cerebrales-casablanca                   301
 /ar-cancer-meta.html                              /metastases-casablanca                           301
 /ar-cancer-prev.html                              /prevention-cancer-casablanca                    301
-/ar-cancer-poumon.html                            /cancer-poumon-casablanca                        301
+/ar-cancer-poumon.html                            /ar/cancer-poumon-casablanca                     301
 /ar-traitement-radio-ext.html                     /ar/radiotherapie-externe-casablanca             301
 /ar-traitement-igrt.html                          /ar/radiotherapie-igrt-casablanca                301
 /ar-traitement-ciblee.html                        /ar/therapies-ciblees-casablanca                 301

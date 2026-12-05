@@ -1,4 +1,5 @@
 """Libellés répétés d'une page à l'autre (gabarit des pages de contenu)."""
+import re
 
 # Textes entiers (entre deux balises), valables sur les pages au gabarit standard
 GABARIT = {
@@ -280,8 +281,10 @@ GABARIT.update({"Voir les adresses des hôpitaux": "عناوين المستشف�
 def maladie(nom, autres, **listes):
     """listes : possibleTreatment=[…], typicalTest=[…], riskFactor=[…], signOrSymptom=[…] (noms arabes)."""
     def f(n):
+        # noms arabes d'abord, puis nom français et synonymes non arabes (liens entre langues pour Google)
+        etrangers = [n["name"]] + [x for x in n.get("alternateName", []) if not re.search("[\u0600-\u06ff]", x)]
         n["name"] = nom
-        n["alternateName"] = autres
+        n["alternateName"] = autres + [x for x in etrangers if x not in autres]
         for cle, noms in listes.items():
             if len(n.get(cle, [])) != len(noms):
                 raise SystemExit(f"MedicalCondition {cle} : {len(n.get(cle, []))} éléments en français, {len(noms)} en arabe")

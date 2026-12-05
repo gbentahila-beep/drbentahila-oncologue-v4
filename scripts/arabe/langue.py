@@ -55,6 +55,8 @@ PAGES_AR = [
     "chimiotherapie-adjuvante-neoadjuvante-palliative",
     "cancer-sein-casablanca",
     "cancer-prostate-casablanca",
+    "cancer-poumon-casablanca",
+    "cancer-col-uterus-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
@@ -287,7 +289,7 @@ def liens_corps_ar():
             if b != "index":
                 s = s.replace(f'"item":"{SITE}/{b}"', f'"item":"{SITE}/ar/{b}"')
         if "index" in PAGES_AR:
-            s = s.replace(f'"item":"{SITE}/"', f'"item":"{SITE}/ar/"')
+            s = s.replace(f'"item":"{SITE}/"', f'"item":"{SITE}/ar/"').replace(f'"item":"{SITE}/#hero"', f'"item":"{SITE}/ar/"')
         # boutons flottants (appel, WhatsApp)
         s = s.replace('aria-label="Appeler le +212 7 82 42 68 08"', 'aria-label="اتصال بالرقم \u200e+212 7 82 42 68 08"')
         s = s.replace('aria-label="Contacter le Dr Bentahila sur WhatsApp"', 'aria-label="تواصل مع د. بنتهيلة عبر واتساب"')
