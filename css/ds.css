@@ -824,14 +824,6 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
   .avis-grid>.avis{break-inside:avoid;margin:0 0 1rem;width:100%}
 }
 
-/* Portrait (accueil, À propos) sur mobile : la légende reste posée sur la photo, comme sur ordinateur,
-   au lieu d'un cadre détaché sous l'image */
-@media (max-width:640px){
-  .h-portrait figcaption{position:absolute;left:50%;right:auto;bottom:.9rem;transform:translateX(-50%);margin:0;white-space:nowrap;text-align:center;padding:.65rem 1rem;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(11,47,87,.14)}
-  .h-portrait figcaption b{font-size:.95rem}
-  .h-portrait figcaption span{font-size:.8rem}
-}
-
 /* Accueil mobile : accroche un peu moins massive, pour que les boutons apparaissent plus tôt */
 @media (max-width:640px){
   .h-promesse{font-size:1.06rem;line-height:1.62;margin-top:1rem}
