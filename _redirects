@@ -211,6 +211,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/toux-persistante-cancer-casablanca.html        /ar/toux-persistante-cancer-casablanca             301!
 /ar/douleur-thoracique-oncologue-casablanca        /ar/douleur-thoracique-oncologue-casablanca.html   200
 /ar/douleur-thoracique-oncologue-casablanca.html   /ar/douleur-thoracique-oncologue-casablanca        301!
+/ar/essoufflement-fatigue-cancer-casablanca        /ar/essoufflement-fatigue-cancer-casablanca.html   200
+/ar/essoufflement-fatigue-cancer-casablanca.html   /ar/essoufflement-fatigue-cancer-casablanca        301!
+/ar/perte-poids-cancer-casablanca                  /ar/perte-poids-cancer-casablanca.html             200
+/ar/perte-poids-cancer-casablanca.html             /ar/perte-poids-cancer-casablanca                  301!
+/ar/quand-consulter-oncologue-casablanca           /ar/quand-consulter-oncologue-casablanca.html      200
+/ar/quand-consulter-oncologue-casablanca.html      /ar/quand-consulter-oncologue-casablanca           301!
+/ar/depistage-cancer-sein-casablanca               /ar/depistage-cancer-sein-casablanca.html          200
+/ar/depistage-cancer-sein-casablanca.html          /ar/depistage-cancer-sein-casablanca               301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -365,18 +373,18 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art02.html                            /ar/toux-persistante-cancer-casablanca           301
 /ar-article-art03                                 /ar/douleur-thoracique-oncologue-casablanca      301!
 /ar-article-art03.html                            /ar/douleur-thoracique-oncologue-casablanca      301
-/ar-article-art04                                 /essoufflement-fatigue-cancer-casablanca         301!
-/ar-article-art04.html                            /essoufflement-fatigue-cancer-casablanca         301
-/ar-article-art05                                 /perte-poids-cancer-casablanca                   301!
-/ar-article-art05.html                            /perte-poids-cancer-casablanca                   301
+/ar-article-art04                                 /ar/essoufflement-fatigue-cancer-casablanca      301!
+/ar-article-art04.html                            /ar/essoufflement-fatigue-cancer-casablanca      301
+/ar-article-art05                                 /ar/perte-poids-cancer-casablanca                301!
+/ar-article-art05.html                            /ar/perte-poids-cancer-casablanca                301
 /ar-article-art06                                 /ar/ganglion-gonfle-cancer-casablanca            301!
 /ar-article-art06.html                            /ar/ganglion-gonfle-cancer-casablanca            301
 /ar-article-art07                                 /ar/symptomes-cancer-sein-casablanca             301!
 /ar-article-art07.html                            /ar/symptomes-cancer-sein-casablanca             301
-/ar-article-art08                                 /depistage-cancer-sein-casablanca                301!
-/ar-article-art08.html                            /depistage-cancer-sein-casablanca                301
-/ar-article-art09                                 /depistage-cancer-sein-casablanca                301!
-/ar-article-art09.html                            /depistage-cancer-sein-casablanca                301
+/ar-article-art08                                 /ar/depistage-cancer-sein-casablanca             301!
+/ar-article-art08.html                            /ar/depistage-cancer-sein-casablanca             301
+/ar-article-art09                                 /ar/depistage-cancer-sein-casablanca             301!
+/ar-article-art09.html                            /ar/depistage-cancer-sein-casablanca             301
 /ar-article-art10                                 /ar/radiotherapie-apres-chirurgie-casablanca     301!
 /ar-article-art10.html                            /ar/radiotherapie-apres-chirurgie-casablanca     301
 /ar-article-art11                                 /ar/radiotherapie-deroulement-seance-casablanca  301!
@@ -389,8 +397,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art14.html                            /ar/cancer-prostate-symptomes-casablanca         301
 /ar-article-art15                                 /ar/radiotherapie-vs-chimiotherapie-casablanca   301!
 /ar-article-art15.html                            /ar/radiotherapie-vs-chimiotherapie-casablanca   301
-/ar-article-art16                                 /quand-consulter-oncologue-casablanca            301!
-/ar-article-art16.html                            /quand-consulter-oncologue-casablanca            301
+/ar-article-art16                                 /ar/quand-consulter-oncologue-casablanca         301!
+/ar-article-art16.html                            /ar/quand-consulter-oncologue-casablanca         301
 /ar-article-art17                                 /ar/radiotherapie-ou-se-faire-traiter-casablanca 301!
 /ar-article-art17.html                            /ar/radiotherapie-ou-se-faire-traiter-casablanca 301
 /ar-article-art18                                 /ar/fatigue-radiotherapie-conseils-casablanca    301!
@@ -407,8 +415,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # -----------------------------------------------------------------------------
 /cancer-sein-traitement-casablanca                /depistage-cancer-sein-casablanca                301!
 /cancer-sein-traitement-casablanca.html           /depistage-cancer-sein-casablanca                301!
-/ar-cancer-sein-traitement-casablanca             /depistage-cancer-sein-casablanca                301!
-/ar-cancer-sein-traitement-casablanca.html        /depistage-cancer-sein-casablanca                301!
+/ar-cancer-sein-traitement-casablanca             /ar/depistage-cancer-sein-casablanca             301!
+/ar-cancer-sein-traitement-casablanca.html        /ar/depistage-cancer-sein-casablanca             301!
 
 # -----------------------------------------------------------------------------
 # CATCH-ALL anciennes URL AR : /ar-xxx → page FR /xxx

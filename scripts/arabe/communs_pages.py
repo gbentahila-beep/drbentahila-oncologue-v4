@@ -581,3 +581,8 @@ FRAGMENTS_GUIDE += [
     ("<li><strong>Institut National du Cancer (INCa)</strong> — Les cancers du poumon.</li>",
      "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: سرطانات الرئة.</li>"),
 ]
+GABARIT.update({"Ganglion gonflé": "العقدة اللمفاوية المنتفخة", "Quand penser à un cancer ?": "متى يجب التفكير في السرطان؟",
+                "Quel bilan ?": "ما الفحوصات التقييمية؟", "Un examen a montré une anomalie ?": "أظهر فحص شذوذًا؟",
+                "Les causes possibles": "الأسباب المحتملة"})
+GABARIT.update({"Déroulement d'une séance de radiothérapie": "كيف تجري جلسة العلاج بالأشعة",
+                "Prévention des cancers": "الوقاية من السرطانات"})

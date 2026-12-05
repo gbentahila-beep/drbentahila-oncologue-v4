@@ -59,9 +59,9 @@ CONTENT = {
                  "c'est parfois inconfortable mais bref. Évitez déodorant, crème et talc le jour de l'examen. Une "
                  "échographie peut être faite dans la foulée.</p>"),
                 ("table", (["Résultat (classification ACR)", "Ce que cela veut dire"], [
+                    ["ACR 0", "Examen à compléter (autres clichés, échographie)"],
                     ["ACR 1 ou 2", "Normal ou anomalie bénigne : dépistage habituel"],
                     ["ACR 3", "Image très probablement bénigne : contrôle à quelques mois"],
-                    ["ACR 0", "Examen à compléter (autres clichés, échographie)"],
                     ["ACR 4 ou 5", "Image suspecte : une biopsie est nécessaire pour savoir"],
                 ])),
                 ("html",

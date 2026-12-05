@@ -105,6 +105,10 @@ PAGES_AR = [
     "symptomes-cancer-sein-casablanca",
     "toux-persistante-cancer-casablanca",
     "douleur-thoracique-oncologue-casablanca",
+    "essoufflement-fatigue-cancer-casablanca",
+    "perte-poids-cancer-casablanca",
+    "quand-consulter-oncologue-casablanca",
+    "depistage-cancer-sein-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
