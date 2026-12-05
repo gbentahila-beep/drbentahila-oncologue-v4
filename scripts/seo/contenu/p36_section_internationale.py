@@ -22,10 +22,10 @@ def ariane(s, courant_ancien, courant_nouveau=None):
     """Accueil › Patients internationaux › <page> (visible + BreadcrumbList)."""
     cn = courant_nouveau or courant_ancien
     s = re.sub(r'<nav class="breadcrumb">.*?</nav>',
-               f'<nav class="breadcrumb"><a href="index#hero">Accueil</a> › <a href="patients-internationaux">Patients '
+               f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="patients-internationaux">Patients '
                f'internationaux</a> › {cn}</nav>', s, count=1, flags=re.S)
     url = SITE + F[:-5]
-    liste = ('"itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"' + SITE + '#hero"},'
+    liste = ('"itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"' + SITE + '"},'
              '{"@type":"ListItem","position":2,"name":"Patients internationaux","item":"' + SITE + 'patients-internationaux"},'
              '{"@type":"ListItem","position":3,"name":"' + cn + '","item":"' + url + '"}]')
     s, n = re.subn(r'("@type":"BreadcrumbList","@id":"[^"]+","itemListElement":)\[.*?\]', lambda m: m.group(1) + liste[18:], s,

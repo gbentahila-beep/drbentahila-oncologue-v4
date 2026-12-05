@@ -7,8 +7,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from communs_pages import (CANCERS, METASTASES, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, ESSENTIEL_PEC,  # noqa: E402
-                           faq_pec, maladie, redige)
+from communs_pages import (METASTASES, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, ESSENTIEL_PEC,  # noqa: E402
+                           faq_pec, fil_metastases, maladie, redige)
 from moteur import mois, page  # noqa: E402
 
 SLUG = "metastases-pulmonaires-casablanca"
@@ -21,10 +21,7 @@ CHANGE = "ما الذي تغيّره:"
 
 T = [
     redige(mois(DATE)),
-    ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › <a '
-     'href="metastases-casablanca">Métastases</a> › Métastases pulmonaires</nav>',
-     f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › <a '
-     f'href="metastases-casablanca">{METASTASES}</a> › {NOM}</nav>'),
+    fil_metastases("Métastases pulmonaires", NOM),
     ('<h1 class="pg-h1">Métastases pulmonaires à Casablanca : guide patient et options de traitement</h1>',
      f'<h1 class="pg-h1">{NOM} بالدار البيضاء: دليل المرضى وخيارات العلاج</h1>'),
     ('<p class="pg-lead">Métastases pulmonaires à Casablanca : radiothérapie stéréotaxique, chirurgie et traitements '
@@ -182,7 +179,7 @@ D = {
 
 
 if __name__ == "__main__":
-    page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", CANCERS, METASTASES, NOM],
+    page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", METASTASES, NOM],
          optionnels={**GABARIT, **ETIQUETTES, **GUIDE}, fragments_opt=FRAGMENTS_GUIDE,
          noeuds={"MedicalCondition": maladie(
              NOM, ["المواضع الرئوية الثانوية"], anatomie="الرئة",

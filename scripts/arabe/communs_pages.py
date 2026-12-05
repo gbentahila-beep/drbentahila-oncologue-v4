@@ -381,8 +381,8 @@ ETIQUETTES.update({"Service": "خدمة", "Contact": "اتصال", "Catégorie":
 
 
 def fil_hub(nom_fr, nom_ar):
-    """Fil d'Ariane visible des pages rubriques (Accueil › Cancers › …), lien d'accueil ramené à « / »."""
-    return (f'<nav class="breadcrumb"><a href="index#hero">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › '
+    """Fil d'Ariane visible des pages rubriques (Accueil › Cancers › …), lien d'accueil « / »."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › '
             f"{nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › '
             f"{nom_ar}</nav>")

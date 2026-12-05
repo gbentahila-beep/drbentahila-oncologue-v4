@@ -22,7 +22,7 @@ SCLC = "Cancer du poumon à petites cellules"
 
 T = [
     redige(mois(DATE)),
-    ('<nav class="breadcrumb"><a href="index#hero">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › Cancer du '
+    ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › Cancer du '
      "poumon</nav>",
      f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › {NOM}'
      "</nav>"),
