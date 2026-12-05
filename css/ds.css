@@ -881,3 +881,11 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
 }
 /* Très petits écrans (moins de 360 px) : les deux boutons des blocs bleus repassent l'un sous l'autre */
 @media (max-width:359px){.cta-actions .btns{flex-wrap:wrap}.cta-actions .btns .btn{flex:1 1 100%}}
+/* Menus Cancers et Traitements (ordinateur) : même bas de menu — bande claire avec « Voir tous les … → » */
+.nav-dd .dd-foot{margin:.5rem -.6rem -.6rem;padding:.6rem .6rem;background:var(--fond);border-top:1px solid var(--trait);border-radius:0 0 var(--r) var(--r)}
+.nav-dd .dd-foot a.mega-prev,.nav-dd-mega .mega-foot a.mega-prev{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem .75rem;font:700 .93rem/1.2 var(--f-titre);color:var(--nuit);background:none}
+.nav-dd .dd-foot a.mega-prev::after{content:"→";color:var(--bleu);transition:transform .2s}
+.nav-dd .dd-foot a.mega-prev:hover{background:none;color:var(--bleu)}
+.nav-dd .dd-foot a.mega-prev:hover::after{transform:translateX(3px)}
+.nav-dd-mega .mega-foot{justify-content:flex-start}
+.nav-dd .dd-foot a.mega-prev{white-space:nowrap;justify-content:flex-start}
