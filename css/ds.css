@@ -781,3 +781,15 @@ html[dir=rtl] .call-fab{right:auto;left:14px}
 html[dir=rtl] .cta-form a::after{content:" ←"}
 .cta-form a:hover{color:#8fd0ff}
 @media (max-width:640px){.cta-actions{flex:1 1 100%}.cta-actions .btns .btn{flex:1 1 100%}}
+/* Accordéons : icônes + / − dessinées (deux barres de 2 px), centrées au pixel près
+   quel que soit l'appareil ou la police — remplace les caractères texte « + » « − » */
+.acc-it>summary::after,.ct-faq summary::after{content:"";flex:none;width:28px;height:28px;margin-top:-3px;border-radius:50%;
+  background:linear-gradient(currentColor,currentColor) center/12px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 12px no-repeat,var(--ciel-pale);color:var(--bleu)}
+.acc-it[open]>summary::after,.ct-faq details[open] summary::after{content:"";
+  background:linear-gradient(#fff,#fff) center/12px 2px no-repeat,var(--nuit)}
+.acc-block>summary,.md-section{align-items:center;gap:1rem}
+.acc-block>summary::after,.md-section::after,.toc>summary::after{content:"";flex:none;width:14px;height:14px;color:var(--bleu);
+  background:linear-gradient(currentColor,currentColor) center/14px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 14px no-repeat}
+.toc>summary::after{color:var(--nuit)}
+.acc-block[open]>summary::after,.md-acc[open] .md-section::after,.toc[open]>summary::after{content:"";
+  background:linear-gradient(currentColor,currentColor) center/14px 2px no-repeat}
