@@ -42,7 +42,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # === Version arabe SUPPRIMÉE (nov. 2026) ===
 # Toute URL /ar/... est redirigée en 301 vers la page FR équivalente
 # (transfert des liens et de l'ancienneté vers les pages FR).
-# Pages arabes conservées (servies telles quelles, avant la redirection générale /ar/*)
+# Pages arabes publiées (servies telles quelles, avant la redirection générale /ar/*)
 /ar/radiotherapie-prix-maroc-casablanca            /ar/radiotherapie-prix-maroc-casablanca.html       200
 /ar/radiotherapie-prix-maroc-casablanca.html       /ar/radiotherapie-prix-maroc-casablanca            301!
 /ar/prix-chimiotherapie-casablanca-maroc           /ar/prix-chimiotherapie-casablanca-maroc.html      200
@@ -148,7 +148,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-traitement-hormono.html                       /hormonotherapie-casablanca                      301
 /ar-hormonotherapie.html                          /hormonotherapie-casablanca                      301
 /ar-traitement-sbrt.html                          /radiotherapie-stereotaxique-sbrt-casablanca     301
-/ar-sbrt-radiotherapie-stereotaxique-casablanca.html /radiotherapie-stereotaxique-sbrt-casablanca    301!
+/ar-sbrt-radiotherapie-stereotaxique-casablanca.html /radiotherapie-stereotaxique-sbrt-casablanca     301!
 
 # -----------------------------------------------------------------------------
 # Mappings article-artXX → slugs longs (FR)
@@ -209,8 +209,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art04.html                            /essoufflement-fatigue-cancer-casablanca         301
 /ar-article-art05                                 /perte-poids-cancer-casablanca                   301!
 /ar-article-art05.html                            /perte-poids-cancer-casablanca                   301
-/ar-article-art06                                 /ganglion-gonfle-cancer-casablanca               301!
-/ar-article-art06.html                            /ganglion-gonfle-cancer-casablanca               301
+/ar-article-art06                                 /ar/ganglion-gonfle-cancer-casablanca            301!
+/ar-article-art06.html                            /ar/ganglion-gonfle-cancer-casablanca            301
 /ar-article-art07                                 /symptomes-cancer-sein-casablanca                301!
 /ar-article-art07.html                            /symptomes-cancer-sein-casablanca                301
 /ar-article-art08                                 /depistage-cancer-sein-casablanca                301!
@@ -231,16 +231,16 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art15.html                            /radiotherapie-vs-chimiotherapie-casablanca      301
 /ar-article-art16                                 /quand-consulter-oncologue-casablanca            301!
 /ar-article-art16.html                            /quand-consulter-oncologue-casablanca            301
-/ar-article-art17                                 /radiotherapie-ou-se-faire-traiter-casablanca    301!
-/ar-article-art17.html                            /radiotherapie-ou-se-faire-traiter-casablanca    301
+/ar-article-art17                                 /ar/radiotherapie-ou-se-faire-traiter-casablanca 301!
+/ar-article-art17.html                            /ar/radiotherapie-ou-se-faire-traiter-casablanca 301
 /ar-article-art18                                 /fatigue-radiotherapie-conseils-casablanca       301!
 /ar-article-art18.html                            /fatigue-radiotherapie-conseils-casablanca       301
-/ar-article-art19                                 /radiotherapie-alimentation-casablanca           301!
-/ar-article-art19.html                            /radiotherapie-alimentation-casablanca           301
+/ar-article-art19                                 /ar/radiotherapie-alimentation-casablanca        301!
+/ar-article-art19.html                            /ar/radiotherapie-alimentation-casablanca        301
 /ar-article-art20                                 /travailler-pendant-radiotherapie-casablanca     301!
 /ar-article-art20.html                            /travailler-pendant-radiotherapie-casablanca     301
-/ar-article-art21                                 /radiotherapie-prix-maroc-casablanca             301!
-/ar-article-art21.html                            /radiotherapie-prix-maroc-casablanca             301
+/ar-article-art21                                 /ar/radiotherapie-prix-maroc-casablanca          301!
+/ar-article-art21.html                            /ar/radiotherapie-prix-maroc-casablanca          301
 
 # -----------------------------------------------------------------------------
 # Anti-cannibalisation cancer du sein — fusion vers la page Dépistage

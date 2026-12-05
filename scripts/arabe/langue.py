@@ -209,6 +209,137 @@ def poser_boutons(s, cible, langue):
     return s
 
 
+# ---------------------------------------------------------------------------
+# Référencement : liens internes des pages arabes, hreflang, sitemap, redirections
+# ---------------------------------------------------------------------------
+SITE = "https://drbentahila-oncologue.ma"
+DEBUT_BLOC = "# Pages arabes publiées (servies telles quelles, avant la redirection générale /ar/*)\n"
+
+
+def url_ar(slug):
+    return f"{SITE}/ar/" if slug == "index" else f"{SITE}/ar/{slug}"
+
+
+def url_fr(slug):
+    return f"{SITE}/" if slug == "index" else f"{SITE}/{slug}"
+
+
+def liens_corps_ar():
+    """Dans les pages arabes : /page → /ar/page si elle existe en arabe, et l'inverse."""
+    for slug in PAGES_AR:
+        p = "ar/index.html" if slug == "index" else f"ar/{slug}.html"
+        s = open(p, encoding="utf-8").read()
+
+        def rep(m):
+            q, cible = m.group(1), m.group(2)
+            base, _, ancre = cible.partition("#")
+            base = base.removeprefix("ar/").removesuffix(".html")
+            if base in ("", "index"):
+                base = "index"
+            ancre = f"#{ancre}" if ancre else ""
+            if base in PAGES_AR:
+                return f"href={q}" + ("/ar/" if base == "index" else f"/ar/{base}") + ancre
+            if base == "index":
+                return f"href={q}/" + ancre
+            if base in SLUGS_FR:
+                return f"href={q}/{base}" + ancre
+            return m.group(0)
+        # contenu seulement (le menu, le bouton de langue et le pied de page sont générés à part)
+        a, b = s.index("<main"), s.index("<footer")
+        corps = re.sub(r'href=(["\']?)/((?:ar/)?[a-z0-9-]*(?:\.html)?(?:#[\w-]+)?)(?=["\'\s>])', rep, s[a:b])
+        s = s[:a] + corps + s[b:]
+        # fil d'Ariane des données structurées
+        for b in PAGES_AR:
+            if b != "index":
+                s = s.replace(f'"item":"{SITE}/{b}"', f'"item":"{SITE}/ar/{b}"')
+        if "index" in PAGES_AR:
+            s = s.replace(f'"item":"{SITE}/"', f'"item":"{SITE}/ar/"')
+        open(p, "w", encoding="utf-8").write(s)
+
+
+def hreflang():
+    """Balises hreflang fr / ar / x-default sur les deux versions de chaque page."""
+    for slug in PAGES_AR:
+        f = "index.html" if slug == "index" else f"{slug}.html"
+        bloc = (f'<link rel="alternate" hreflang="fr" href="{url_fr(slug)}">'
+                f'<link rel="alternate" hreflang="ar" href="{url_ar(slug)}">'
+                f'<link rel="alternate" hreflang="x-default" href="{url_fr(slug)}">')
+        for p in (f, f"ar/{f}"):
+            s = open(p, encoding="utf-8").read()
+            s2 = re.sub(r'<link rel="?alternate"? hreflang="?[\w-]+"? href="?[^">]+"?>', "", s)
+            k = s2.find('<link rel="canonical"')
+            assert k > 0, f"canonical absent : {p}"
+            k = s2.find(">", k) + 1
+            s2 = s2[:k] + bloc + s2[k:]
+            if s2 != s:
+                open(p, "w", encoding="utf-8").write(s2)
+
+
+def sitemap():
+    s = open("sitemap.xml", encoding="utf-8").read()
+    for slug in PAGES_AR:
+        alt = (f'    <xhtml:link rel="alternate" hreflang="fr" href="{url_fr(slug)}"/>\n'
+               f'    <xhtml:link rel="alternate" hreflang="ar" href="{url_ar(slug)}"/>\n'
+               f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url_fr(slug)}"/>\n')
+        for loc in (url_fr(slug), url_ar(slug)):
+            balise = f"<loc>{loc}</loc>"
+            if balise not in s:
+                assert loc == url_ar(slug), f"page FR absente du sitemap : {loc}"
+                p = "ar/index.html" if slug == "index" else f"ar/{slug}.html"
+                date = re.search(r'"dateModified":"([\d-]+)"', open(p, encoding="utf-8").read())
+                date = date.group(1) if date else "2026-12-05"
+                s = s.replace("</urlset>", f"  <url>\n    {balise}\n    <lastmod>{date}</lastmod>\n"
+                                           f"    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n"
+                                           f"{alt}  </url>\n</urlset>")
+                continue
+            i = s.index(balise)
+            j = s.index("</url>", i)
+            entree = re.sub(r"\s*<xhtml:link[^>]*/>", "", s[i:j]).rstrip() + "\n" + alt + "  "
+            s = s[:i] + entree + s[j:]
+    n = s.count("<loc>")
+    nar = s.count(f"<loc>{SITE}/ar/")
+    s = re.sub(r"FR pages: \d+ \| AR pages: \d+ \| Total URLs: \d+",
+               f"FR pages: {n - nar} | AR pages: {nar} | Total URLs: {n}", s)
+    open("sitemap.xml", "w", encoding="utf-8").write(s)
+
+
+def redirections():
+    r = open("_redirects", encoding="utf-8").read()
+    # 1. bloc des pages arabes publiées (avant la redirection générale /ar/* → page FR)
+    bloc = DEBUT_BLOC
+    for slug in PAGES_AR:
+        if slug == "index":
+            continue
+        bloc += f"/ar/{slug:<46} /ar/{slug}.html{' ' * max(1, 42 - len(slug))}200\n"
+        bloc += f"/ar/{slug + '.html':<46} /ar/{slug}{' ' * max(1, 47 - len(slug))}301!\n"
+    a = r.index("# Pages arabes ")
+    b = r.index("/ar                                               ")
+    r = r[:a] + bloc + r[b:]
+    # 2. accueil arabe
+    if "index" in PAGES_AR:
+        r = re.sub(r"^/ar +/ +301!\n/ar/ +/ +301!\n/ar/index\.html +/ +301!\n",
+                   "/ar                                                /ar/                                             301!\n"
+                   "/ar/                                               /ar/index.html                                   200\n"
+                   "/ar/index.html                                     /ar/                                             301!\n",
+                   r, flags=re.M)
+    # 3. anciennes adresses arabes (/ar-…) : vers la page arabe dès qu'elle existe
+    def cible(m):
+        src, dst, code = m.group(1), m.group(2), m.group(3)
+        base = dst.strip("/").removeprefix("ar/") or "index"
+        if base in PAGES_AR:
+            dst = "/ar/" if base == "index" else f"/ar/{base}"
+        return src.ljust(49) + " " + dst.ljust(48) + " " + code
+    r = re.sub(r"^(/ar-[^\s]+)\s+(/[^\s]*)\s+(301!?)$", cible, r, flags=re.M)
+    open("_redirects", "w", encoding="utf-8").write(r)
+
+
+def seo():
+    liens_corps_ar()
+    hreflang()
+    sitemap()
+    redirections()
+
+
 def main():
     modele = open(MODELE_FR, encoding="utf-8").read()
     i = modele.find("<body")
@@ -246,7 +377,8 @@ def main():
         n = re.sub(r"ds\.css\?v=\d+", f"ds.css?v={CSS_V}", s)
         if n != s:
             open(f, "w", encoding="utf-8").write(n)
-    print(f"{len(PAGES_AR)} pages arabes à jour")
+    seo()
+    print(f"{len(PAGES_AR)} pages arabes à jour (menus, boutons, liens, hreflang, sitemap, redirections)")
 
 
 if __name__ == "__main__":
