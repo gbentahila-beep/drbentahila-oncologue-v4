@@ -45,6 +45,10 @@ PAGES_AR = [
     "curietherapie-prostate-casablanca",
     "radiotherapie-deroulement-seance-casablanca",
     "effets-secondaires-radiotherapie-casablanca",
+    "fatigue-radiotherapie-conseils-casablanca",
+    "travailler-pendant-radiotherapie-casablanca",
+    "apres-radiotherapie-casablanca",
+    "dose-radiotherapie-gray-seances",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

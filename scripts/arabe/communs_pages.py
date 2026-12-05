@@ -216,3 +216,25 @@ SOURCES_RADIO = [
     ("<li><strong>ESTRO</strong> — European Society for Radiotherapy and Oncology.</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO)</strong>.</li>"),
 ]
+
+# Session 11 : pages « vivre la radiothérapie »
+GABARIT.update({
+    "Radiothérapie": "العلاج بالأشعة",
+    "Alimentation pendant la radiothérapie": "التغذية خلال العلاج بالأشعة",
+    "Travailler pendant une radiothérapie": "العمل خلال العلاج بالأشعة",
+    "Dose et nombre de séances": "الجرعة وعدد الجلسات",
+    "Coût de la radiothérapie": "تكلفة العلاج بالأشعة",
+    "Fatigue pendant la radiothérapie": "التعب خلال العلاج بالأشعة",
+    "Après une radiothérapie": "ما بعد العلاج بالأشعة",
+})
+# sources courtes des pages patients (remplacées si présentes)
+FRAGMENTS_GUIDE += SOURCES_RADIO + [
+    ("<li><strong>Institut National du Cancer (INCa)</strong> — Fatigue et cancer.</li>",
+     "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: التعب والسرطان.</li>"),
+    ("<li><strong>NCCN</strong> — Guidelines for patients : Cancer-related fatigue.</li>",
+     "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN)</strong>: إرشادات للمرضى حول التعب المرتبط بالسرطان.</li>"),
+    ("<li><strong>ESMO</strong> — Clinical practice guidelines : cancer-related fatigue.</li>",
+     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO)</strong>: إرشادات الممارسة السريرية حول التعب المرتبط بالسرطان.</li>"),
+    ("<li><strong>Institut National du Cancer (INCa)</strong> — Cancer et travail.</li>",
+     "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: السرطان والعمل.</li>"),
+]
