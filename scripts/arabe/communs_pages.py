@@ -434,7 +434,7 @@ GABARIT.update({
 })
 GYNECO = "السرطانات النسائية"
 GABARIT.update({"Tous les cancers gynécologiques": "جميع السرطانات النسائية"})
-ETIQUETTES.update({"Sous-type": "نوع فرعي"})
+ETIQUETTES.update({"Sous-type": "نوع فرعي", "Maladie": "مرض"})
 
 
 def fil_gyneco(nom_fr, nom_ar):

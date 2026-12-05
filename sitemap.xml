@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Mis à jour : 2026-12-05
-   FR pages: 105 | AR pages: 66 | Total URLs: 171
+   FR pages: 105 | AR pages: 70 | Total URLs: 175
   -->
 
   <!-- ===== Homepage ===== -->
@@ -599,6 +599,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/craniopharyngiome-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca"/>
   </url>
   <url>
@@ -625,6 +626,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/meningiome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/meningiome-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/meningiome-casablanca"/>
   </url>
   <url>
@@ -633,6 +635,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/metastases-cerebrales-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca"/>
   </url>
   <url>
@@ -673,6 +676,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/schwannome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/schwannome-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/schwannome-casablanca"/>
   </url>
 
@@ -1526,5 +1530,41 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/adenome-hypophyse-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/adenome-hypophyse-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/meningiome-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/meningiome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/meningiome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/meningiome-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/schwannome-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/schwannome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/schwannome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/schwannome-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/craniopharyngiome-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/craniopharyngiome-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/craniopharyngiome-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/metastases-cerebrales-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/metastases-cerebrales-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/metastases-cerebrales-casablanca"/>
   </url>
 </urlset>
