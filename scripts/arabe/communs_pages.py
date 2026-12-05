@@ -123,6 +123,8 @@ GUIDE = {
     "Hôpital Universitaire International Cheikh Khalifa Ibn Zaid": "المستشفى الجامعي الدولي الشيخ خليفة بن زايد",
     "Hôpital Général de Casablanca, Sidi Bernoussi": "المستشفى العام بالدار البيضاء، سيدي البرنوصي",
     "Thérapies ciblées": "العلاجات الموجّهة",
+    "Thérapies ciblées (PARP)": "العلاجات الموجّهة (مثبطات PARP)",
+    "Prévention &amp; dépistage": "الوقاية والكشف المبكر",
     "Hormonothérapie": "العلاج الهرموني",
     "Effets secondaires de la radiothérapie": "الآثار الجانبية للعلاج بالأشعة",
     "ANAM": "الوكالة الوطنية للتأمين الصحي (ANAM)",
@@ -387,3 +389,56 @@ GABARIT.update({
 # lien « En savoir plus sur son parcours → » (pages rubriques)
 FRAGMENTS_GUIDE += [('<a href="a-propos-casablanca">En savoir plus sur son parcours →</a>',
                      '<a href="a-propos-casablanca">اقرأ المزيد عن مسارها ←</a>')]
+
+# Pages cancers (gabarit « guide patient ») : sommaire, tableau des examens, lexique, titres récurrents
+FRAGMENTS_GUIDE += [
+    ('<a href="#comprendre">Comprendre</a>', '<a href="#comprendre">فهم المرض</a>'),
+    ('<a href="#examens">Examens</a>', '<a href="#examens">الفحوصات</a>'),
+    ('<a href="#traitements">Traitements</a>', '<a href="#traitements">العلاجات</a>'),
+    ('<a href="#quotidien">Au quotidien</a>', '<a href="#quotidien">في الحياة اليومية</a>'),
+    ('<a href="#sources">Sources scientifiques et ce qu\'elles changent pour vous</a>',
+     '<a href="#sources">المراجع العلمية وما الذي تغيّره بالنسبة لك</a>'),
+    ('data-label="À quoi il sert"', 'data-label="فائدته"'),
+    ('data-label="Examen"', 'data-label="الفحص"'),
+    ('<section aria-label="Lexique : les mots techniques expliqués" id="lexique">',
+     '<section aria-label="المصطلحات: شرح الكلمات التقنية" id="lexique">'),
+]
+GABARIT.update({
+    "Les examens et à quoi ils servent": "الفحوصات وفائدتها",
+    "Examen": "الفحص",
+    "À quoi il sert": "فائدته",
+    "Les traitements selon la situation": "العلاجات حسب الحالة",
+    "Le stade": "المرحلة",
+    "Le profil de la tumeur": "نمط الورم",
+    "Quand le cancer est localisé": "حين يكون السرطان موضعيًا",
+    "Quand le cancer s'est étendu": "حين يكون السرطان قد انتشر",
+    "Sources scientifiques et ce qu'elles changent pour vous": "المراجع العلمية وما الذي تغيّره بالنسبة لك",
+    "Tous ces examens ne sont pas nécessaires pour chaque patient : ils sont demandés selon votre situation.":
+        "ليست كل هذه الفحوصات ضرورية لكل مريض: فهي تُطلب حسب حالتك.",
+    "Tous ces examens ne sont pas nécessaires pour chaque patiente : ils sont demandés selon votre situation.":
+        "ليست كل هذه الفحوصات ضرورية لكل مريضة: فهي تُطلب حسب حالتك.",
+    "Cancers gynécologiques": "السرطانات النسائية",
+})
+GABARIT.update({
+    "Cancer de l'estomac": "سرطان المعدة",
+    "Cancer de l'œsophage": "سرطان المريء",
+    "Cancer du foie": "سرطان الكبد",
+    "Cancer du pancréas": "سرطان البنكرياس",
+    "Cancer du vagin": "سرطان المهبل",
+    "Cancer de la vulve": "سرطان الفرج",
+    "Sarcome de l'utérus": "ساركوما الرحم",
+    "Sarcome utérin": "ساركوما الرحم",
+    "Cancer du larynx": "سرطان الحنجرة",
+    "Cancer de la thyroïde": "سرطان الغدة الدرقية",
+})
+GYNECO = "السرطانات النسائية"
+GABARIT.update({"Tous les cancers gynécologiques": "جميع السرطانات النسائية"})
+ETIQUETTES.update({"Sous-type": "نوع فرعي"})
+
+
+def fil_gyneco(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages de cancers gynécologiques."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-gynecologiques-casablanca">Cancers '
+            f"gynécologiques</a> › {nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-gynecologiques-casablanca">{GYNECO}</a> › '
+            f"{nom_ar}</nav>")

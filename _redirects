@@ -123,6 +123,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/cancers-urologiques-casablanca.html            /ar/cancers-urologiques-casablanca                 301!
 /ar/cancer-colon-casablanca                        /ar/cancer-colon-casablanca.html                   200
 /ar/cancer-colon-casablanca.html                   /ar/cancer-colon-casablanca                        301!
+/ar/cancers-digestifs-casablanca                   /ar/cancers-digestifs-casablanca.html              200
+/ar/cancers-digestifs-casablanca.html              /ar/cancers-digestifs-casablanca                   301!
+/ar/cancer-rectum-casablanca                       /ar/cancer-rectum-casablanca.html                  200
+/ar/cancer-rectum-casablanca.html                  /ar/cancer-rectum-casablanca                       301!
+/ar/cancer-endometre-casablanca                    /ar/cancer-endometre-casablanca.html               200
+/ar/cancer-endometre-casablanca.html               /ar/cancer-endometre-casablanca                    301!
+/ar/cancer-ovaire-casablanca                       /ar/cancer-ovaire-casablanca.html                  200
+/ar/cancer-ovaire-casablanca.html                  /ar/cancer-ovaire-casablanca                       301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -183,7 +191,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # -----------------------------------------------------------------------------
 /ar-cancer-sein                                   /ar/cancer-sein-casablanca                       301
 /ar-cancer-uro                                    /ar/cancers-urologiques-casablanca               301
-/ar-cancer-digestif                               /cancers-digestifs-casablanca                    301
+/ar-cancer-digestif                               /ar/cancers-digestifs-casablanca                 301
 /ar-cancer-gyneco                                 /ar/cancers-gynecologiques-casablanca            301
 /ar-cancer-orl                                    /ar/cancers-orl-casablanca                       301
 /ar-cancer-neuro                                  /tumeurs-cerebrales-casablanca                   301
@@ -204,7 +212,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # Variantes legacy AR avec extension .html
 /ar-cancer-sein.html                              /ar/cancer-sein-casablanca                       301
 /ar-cancer-uro.html                               /ar/cancers-urologiques-casablanca               301
-/ar-cancer-digestif.html                          /cancers-digestifs-casablanca                    301
+/ar-cancer-digestif.html                          /ar/cancers-digestifs-casablanca                 301
 /ar-cancer-gyneco.html                            /ar/cancers-gynecologiques-casablanca            301
 /ar-cancer-orl.html                               /ar/cancers-orl-casablanca                       301
 /ar-cancer-neuro.html                             /tumeurs-cerebrales-casablanca                   301
