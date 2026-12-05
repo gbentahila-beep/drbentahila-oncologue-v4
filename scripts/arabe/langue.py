@@ -23,6 +23,8 @@ PAGES_AR = [
     "prix-chimiotherapie-casablanca-maroc",
     "ganglion-gonfle-cancer-casablanca",
     "radiotherapie-alimentation-casablanca",
+    "a-propos-casablanca",
+    "contact",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
