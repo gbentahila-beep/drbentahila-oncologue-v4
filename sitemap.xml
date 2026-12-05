@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Mis à jour : 2026-12-05
-   FR pages: 105 | AR pages: 98 | Total URLs: 203
+   FR pages: 106 | AR pages: 99 | Total URLs: 205
   -->
 
   <!-- ===== Homepage ===== -->
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/patients-africains-cancer-maroc</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/patients-africains-cancer-maroc"/>
@@ -76,7 +76,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/traitement-cancer-sein-maroc-patientes-afrique</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/traitement-cancer-sein-maroc-patientes-afrique"/>
@@ -84,15 +84,24 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique"/>
   </url>
   <url>
+    <loc>https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancers-gynecologiques-traitement-maroc-afrique"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique"/>
+  </url>
+  <url>
     <loc>https://drbentahila-oncologue.ma/cancers-digestifs-traitement-maroc-afrique</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancers-digestifs-traitement-maroc-afrique"/>
@@ -949,7 +958,7 @@
   </url>
   <url>
     <loc>https://drbentahila-oncologue.ma/patients-internationaux</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/patients-internationaux"/>
@@ -1846,5 +1855,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/patients-internationaux"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/patients-internationaux"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/patients-internationaux"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/cancers-gynecologiques-traitement-maroc-afrique</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/cancers-gynecologiques-traitement-maroc-afrique"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique"/>
   </url>
 </urlset>

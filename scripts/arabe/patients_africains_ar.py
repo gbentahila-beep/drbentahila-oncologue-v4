@@ -117,8 +117,8 @@ D = {
         "العلاج بالأشعة والعلاج الإشعاعي الموضعي للبروستاتا للمرضى القادمين من إفريقيا.",
     "Rectum, œsophage, estomac, côlon : organiser son traitement à Casablanca.":
         "المستقيم، والمريء، والمعدة، والقولون: تنظيم العلاج بالدار البيضاء.",
-    "Col de l'utérus, endomètre, ovaire : radiothérapie et curiethérapie.":
-        "عنق الرحم، وبطانة الرحم، والمبيض: العلاج بالأشعة والعلاج الإشعاعي الموضعي.",
+    "Col de l'utérus, endomètre, ovaire : venir de l'étranger pour une radiothérapie ou une curiethérapie.":
+        "عنق الرحم، وبطانة الرحم، والمبيض: القدوم من الخارج للعلاج بالأشعة أو العلاج الإشعاعي الموضعي.",
     "Le guide pratique pour tous les patients venant de l'étranger.": "الدليل العملي لجميع المرضى القادمين من الخارج.",
     "Faire relire son dossier avant de décider.": "عرض الملف على طبيب آخر قبل اتخاذ القرار.",
     "Le rôle du Dr Bentahila": "دور الدكتورة بنتهيلة",

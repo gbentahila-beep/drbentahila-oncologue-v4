@@ -117,6 +117,7 @@ PAGES_AR = [
     "traitement-cancer-maroc",
     "patients-africains-cancer-maroc",
     "patients-internationaux",
+    "cancers-gynecologiques-traitement-maroc-afrique",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

@@ -63,10 +63,10 @@ GABARIT.update({
 ETIQUETTES.update({"Pratique": "عملي", "Comparatif": "مقارنة"})
 
 
-def redige(date_ar, br="<br/>"):
-    """Ligne « Rédigé par … Mis à jour en novembre 2026 » (date_ar : mois et année en arabe)."""
+def redige(date_ar, br="<br/>", date_fr="novembre 2026"):
+    """Ligne « Rédigé par … Mis à jour en novembre 2026 » (date_ar : mois et année en arabe ; date_fr : celle de la page FR)."""
     return (f"<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute){br}Mis à jour en "
-            f"novembre 2026</span>",
+            f"{date_fr}</span>",
             f"<span>بقلم <strong>الدكتورة غيثة بنتهيلة</strong> (طبيبة الأورام والعلاج بالأشعة){br}آخر تحديث: "
             f"{date_ar}</span>")
 
@@ -612,6 +612,10 @@ GABARIT.update({
     "Préparer votre venue": "التحضير لقدومك",
     "Cancer du sein — venir de l'étranger": "سرطان الثدي: القدوم من الخارج",
     "Cancer de la prostate — venir de l'étranger": "سرطان البروستاتا: القدوم من الخارج",
+    "Cancers gynécologiques — venir de l'étranger": "السرطانات النسائية: القدوم من الخارج",
+    "Cancers digestifs — venir de l'étranger": "السرطانات الهضمية: القدوم من الخارج",
+    "Cancers gynécologiques — guide patient": "السرطانات النسائية: دليل المريضة",
+    "Cancers digestifs — guide patient": "السرطانات الهضمية: دليل المريض",
     "Cancers digestifs — patients d'Afrique": "السرطانات الهضمية: المرضى القادمون من إفريقيا",
     "Cancer du sein — patientes d'Afrique": "سرطان الثدي: المريضات القادمات من إفريقيا",
     "Venir se soigner au Maroc — pratique": "القدوم للعلاج في المغرب: معلومات عملية",
@@ -632,3 +636,42 @@ GABARIT.update({
 })
 ETIQUETTES.update({"Guide": "دليل", "Profil": "الملف التعريفي"})
 GABARIT.update({"Se soigner au Maroc": "العلاج في المغرب"})
+
+# Pages « venir de l'étranger » selon le cancer (sein, prostate, gynécologiques, digestifs) : blocs communs
+ETAPES_ETRANGER_T = [
+    ("<li><strong>Prenez rendez-vous</strong> auprès du secrétariat (téléphone, WhatsApp ou formulaire) : il vous indique "
+     "les documents à apporter.</li>",
+     "<li><strong>احجز موعدًا</strong> لدى الكتابة (بالهاتف أو واتساب أو عبر الاستمارة): ستخبرك بالوثائق الواجب "
+     "إحضارها.</li>"),
+    ("<li><strong>Rassemblez votre dossier</strong> : comptes rendus de biopsie, d'opération et d'imagerie (avec les "
+     "images), prises de sang récentes.</li>",
+     "<li><strong>اجمع ملفك</strong>: تقارير الخزعة والعملية الجراحية والتصوير (مع الصور)، وتحاليل دم حديثة.</li>"),
+    ("<li><strong>À Casablanca, la consultation</strong> : le Dr Bentahila vous examine, étudie votre dossier et vous "
+     "propose le traitement, avec sa durée. Des examens complémentaires peuvent être demandés.</li>",
+     "<li><strong>الاستشارة بالدار البيضاء</strong>: تفحصك الدكتورة بنتهيلة، وتدرس ملفك، وتقترح عليك العلاج ومدته. "
+     "وقد تُطلب فحوصات تكميلية.</li>"),
+    ("<li><strong>Au retour</strong>, un compte rendu détaillé est remis pour votre médecin.</li>",
+     "<li><strong>عند العودة</strong>، يُسلَّم تقرير مفصّل لطبيبك.</li>"),
+]
+ETRANGER_D = {
+    "Les documents à apporter à la consultation": "الوثائق الواجب إحضارها إلى الاستشارة",
+    "Les étapes, de votre pays au retour": "المراحل، من بلدك إلى العودة",
+    "Aucun avis n'est donné par téléphone ou WhatsApp : le traitement est décidé en consultation, à Casablanca, après vous "
+    "avoir examiné.":
+        "لا يُقدَّم أي رأي طبي عبر الهاتف أو واتساب: يُقرَّر العلاج خلال الاستشارة، بالدار البيضاء، بعد فحصك.",
+    "Aucun avis n'est donné par téléphone ou WhatsApp : le traitement est décidé en consultation, à Casablanca, après vous "
+    "avoir examinée.":
+        "لا يُقدَّم أي رأي طبي عبر الهاتف أو واتساب: يُقرَّر العلاج خلال الاستشارة، بالدار البيضاء، بعد فحصكِ.",
+    "Combien de temps rester à Casablanca ?": "كم من الوقت تبقى بالدار البيضاء؟",
+    "Traitement": "العلاج",
+    "Le suivi au retour dans votre pays": "المتابعة بعد العودة إلى بلدك",
+    "Comprendre la maladie et ses traitements": "فهم المرض وعلاجاته",
+    "Le rôle du Dr Bentahila": "دور الدكتورة بنتهيلة",
+    "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca, Hay Hassani) et à "
+    "l'Hôpital Général de Casablanca (Sidi Bernoussi). Les échanges se font en français.":
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء، الحي الحسني) وفي المستشفى العام للدار "
+        "البيضاء (سيدي البرنوصي). ويجري التواصل بالفرنسية.",
+    "Quels documents apporter ?": "ما الوثائق التي يجب إحضارها؟",
+    "Oui, le plus souvent, avec un compte rendu pour votre médecin.": "نعم، في أغلب الأحيان، مع تقرير لطبيبك.",
+    "Avis et examens complémentaires": "الرأي والفحوصات التكميلية",
+}
