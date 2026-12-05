@@ -164,20 +164,8 @@ D = {
     "Combien de temps dure le traitement ?": "كم تدوم مدة العلاج؟",
     "En général de 9 à 12 mois au total, chimiothérapie et chirurgie comprises.":
         "عمومًا من 9 إلى 12 شهرًا في المجموع، بما في ذلك العلاج الكيميائي والجراحة.",
-    "sarcome": "الساركوما",
-    "cancer rare qui se développe dans les tissus de soutien (os, muscles, graisse, vaisseaux, tissus conjonctifs)":
-        "سرطان نادر يتطور في الأنسجة الداعمة (العظام، والعضلات، والشحم، والأوعية، والأنسجة الضامة)",
     "ostéosarcome": NOM,
     "sarcome qui se développe à partir des cellules de l'os": "ساركوما تتطور انطلاقًا من خلايا العظم",
-    "reconstruction": "إعادة البناء",
-    "restauration de la forme et de la fonction après chirurgie d'ablation": "استعادة الشكل والوظيفة بعد جراحة الاستئصال",
-    "prothèse": "البديل الاصطناعي",
-    "pièce artificielle qui remplace une partie d'os ou d'articulation retirée":
-        "قطعة اصطناعية تعوّض جزءًا مستأصلًا من العظم أو المفصل",
-    "IRM": "الرنين المغناطيسي",
-    "imagerie par résonance magnétique, examen sans rayons X qui détaille les tissus mous":
-        "التصوير بالرنين المغناطيسي، فحص دون أشعة سينية يُظهر تفاصيل الأنسجة الرخوة",
-    "Sarcome — Vue d'ensemble": "الساركومات: نظرة عامة",
 }
 
 

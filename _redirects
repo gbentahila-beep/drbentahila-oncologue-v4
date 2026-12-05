@@ -195,6 +195,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/osteosarcome-casablanca.html                   /ar/osteosarcome-casablanca                        301!
 /ar/chondrosarcome-casablanca                      /ar/chondrosarcome-casablanca.html                 200
 /ar/chondrosarcome-casablanca.html                 /ar/chondrosarcome-casablanca                      301!
+/ar/liposarcome-casablanca                         /ar/liposarcome-casablanca.html                    200
+/ar/liposarcome-casablanca.html                    /ar/liposarcome-casablanca                         301!
+/ar/sarcome-ewing-casablanca                       /ar/sarcome-ewing-casablanca.html                  200
+/ar/sarcome-ewing-casablanca.html                  /ar/sarcome-ewing-casablanca                       301!
+/ar/sarcome-uterin-casablanca                      /ar/sarcome-uterin-casablanca.html                 200
+/ar/sarcome-uterin-casablanca.html                 /ar/sarcome-uterin-casablanca                      301!
+/ar/cancer-prostate-symptomes-casablanca           /ar/cancer-prostate-symptomes-casablanca.html      200
+/ar/cancer-prostate-symptomes-casablanca.html      /ar/cancer-prostate-symptomes-casablanca           301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -369,8 +377,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art12.html                            /ar/effets-secondaires-radiotherapie-casablanca  301
 /ar-article-art13                                 /ar/radiotherapie-stereotaxique-sbrt-casablanca  301!
 /ar-article-art13.html                            /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
-/ar-article-art14                                 /cancer-prostate-symptomes-casablanca            301!
-/ar-article-art14.html                            /cancer-prostate-symptomes-casablanca            301
+/ar-article-art14                                 /ar/cancer-prostate-symptomes-casablanca         301!
+/ar-article-art14.html                            /ar/cancer-prostate-symptomes-casablanca         301
 /ar-article-art15                                 /ar/radiotherapie-vs-chimiotherapie-casablanca   301!
 /ar-article-art15.html                            /ar/radiotherapie-vs-chimiotherapie-casablanca   301
 /ar-article-art16                                 /quand-consulter-oncologue-casablanca            301!

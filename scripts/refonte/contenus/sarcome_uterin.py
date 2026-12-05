@@ -20,7 +20,7 @@ CONTENT = page_a(
         "<p>Le sarcome utérin est une tumeur rare de l'utérus. Il se développe le plus souvent dans la paroi musculaire "
         "de l'utérus, et non dans sa muqueuse comme le cancer de l'endomètre.</p>"
         "<h3>Un diagnostic souvent fait après l'opération</h3>"
-        "<p>Avant l'opération, un sarcome ressemble beaucoup à un fibrome, une tumeur bénine très fréquente. C'est "
+        "<p>Avant l'opération, un sarcome ressemble beaucoup à un fibrome, une tumeur bénigne très fréquente. C'est "
         "souvent l'analyse de l'utérus retiré qui révèle le diagnostic. Cette situation est fréquente et ne signifie "
         "pas qu'une erreur a été commise.</p>"
         "<h3>Plusieurs types</h3>"

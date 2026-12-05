@@ -533,3 +533,27 @@ def fil_sarcome(nom_fr, nom_ar):
             f"{nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="sarcome-casablanca">{SARCOMES}</a> › '
             f"{nom_ar}</nav>")
+GABARIT.update({"Sarcome — Vue d'ensemble": "الساركومات: نظرة عامة"})
+# Lexique commun des pages sarcomes
+LEX_SARCOME = {
+    "sarcome": "الساركوما",
+    "cancer rare qui se développe dans les tissus de soutien (os, muscles, graisse, vaisseaux, tissus conjonctifs)":
+        "سرطان نادر يتطور في الأنسجة الداعمة (العظام، والعضلات، والشحم، والأوعية، والأنسجة الضامة)",
+    "prothèse": "البديل الاصطناعي",
+    "pièce artificielle qui remplace une partie d'os ou d'articulation retirée":
+        "قطعة اصطناعية تعوّض جزءًا مستأصلًا من العظم أو المفصل",
+    "reconstruction": "إعادة البناء",
+    "restauration de la forme et de la fonction après chirurgie d'ablation": "استعادة الشكل والوظيفة بعد جراحة الاستئصال",
+    "IRM": "الرنين المغناطيسي",
+    "imagerie par résonance magnétique, examen sans rayons X qui détaille les tissus mous":
+        "التصوير بالرنين المغناطيسي، فحص دون أشعة سينية يُظهر تفاصيل الأنسجة الرخوة",
+}
+GABARIT.update(LEX_SARCOME)
+ETIQUETTES.update({"À distinguer": "للتمييز"})
+GABARIT.update({
+    "Symptômes du cancer du poumon": "أعراض سرطان الرئة",
+    "Symptômes du cancer du sein": "أعراض سرطان الثدي",
+    "Quand consulter un oncologue ?": "متى تستشير طبيب الأورام؟",
+    "Cancer de la prostate — guide complet": "سرطان البروستاتا: الدليل الكامل",
+    "Curiethérapie HDR / LDR": "العلاج الإشعاعي الموضعي بمعدل جرعة عالٍ أو منخفض",
+})

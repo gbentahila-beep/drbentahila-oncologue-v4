@@ -157,20 +157,8 @@ D = {
     "Comment se passe le suivi ?": "كيف تجري المتابعة؟",
     "Par un examen et des imageries régulières de la zone opérée et des poumons, pendant de nombreuses années.":
         "بفحص سريري وفحوصات تصوير منتظمة للمنطقة التي أُجريت فيها العملية وللرئتين، لسنوات عديدة.",
-    "sarcome": "الساركوما",
-    "cancer rare qui se développe dans les tissus de soutien (os, muscles, graisse, vaisseaux, tissus conjonctifs)":
-        "سرطان نادر يتطور في الأنسجة الداعمة (العظام، والعضلات، والشحم، والأوعية، والأنسجة الضامة)",
     "chondrosarcome": NOM,
     "sarcome qui se développe à partir des cellules du cartilage": "ساركوما تتطور انطلاقًا من خلايا الغضروف",
-    "prothèse": "البديل الاصطناعي",
-    "pièce artificielle qui remplace une partie d'os ou d'articulation retirée":
-        "قطعة اصطناعية تعوّض جزءًا مستأصلًا من العظم أو المفصل",
-    "reconstruction": "إعادة البناء",
-    "restauration de la forme et de la fonction après chirurgie d'ablation": "استعادة الشكل والوظيفة بعد جراحة الاستئصال",
-    "IRM": "الرنين المغناطيسي",
-    "imagerie par résonance magnétique, examen sans rayons X qui détaille les tissus mous":
-        "التصوير بالرنين المغناطيسي، فحص دون أشعة سينية يُظهر تفاصيل الأنسجة الرخوة",
-    "Sarcome — Vue d'ensemble": "الساركومات: نظرة عامة",
 }
 
 
