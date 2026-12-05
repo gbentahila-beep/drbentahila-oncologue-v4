@@ -889,3 +889,6 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
 .nav-dd .dd-foot a.mega-prev:hover::after{transform:translateX(3px)}
 .nav-dd-mega .mega-foot{justify-content:flex-start}
 .nav-dd .dd-foot a.mega-prev{white-space:nowrap;justify-content:flex-start}
+/* « Ou faire une demande en ligne » centré sous les boutons, aussi sur ordinateur */
+.cta-form,.bande-form{text-align:center;padding-inline:0}
+@media (min-width:641px){.cta-actions{justify-items:center}.bande-actions{width:fit-content;max-width:100%}.bande-form{justify-self:stretch}}
