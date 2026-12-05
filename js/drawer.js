@@ -48,3 +48,34 @@
   window.addEventListener('resize', ajuster);
   document.addEventListener('toggle', ajuster, true);
 })();
+
+// Avis patients : « Lire la suite » quand le texte est coupé (carrousel mobile, hauteur uniforme)
+(function () {
+  function init() {
+    var cartes = document.querySelectorAll('.avis');
+    cartes.forEach(function (c) {
+      var q = c.querySelector('blockquote');
+      if (!q || c.querySelector('.avis-plus')) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'avis-plus'; b.hidden = true;
+      b.textContent = 'Lire la suite'; b.setAttribute('aria-expanded', 'false');
+      b.addEventListener('click', function () {
+        var ouvert = c.classList.toggle('ouvert');
+        b.textContent = ouvert ? 'Réduire' : 'Lire la suite';
+        b.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+      });
+      q.insertAdjacentElement('afterend', b);
+    });
+    verifier();
+  }
+  function verifier() {
+    document.querySelectorAll('.avis').forEach(function (c) {
+      var q = c.querySelector('blockquote'), b = c.querySelector('.avis-plus');
+      if (!q || !b || c.classList.contains('ouvert')) return;
+      b.hidden = q.scrollHeight <= q.clientHeight + 2;
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  window.addEventListener('load', verifier);
+  window.addEventListener('resize', verifier);
+})();
