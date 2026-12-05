@@ -766,3 +766,10 @@ html[dir=rtl] .call-fab{right:auto;left:14px}
   .topbar-mobile .tm-call{background:var(--nuit);color:#fff;border:1.5px solid var(--nuit)}
 }
 @media (min-width:1101px) and (max-width:1200px){.nav-links>li>a{padding:.6rem .55rem}.nav-links>li>a.nav-call,.nav-links>li>a.nav-cta-wa{padding:.8rem 1rem}}
+/* Accueil, bloc « Parlons de votre dossier » : lien discret vers le formulaire */
+.bande-actions{flex:0 1 auto;min-width:0;display:grid;gap:.85rem}
+@media (max-width:640px){.bande-actions{flex:1 1 100%}}
+.bande-form{margin:0;font-size:.92rem;color:#c9d8ea}
+.bande-form a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.bande-form a::after{content:" →"}
+.bande-form a:hover{color:#8fd0ff}
