@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Mis à jour : 2026-12-05
-   FR pages: 105 | AR pages: 12 | Total URLs: 117
+   FR pages: 105 | AR pages: 14 | Total URLs: 119
   -->
 
   <!-- ===== Homepage ===== -->
@@ -111,6 +111,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/second-avis-cancer-maroc"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc"/>
   </url>
   <url>
@@ -136,6 +137,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/traitements-medicaux-cancer-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca"/>
   </url>
 
@@ -986,5 +988,23 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/articles-cancer-casablanca"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/articles-cancer-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/articles-cancer-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/traitements-medicaux-cancer-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/traitements-medicaux-cancer-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/traitements-medicaux-cancer-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/second-avis-cancer-maroc</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/second-avis-cancer-maroc"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/second-avis-cancer-maroc"/>
   </url>
 </urlset>
