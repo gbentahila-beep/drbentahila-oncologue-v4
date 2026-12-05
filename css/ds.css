@@ -835,3 +835,18 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
 @media (max-width:640px){
   .topbar-mobile{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px)}
 }
+/* Hauts de page harmonisés : À propos et Contact suivent les mêmes règles que les pages de contenu
+   (même départ du fil d'Ariane, même taille de titre, même marge basse, portrait de même taille) */
+.ap-hero-in{padding-block:2.2rem 3rem}
+.ct-hero-in{align-items:start}
+.ct-fig{align-self:center}
+.ct-bc{margin-bottom:1.6rem;line-height:1.4}
+.ap-hero .pg-h1,.ct-h1{font-size:clamp(2rem,1.3rem + 2.2vw,3rem)}
+.ap-hero .h-portrait,.ct-fig{width:min(100%,400px)}
+@media (max-width:960px){.ap-hero .h-portrait{width:min(100%,420px)}}
+@media (max-width:640px){
+  .ap-hero-in{padding-block:1rem 2rem}
+  .ct-hero{padding-block:1rem 2rem}
+  .ct-bc{margin-bottom:1rem}
+  .ap-hero .h-portrait{width:100%}
+}
