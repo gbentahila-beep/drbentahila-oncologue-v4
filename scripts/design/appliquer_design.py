@@ -37,9 +37,9 @@ SVG_WA = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path
 
 SVG_MENU = ('<svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" '
             'aria-hidden="true"><path d="M2 2h20M2 9h20M2 16h20"/></svg>')
-FAVICONS = ('<link rel=icon href=favicon.ico sizes=48x48>'
-            '<link rel=icon href=assets/logo/logo.svg type=image/svg+xml>'
-            '<link rel=apple-touch-icon href=assets/logo/apple-touch-icon.png>'
+FAVICONS = ('<link rel=icon href=favicon.ico?v=2 sizes=48x48>'
+            '<link rel=icon href=assets/logo/logo.svg?v=2 type=image/svg+xml>'
+            '<link rel=apple-touch-icon href=assets/logo/apple-touch-icon.png?v=2>'
             '<meta name=theme-color content="#0b2f57">')
 POLICES = ('<link rel=preload href=fonts/PlusJakartaSans-latin-800.woff2 as=font type=font/woff2 crossorigin>'
            '<link rel=preload href=fonts/Inter2-latin-400.woff2 as=font type=font/woff2 crossorigin>')
@@ -106,10 +106,10 @@ def traiter_commun(s):
     s = re.sub(r'<script[^>]*src="?/?cookie-consent\.js[^>]*></script>', "", s)
     # logo du menu
     s = re.sub(r'(<a class=nav-logo[^>]*>)\s*<picture>.*?</picture>',
-               r'\1<img src=assets/logo/logo.svg alt="" width=44 height=44>', s, count=1, flags=re.S)
+               r'\1<img src=assets/logo/logo.svg?v=2 alt="" width=22 height=48>', s, count=1, flags=re.S)
     # logo du pied de page
     s = re.sub(r'<picture><source srcset=/?img00\.webp type=image/webp><img[^>]*class=ft-logo[^>]*></picture>',
-               '<img class=ft-logo src=assets/logo/logo-blanc.svg alt="" width=46 height=46 loading=lazy>', s)
+               '<img class=ft-logo src=assets/logo/logo-blanc.svg?v=2 alt="" width=29 height=64 loading=lazy>', s)
     # flèches ▾ du menu remplacées par un chevron dessiné en CSS
     s = s.replace(" ▾</a>", '<span class=chev aria-hidden=true></span></a>')
     # liens « second avis » du menu : style en ligne -> classe
