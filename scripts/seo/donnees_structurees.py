@@ -40,12 +40,15 @@ GENERAL = {
                 "addressLocality": "Casablanca", "addressRegion": "Casablanca-Settat", "addressCountry": "MA"},
     "hasMap": "https://maps.app.goo.gl/Lnyy2DgucrrvQGXc9",
 }
+# Fiche Google Business Profile du Dr Bentahila
+FICHE_GOOGLE = "https://maps.app.goo.gl/LGBbvrUUi8fF3rHH6"
 SAME_AS = [
     "https://orcid.org/0000-0003-3787-5962",
     "https://scholar.google.com/citations?user=GbdafR4AAAAJ",
     "https://www.facebook.com/people/Dr-Bentahila-Rita-Oncologue-Radiothérapeute/61575437323312/",
     "https://www.instagram.com/dr.ritabentahila.oncologie/",
     "https://youtube.com/@drritabentahila",
+    FICHE_GOOGLE,
 ]
 PERSONNE = {
     "@type": "Person",
@@ -107,6 +110,7 @@ MEDECIN = {
         {"@type": "MedicalProcedure", "name": "Curiethérapie"},
         {"@type": "MedicalProcedure", "name": "Radiothérapie stéréotaxique"},
     ],
+    "hasMap": FICHE_GOOGLE,
     "sameAs": SAME_AS,
 }
 PAGES_LEGALES = {"mentions-legales.html", "politique-confidentialite.html", "politique-cookies.html"}

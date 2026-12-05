@@ -731,3 +731,12 @@ ul.formations li::before{content:"";flex:none;width:18px;height:18px;border-radi
 .blk .ap-2photos figure:nth-child(2) img{object-position:50% 22%}
 .blk .ap-2photos .ap-large img{height:auto;aspect-ratio:16/9;object-position:50% 40%}
 @media (max-width:640px){.ap-2photos{grid-template-columns:1fr}.blk .ap-2photos figure img{height:auto;aspect-ratio:4/3}.blk .ap-2photos .ap-large img{aspect-ratio:4/3}}
+/* Avis Google : boutons sous les avis + carrousel horizontal sur mobile */
+.avis-cta{margin-top:1.4rem}
+@media (max-width:640px){
+  .avis-grid{display:flex;align-items:flex-start;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:calc(-1 * var(--gout));margin-right:calc(-1 * max(20px,env(safe-area-inset-right,0px)));padding:.2rem max(20px,env(safe-area-inset-right,0px)) .6rem var(--gout);scroll-padding-left:var(--gout)}
+  .avis-grid::-webkit-scrollbar{display:none}
+  .avis-grid>.avis{flex:0 0 84%;scroll-snap-align:start}
+  .blk .avis-grid{margin-left:0;margin-right:0;padding-left:0;padding-right:0;scroll-padding-left:0}
+  .avis-cta{justify-content:center}
+}
