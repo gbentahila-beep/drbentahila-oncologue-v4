@@ -793,6 +793,10 @@ html[dir=rtl] .call-fab{right:auto;left:14px}
 .cta-form a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .cta-form a::after{content:"\00a0→"}
 html[dir=rtl] .cta-form a::after{content:"\00a0←"}
+html[dir=rtl] .h-second a::after,html[dir=rtl] .faq-h .acc-body a::after,html[dir=rtl] .bande-form a::after{content:"\00a0←"}
+html[dir=rtl] .nav-dd-mega .mega-foot a.mega-prev::after,html[dir=rtl] .nav-dd .dd-foot a.mega-prev::after{content:"←"}
+html[dir=rtl] .nav-dd-mega .mega-foot a.mega-prev:hover::after,html[dir=rtl] .nav-dd .dd-foot a.mega-prev:hover::after{transform:translateX(-3px)}
+html[dir=rtl] .trt>span svg{transform:scaleX(-1)}
 .cta-form a:hover{color:#8fd0ff}
 @media (max-width:640px){.cta-actions{flex:1 1 100%}.cta-actions .btns .btn{flex:1 1 100%}}
 /* Accordéons : icônes + / − dessinées (deux barres de 2 px), centrées au pixel près

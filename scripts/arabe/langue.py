@@ -18,6 +18,7 @@ from urllib.parse import quote
 
 # Pages traduites (même nom que la page française, sous /ar/). "index" = accueil.
 PAGES_AR = [
+    "index",
     "radiotherapie-prix-maroc-casablanca",
     "prix-chimiotherapie-casablanca-maroc",
     "ganglion-gonfle-cancer-casablanca",
@@ -25,7 +26,7 @@ PAGES_AR = [
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
-CSS_V = "16"
+CSS_V = "17"
 
 WA_FR = ("https://wa.me/212782426808?text=" + quote("Bonjour Dr Bentahila, je souhaite prendre rendez-vous.\n"
                                                     "السلام عليكم دكتورة بنتهيلة، أود حجز موعد.", safe=""))
@@ -171,7 +172,8 @@ def reste_francais(s):
 def bouton_nav(cible, langue):
     """Pastille FR | عربي (ordinateur). langue = langue de la page courante."""
     if langue == "fr":
-        return (f'<li class=nav-lang><a class=lang-sw dir=ltr href=/ar/{cible} hreflang=ar '
+        href = "/ar/" if cible == "index" else f"/ar/{cible}"
+        return (f'<li class=nav-lang><a class=lang-sw dir=ltr href={href} hreflang=ar '
                 f'aria-label="النسخة العربية — Version arabe"><span class=on lang=fr>FR</span>'
                 f'<span lang=ar>عربي</span></a></li>')
     href = "/" if cible == "index" else f"/{cible}"
@@ -289,7 +291,8 @@ def sitemap():
                 date = re.search(r'"dateModified":"([\d-]+)"', open(p, encoding="utf-8").read())
                 date = date.group(1) if date else "2026-12-05"
                 s = s.replace("</urlset>", f"  <url>\n    {balise}\n    <lastmod>{date}</lastmod>\n"
-                                           f"    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n"
+                                           f"    <changefreq>{'weekly' if slug == 'index' else 'monthly'}</changefreq>\n"
+                                           f"    <priority>{'0.9' if slug == 'index' else '0.6'}</priority>\n"
                                            f"{alt}  </url>\n</urlset>")
                 continue
             i = s.index(balise)
