@@ -107,6 +107,10 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/radiotherapie-vs-chimiotherapie-casablanca.html /ar/radiotherapie-vs-chimiotherapie-casablanca     301!
 /ar/chimiotherapie-adjuvante-neoadjuvante-palliative /ar/chimiotherapie-adjuvante-neoadjuvante-palliative.html 200
 /ar/chimiotherapie-adjuvante-neoadjuvante-palliative.html /ar/chimiotherapie-adjuvante-neoadjuvante-palliative 301!
+/ar/cancer-sein-casablanca                         /ar/cancer-sein-casablanca.html                    200
+/ar/cancer-sein-casablanca.html                    /ar/cancer-sein-casablanca                         301!
+/ar/cancer-prostate-casablanca                     /ar/cancer-prostate-casablanca.html                200
+/ar/cancer-prostate-casablanca.html                /ar/cancer-prostate-casablanca                     301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -165,7 +169,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 # -----------------------------------------------------------------------------
 # C) Anciens slugs courts AR → nouveaux slugs longs
 # -----------------------------------------------------------------------------
-/ar-cancer-sein                                   /cancer-sein-casablanca                          301
+/ar-cancer-sein                                   /ar/cancer-sein-casablanca                       301
 /ar-cancer-uro                                    /cancers-urologiques-casablanca                  301
 /ar-cancer-digestif                               /cancers-digestifs-casablanca                    301
 /ar-cancer-gyneco                                 /cancers-gynecologiques-casablanca               301
@@ -186,7 +190,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-sbrt-radiotherapie-stereotaxique-casablanca   /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
 
 # Variantes legacy AR avec extension .html
-/ar-cancer-sein.html                              /cancer-sein-casablanca                          301
+/ar-cancer-sein.html                              /ar/cancer-sein-casablanca                       301
 /ar-cancer-uro.html                               /cancers-urologiques-casablanca                  301
 /ar-cancer-digestif.html                          /cancers-digestifs-casablanca                    301
 /ar-cancer-gyneco.html                            /cancers-gynecologiques-casablanca               301

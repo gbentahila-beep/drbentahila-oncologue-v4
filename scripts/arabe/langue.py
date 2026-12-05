@@ -53,6 +53,8 @@ PAGES_AR = [
     "radiotherapie-palliative-casablanca",
     "radiotherapie-vs-chimiotherapie-casablanca",
     "chimiotherapie-adjuvante-neoadjuvante-palliative",
+    "cancer-sein-casablanca",
+    "cancer-prostate-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

@@ -274,3 +274,72 @@ FRAGMENTS_GUIDE += [
 ]
 GUIDE.update({"Situation": "الحالة", "En général": "عمومًا", "Sources": "المراجع"})
 GABARIT.update({"Voir les adresses des hôpitaux": "عناوين المستشفيات"})
+
+
+# Pages cancers : nœud MedicalCondition (nom, autres noms, listes de noms dans l'ordre du français)
+def maladie(nom, autres, **listes):
+    """listes : possibleTreatment=[…], typicalTest=[…], riskFactor=[…], signOrSymptom=[…] (noms arabes)."""
+    def f(n):
+        n["name"] = nom
+        n["alternateName"] = autres
+        for cle, noms in listes.items():
+            if len(n.get(cle, [])) != len(noms):
+                raise SystemExit(f"MedicalCondition {cle} : {len(n.get(cle, []))} éléments en français, {len(noms)} en arabe")
+            for x, ar in zip(n[cle], noms):
+                x["name"] = ar
+        return n
+    return f
+CANCERS_TRAITES = "السرطانات التي نتكفّل بها"
+GABARIT.update({
+    "Cancers traités": CANCERS_TRAITES,
+    "Cancer du sein": "سرطان الثدي",
+    "Cancer du poumon": "سرطان الرئة",
+    "Cancer du col de l'utérus": "سرطان عنق الرحم",
+    "Symptômes du cancer du sein": "أعراض سرطان الثدي",
+    "Prévention du cancer": "الوقاية من السرطان",
+    "Vous venez d'apprendre votre diagnostic ?": "هل علمت للتو بتشخيصك؟",
+    "Vos questions de tous les jours": "أسئلتك اليومية",
+})
+
+
+def fil_cancer(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages cancers (Accueil › Cancers traités › …)."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers traités</a> › '
+            f"{nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS_TRAITES}</a> › '
+            f"{nom_ar}</nav>")
+
+
+# Pages cancers : FAQ « Comment fonctionne la prise en charge ? » et puce « Est-ce pris en charge ? »
+def faq_pec(feminin):
+    """Réponse commune sur la prise en charge (verbes au féminin pour les pages de cancers féminins)."""
+    fr, ar = ('<div class="acc-body">Pour la radiothérapie et la chimiothérapie, une demande d\'accord préalable est envoyée avant le '
+     "début du traitement à votre caisse, mutuelle ou assurance : CNSS, AMO, CNOPS, mutuelles (FAR, MGPAP, OMFAM, CMIM, "
+     "MUPRAS…) ou assurances privées (Wafa Assurance, AXA, RMA, Sanlam…). Une fois l'accord obtenu, vous n'avancez pas les "
+     "frais et vous réglez seulement la part restant à votre charge. La reconnaissance en affection de longue durée (ALD), "
+     "à demander à votre caisse, réduit fortement cette part ; le pourcentage restant à votre charge dépend de votre caisse, "
+     "mutuelle ou assurance. Certaines techniques ou certains médicaments peuvent rester en partie à votre charge : le "
+     "secrétariat vous renseigne avant de commencer. Voir <a href=radiotherapie-prix-maroc-casablanca>le coût de la "
+     "radiothérapie</a> et <a href=prix-chimiotherapie-casablanca-maroc>le coût de la chimiothérapie</a>.</div>",
+     '<div class="acc-body">بالنسبة للعلاج بالأشعة والعلاج الكيميائي، يُرسل طلب موافقة مسبقة قبل بدء العلاج إلى صندوقك '
+     "أو تعاضديتك أو شركة تأمينك: الصندوق الوطني للضمان الاجتماعي، أو التأمين الإجباري عن المرض، أو الصندوق الوطني "
+     "لمنظمات الاحتياط الاجتماعي، أو التعاضديات (<bdi>FAR, MGPAP, OMFAM, CMIM, MUPRAS</bdi>…)، أو التأمينات الخاصة "
+     "(<bdi>Wafa Assurance, AXA, RMA, Sanlam</bdi>…). وبعد الحصول على الموافقة، لا تسبّقين المصاريف وتؤدّين فقط المبلغ "
+     "الباقي على عاتقك. والاعتراف بالمرض المزمن طويل الأمد، الذي يُطلب من صندوقك، يقلّص كثيرًا هذا المبلغ؛ وتتوقف النسبة "
+     "الباقية على عاتقك على صندوقك أو تعاضديتك أو شركة تأمينك. وقد تبقى بعض التقنيات أو بعض الأدوية جزئيًا على عاتقك: "
+     "تخبرك الكتابة الطبية بذلك قبل البدء. اطّلعي على <a href=radiotherapie-prix-maroc-casablanca>تكلفة العلاج "
+     "بالأشعة</a> و<a href=prix-chimiotherapie-casablanca-maroc>تكلفة العلاج الكيميائي</a>.</div>")
+    if not feminin:
+        for a, b in (("تسبّقين", "تسبّق"), ("تؤدّين", "تؤدّي"), ("اطّلعي", "اطّلع")):
+            ar = ar.replace(a, b)
+    return fr, ar
+
+
+ESSENTIEL_PEC = ("<li><strong>Est-ce pris en charge ?</strong> En grande partie, selon votre couverture (CNSS, CNOPS, FAR, mutuelle ou "
+     "assurance privée), après accord préalable de votre caisse. La reconnaissance en affection de longue durée (ALD), à "
+     "demander, réduit fortement la part restant à votre charge.</li>",
+     "<li><strong>هل يُتكفَّل به؟</strong> في جزء كبير منه، حسب تغطيتك (CNSS، أو CNOPS، أو FAR، أو التعاضدية، أو التأمين "
+     "الخاص)، بعد الموافقة المسبقة لصندوقك. والاعتراف بالمرض المزمن طويل الأمد، الذي يجب طلبه، يقلّص كثيرًا المبلغ "
+     "الباقي على عاتقك.</li>")
+GUIDE.update({"Comment fonctionne la prise en charge (CNSS, AMO, CNOPS, mutuelles, assurances) ?":
+              "كيف يتم التكفّل (الضمان الاجتماعي، والتأمين الإجباري، والتعاضديات، والتأمينات)؟"})
