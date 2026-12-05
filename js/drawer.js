@@ -79,3 +79,53 @@
   window.addEventListener('load', verifier);
   window.addEventListener('resize', verifier);
 })();
+
+// Animations légères : les blocs apparaissent en fondu (légère montée) quand ils entrent dans l'écran.
+// Rien ne bouge pour les visiteurs qui ont réduit les animations, ni pour ce qui est déjà visible au chargement.
+// Une fois l'apparition terminée, l'élément retrouve ses transitions habituelles (survol des cartes).
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SOLOS = '.sec-tete,.pq-photo,.trt-photo,.citation,.bande,.pg-main .blk,.pnrow,.related-h,.ct-form,.ct-faq';
+  var GROUPES = '.g3,.g4,.k-grid,.trt-liste,.avis-grid,.guides,.lieux,.faits,.etapes,.subtype-grid,.related-grid,.rdv2-grid,.ct-side';
+
+  function init() {
+    var cibles = [];
+    document.querySelectorAll(SOLOS).forEach(function (e) { cibles.push({ obs: e, els: [e] }); });
+    document.querySelectorAll(GROUPES).forEach(function (g) {
+      var enfants = Array.prototype.slice.call(g.children);
+      enfants.forEach(function (c, i) { c.style.transitionDelay = Math.min(i, 5) * 70 + 'ms'; });
+      cibles.push({ obs: g, els: enfants });
+    });
+    if (!cibles.length) return;
+
+    function fin(e) {
+      if (e.target !== e.currentTarget || e.propertyName !== 'opacity') return;
+      var el = e.currentTarget;
+      el.classList.remove('reveal', 'vu');
+      el.style.transitionDelay = '';
+      el.removeEventListener('transitionend', fin);
+    }
+    var parElement = new Map();
+    var io = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        (parElement.get(en.target) || []).forEach(function (el) { el.classList.add('vu'); });
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+
+    var h = window.innerHeight;
+    document.documentElement.classList.add('anim');
+    cibles.forEach(function (c) {
+      var visible = c.obs.getBoundingClientRect().top < h;
+      c.els.forEach(function (el) {
+        if (visible) { el.style.transitionDelay = ''; return; } // déjà à l'écran : pas d'animation
+        el.classList.add('reveal');
+        el.addEventListener('transitionend', fin);
+      });
+      if (!visible) { parElement.set(c.obs, c.els); io.observe(c.obs); }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

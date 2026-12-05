@@ -850,3 +850,7 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
   .ct-bc{margin-bottom:1rem}
   .ap-hero .h-portrait{width:100%}
 }
+/* Animations légères au défilement (classes posées par js/drawer.js, jamais si « réduire les animations ») */
+.anim .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.anim .reveal.vu{opacity:1;transform:none}
+@media print{.anim .reveal{opacity:1!important;transform:none!important}}
