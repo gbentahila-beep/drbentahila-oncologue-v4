@@ -442,3 +442,14 @@ def fil_gyneco(nom_fr, nom_ar):
             f"gynécologiques</a> › {nom_fr}</nav>",
             f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-gynecologiques-casablanca">{GYNECO}</a> › '
             f"{nom_ar}</nav>")
+
+
+DIGESTIFS = "السرطانات الهضمية"
+
+
+def fil_digestif(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages de cancers digestifs."""
+    return (f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-digestifs-casablanca">Cancers '
+            f"digestifs</a> › {nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-digestifs-casablanca">{DIGESTIFS}</a> › '
+            f"{nom_ar}</nav>")
