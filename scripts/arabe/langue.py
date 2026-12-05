@@ -12,6 +12,8 @@ Usage : python3 scripts/arabe/langue.py
   langues (ordinateur : à côté de WhatsApp ; mobile : en haut du menu burger).
 """
 import glob
+import html
+import json
 import re
 import sys
 from urllib.parse import quote
@@ -359,7 +361,34 @@ def redirections():
     open("_redirects", "w", encoding="utf-8").write(r)
 
 
+def citations_ar():
+    """Données structurées : noms des sources (citation) repris de la liste visible en arabe."""
+    for slug in PAGES_AR:
+        p = "ar/index.html" if slug == "index" else f"ar/{slug}.html"
+        s = open(p, encoding="utf-8").read()
+        m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, re.S)
+        i = s.find('id="sources"')
+        if not m or i < 0:
+            continue
+        sec = s[i:s.find("</section>", i)]
+        noms = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip().rstrip(".").strip()
+                for x in re.findall(r"<li>\s*<strong>(.*?)</strong>", sec, re.S)]
+        d = json.loads(m.group(2))
+        change = False
+        for n in d.get("@graph", []):
+            cit = n.get("citation")
+            if isinstance(cit, list) and len(cit) == len(noms):
+                for c, nom in zip(cit, noms):
+                    if isinstance(c, dict) and c.get("name") != nom:
+                        c["name"] = nom
+                        change = True
+        if change:
+            s = s[:m.start(2)] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[m.end(2):]
+            open(p, "w", encoding="utf-8").write(s)
+
+
 def seo():
+    citations_ar()
     liens_corps_ar()
     hreflang()
     sitemap()

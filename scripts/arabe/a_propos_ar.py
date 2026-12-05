@@ -242,7 +242,7 @@ T = [
      "avance de frais. La reconnaissance en ALD, à demander à votre caisse, réduit fortement le reste à charge. Le "
      "secrétariat vous aide à préparer les demandes.</p>",
      "<summary>ما هي صناديق التأمين والتعاضديات المقبولة؟</summary><div class=acc-body><p>العلاج بالأشعة والعلاج "
-     "الكيميائي مشمولان بالتكفل من طرف CNSS (التي تدبّر AMO) وCNOPS، أو تعاضديتك (FAR، MGPAP، OMFAM، CMIM، MUPRAS…) "
+     "الكيميائي مشمولان بالتكفل من طرف CNSS (التي تدبّر AMO) أو CNOPS، أو تعاضديتك (FAR، MGPAP، OMFAM، CMIM، MUPRAS…) "
      "أو تأمينك الخاص (Wafa Assurance، AXA، RMA، Sanlam، MAMDA…)، بعد الموافقة المسبقة ودون تسبيق للمصاريف. "
      "والاعتراف بـ ALD، وهو طلب يُقدَّم لدى صندوقك، يقلّص بشكل كبير ما يبقى على عاتقك. وتساعدك الكتابة في تحضير "
      "الطلبات.</p>"),

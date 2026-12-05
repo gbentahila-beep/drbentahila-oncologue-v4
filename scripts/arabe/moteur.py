@@ -120,7 +120,7 @@ def entete(head, slug, titre, description, date, image_alt=None, noeuds=None):
     if image_alt:
         head = re.sub(r'<meta content="[^"]*" property=og:image:alt>',
                       f'<meta content="{image_alt}" property=og:image:alt>', head)
-    head = re.sub(rf"<meta content={re.escape(SITE)}/{slug} property=og:url>",
+    head = re.sub(rf'<meta content="?{re.escape(SITE)}/{slug}"? property=og:url>',
                   f"<meta content={url} property=og:url>", head)
     head = head.replace(f'<link rel="canonical" href="{SITE}/{slug}">', f'<link rel="canonical" href="{url}">')
     head = re.sub(r'(href|src)=(?!["/]|https?:)([\w./-]+)', r"\1=/\2", head)
