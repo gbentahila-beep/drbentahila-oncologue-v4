@@ -746,3 +746,5 @@ ul.formations li::before{content:"";flex:none;width:18px;height:18px;border-radi
   .blk .avis-grid{margin-left:0;margin-right:0;padding-left:0;padding-right:0;scroll-padding-left:0}
   .avis-cta{justify-content:center}
 }
+/* Adresses e-mail longues : retour à la ligne autorisé sur petits écrans */
+a[href^="mailto:"]{overflow-wrap:anywhere}

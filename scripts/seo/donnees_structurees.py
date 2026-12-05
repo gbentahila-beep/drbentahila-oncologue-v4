@@ -96,7 +96,7 @@ MEDECIN = {
     "image": SITE + "/dr-rita-bentahila.jpg",
     "logo": SITE + "/assets/logo/og-logo.png",
     "telephone": "+212782426808",
-    "email": "ritabentahila@gmail.com",
+    "email": "secretariat.drbentahila@gmail.com",
     "medicalSpecialty": "https://schema.org/Oncologic",
     "founder": {"@id": PERSONNE["@id"]},
     "address": {"@type": "PostalAddress", "addressLocality": "Casablanca",
