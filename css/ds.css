@@ -879,3 +879,5 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
   .cta-actions .btns .btn{flex:1 1 0;padding-inline:.6rem}
   .cta-form{text-align:center;padding:0}
 }
+/* Très petits écrans (moins de 360 px) : les deux boutons des blocs bleus repassent l'un sous l'autre */
+@media (max-width:359px){.cta-actions .btns{flex-wrap:wrap}.cta-actions .btns .btn{flex:1 1 100%}}
