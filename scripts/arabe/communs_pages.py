@@ -346,3 +346,44 @@ ESSENTIEL_PEC = ("<li><strong>Est-ce pris en charge ?</strong> En grande partie,
      "الباقي على عاتقك.</li>")
 GUIDE.update({"Comment fonctionne la prise en charge (CNSS, AMO, CNOPS, mutuelles, assurances) ?":
               "كيف يتم التكفّل (الضمان الاجتماعي، والتأمين الإجباري، والتعاضديات، والتأمينات)؟"})
+
+# Pages rubriques de cancers (Accueil › Cancers › …) : fil d'Ariane, cartes de localisation, pages liées
+CANCERS = "السرطانات"
+GABARIT.update({
+    "Cancers": CANCERS,
+    "Pour aller plus loin": "لمزيد من المعلومات",
+    "Tous les cancers": "جميع السرطانات",
+    "Second avis cancer": "الرأي الطبي الثاني",
+    "Prendre rendez-vous": "حجز موعد",
+    "Oligométastases": "النقائل القليلة",
+    "Cancers ORL": "سرطانات الأنف والأذن والحنجرة",
+    "Cancers urologiques": "سرطانات المسالك البولية",
+    "Cancers digestifs": "السرطانات الهضمية",
+    "Cancer de la vessie": "سرطان المثانة",
+    "Cancer du rein": "سرطان الكلية",
+    "Cancer du testicule": "سرطان الخصية",
+    "Cancer de l'endomètre": "سرطان بطانة الرحم",
+    "Cancer de l'ovaire": "سرطان المبيض",
+    "Cancer du côlon": "سرطان القولون",
+    "Cancer du rectum": "سرطان المستقيم",
+    "Curiethérapie gynécologique": "العلاج الإشعاعي الموضعي النسائي",
+    "Vous venez de l'étranger ?": "هل تأتي من الخارج؟",
+})
+ETIQUETTES.update({"Service": "خدمة", "Contact": "اتصال", "Catégorie": "فئة"})
+
+
+def fil_hub(nom_fr, nom_ar):
+    """Fil d'Ariane visible des pages rubriques (Accueil › Cancers › …), lien d'accueil ramené à « / »."""
+    return (f'<nav class="breadcrumb"><a href="index#hero">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › '
+            f"{nom_fr}</nav>",
+            f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › '
+            f"{nom_ar}</nav>")
+GABARIT.update({
+    "Choisissez votre localisation": "اختر الموضع الذي يخصّك",
+    "Les signes qui doivent faire consulter": "العلامات التي تستوجب الاستشارة",
+    "Tumeurs cérébrales": "أورام الدماغ",
+    "Curiethérapie de la prostate": "العلاج الإشعاعي الموضعي للبروستاتا",
+})
+# lien « En savoir plus sur son parcours → » (pages rubriques)
+FRAGMENTS_GUIDE += [('<a href="a-propos-casablanca">En savoir plus sur son parcours →</a>',
+                     '<a href="a-propos-casablanca">اقرأ المزيد عن مسارها ←</a>')]

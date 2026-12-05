@@ -57,6 +57,10 @@ PAGES_AR = [
     "cancer-prostate-casablanca",
     "cancer-poumon-casablanca",
     "cancer-col-uterus-casablanca",
+    "cancers-gynecologiques-casablanca",
+    "cancers-orl-casablanca",
+    "cancers-urologiques-casablanca",
+    "cancer-colon-casablanca",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
