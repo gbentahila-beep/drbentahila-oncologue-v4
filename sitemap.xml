@@ -5,7 +5,7 @@
   <!--
     Dr Rita Bentahila — Oncologue Radiothérapeute Casablanca
    Mis à jour : 2026-12-05
-   FR pages: 105 | AR pages: 30 | Total URLs: 135
+   FR pages: 105 | AR pages: 34 | Total URLs: 139
   -->
 
   <!-- ===== Homepage ===== -->
@@ -215,6 +215,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
   </url>
   <url>
@@ -268,6 +269,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/radiotherapie-apres-chirurgie-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca"/>
   </url>
   <url>
@@ -339,6 +341,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/radiotherapie-palliative-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca"/>
   </url>
   <url>
@@ -347,6 +350,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/radiotherapie-vs-chimiotherapie-casablanca"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca"/>
   </url>
   <url>
@@ -1166,5 +1170,41 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/dose-radiotherapie-gray-seances"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/radiotherapie-apres-chirurgie-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/radiotherapie-apres-chirurgie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-apres-chirurgie-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/radiotherapie-palliative-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/radiotherapie-palliative-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/radiotherapie-vs-chimiotherapie-casablanca</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/radiotherapie-vs-chimiotherapie-casablanca"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/radiotherapie-vs-chimiotherapie-casablanca"/>
+  </url>
+  <url>
+    <loc>https://drbentahila-oncologue.ma/ar/chimiotherapie-adjuvante-neoadjuvante-palliative</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drbentahila-oncologue.ma/ar/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative"/>
   </url>
 </urlset>

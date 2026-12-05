@@ -49,6 +49,10 @@ PAGES_AR = [
     "travailler-pendant-radiotherapie-casablanca",
     "apres-radiotherapie-casablanca",
     "dose-radiotherapie-gray-seances",
+    "radiotherapie-apres-chirurgie-casablanca",
+    "radiotherapie-palliative-casablanca",
+    "radiotherapie-vs-chimiotherapie-casablanca",
+    "chimiotherapie-adjuvante-neoadjuvante-palliative",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"

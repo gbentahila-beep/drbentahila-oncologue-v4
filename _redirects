@@ -99,6 +99,14 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar/apres-radiotherapie-casablanca.html            /ar/apres-radiotherapie-casablanca                 301!
 /ar/dose-radiotherapie-gray-seances                /ar/dose-radiotherapie-gray-seances.html           200
 /ar/dose-radiotherapie-gray-seances.html           /ar/dose-radiotherapie-gray-seances                301!
+/ar/radiotherapie-apres-chirurgie-casablanca       /ar/radiotherapie-apres-chirurgie-casablanca.html  200
+/ar/radiotherapie-apres-chirurgie-casablanca.html  /ar/radiotherapie-apres-chirurgie-casablanca       301!
+/ar/radiotherapie-palliative-casablanca            /ar/radiotherapie-palliative-casablanca.html       200
+/ar/radiotherapie-palliative-casablanca.html       /ar/radiotherapie-palliative-casablanca            301!
+/ar/radiotherapie-vs-chimiotherapie-casablanca     /ar/radiotherapie-vs-chimiotherapie-casablanca.html 200
+/ar/radiotherapie-vs-chimiotherapie-casablanca.html /ar/radiotherapie-vs-chimiotherapie-casablanca     301!
+/ar/chimiotherapie-adjuvante-neoadjuvante-palliative /ar/chimiotherapie-adjuvante-neoadjuvante-palliative.html 200
+/ar/chimiotherapie-adjuvante-neoadjuvante-palliative.html /ar/chimiotherapie-adjuvante-neoadjuvante-palliative 301!
 /ar/radiotherapie-ou-se-faire-traiter-casablanca   /ar/radiotherapie-ou-se-faire-traiter-casablanca.html 200
 /ar/radiotherapie-ou-se-faire-traiter-casablanca.html /ar/radiotherapie-ou-se-faire-traiter-casablanca   301!
 /ar                                                /ar/                                             301!
@@ -265,8 +273,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art08.html                            /depistage-cancer-sein-casablanca                301
 /ar-article-art09                                 /depistage-cancer-sein-casablanca                301!
 /ar-article-art09.html                            /depistage-cancer-sein-casablanca                301
-/ar-article-art10                                 /radiotherapie-apres-chirurgie-casablanca        301!
-/ar-article-art10.html                            /radiotherapie-apres-chirurgie-casablanca        301
+/ar-article-art10                                 /ar/radiotherapie-apres-chirurgie-casablanca     301!
+/ar-article-art10.html                            /ar/radiotherapie-apres-chirurgie-casablanca     301
 /ar-article-art11                                 /ar/radiotherapie-deroulement-seance-casablanca  301!
 /ar-article-art11.html                            /ar/radiotherapie-deroulement-seance-casablanca  301
 /ar-article-art12                                 /ar/effets-secondaires-radiotherapie-casablanca  301!
@@ -275,8 +283,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-article-art13.html                            /ar/radiotherapie-stereotaxique-sbrt-casablanca  301
 /ar-article-art14                                 /cancer-prostate-symptomes-casablanca            301!
 /ar-article-art14.html                            /cancer-prostate-symptomes-casablanca            301
-/ar-article-art15                                 /radiotherapie-vs-chimiotherapie-casablanca      301!
-/ar-article-art15.html                            /radiotherapie-vs-chimiotherapie-casablanca      301
+/ar-article-art15                                 /ar/radiotherapie-vs-chimiotherapie-casablanca   301!
+/ar-article-art15.html                            /ar/radiotherapie-vs-chimiotherapie-casablanca   301
 /ar-article-art16                                 /quand-consulter-oncologue-casablanca            301!
 /ar-article-art16.html                            /quand-consulter-oncologue-casablanca            301
 /ar-article-art17                                 /ar/radiotherapie-ou-se-faire-traiter-casablanca 301!

@@ -238,3 +238,39 @@ FRAGMENTS_GUIDE += SOURCES_RADIO + [
     ("<li><strong>Institut National du Cancer (INCa)</strong> — Cancer et travail.</li>",
      "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: السرطان والعمل.</li>"),
 ]
+
+# Session 12 : radiothérapie après chirurgie, palliative, radio ou chimio, types de chimiothérapie
+GABARIT.update({
+    "Radiothérapie après chirurgie": "العلاج بالأشعة بعد الجراحة",
+    "Radiothérapie vs chimiothérapie": "العلاج بالأشعة أم العلاج الكيميائي",
+    "Radiothérapie ou chimiothérapie": "العلاج بالأشعة أم العلاج الكيميائي",
+    "Radiothérapie palliative": "العلاج بالأشعة التلطيفي",
+    "Les types de chimiothérapie": "أنواع العلاج الكيميائي",
+    "Prix de la chimiothérapie au Maroc": "تكلفة العلاج الكيميائي بالمغرب",
+    "Effets secondaires de la chimiothérapie": "الآثار الجانبية للعلاج الكيميائي",
+    "Chimiothérapie — guide général": "العلاج الكيميائي: الدليل العام",
+    "Travailler pendant une chimiothérapie": "العمل خلال العلاج الكيميائي",
+    "Coût de la chimiothérapie": "تكلفة العلاج الكيميائي",
+    "Métastases": "النقائل",
+    "Un traitement vous a été proposé ?": "هل اقتُرح عليك علاج؟",
+    "Une chimiothérapie vous a été proposée ?": "هل اقتُرح عليك علاج كيميائي؟",
+})
+ETIQUETTES.update({"Situation": "الحالة"})
+FRAGMENTS_GUIDE += [
+    ("<li><strong>ESMO</strong> — Clinical practice guidelines (traitements adjuvants).</li>",
+     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO)</strong>: إرشادات الممارسة السريرية (العلاجات المساعدة).</li>"),
+    ("<li><strong>SFRO</strong> — Société Française de Radiothérapie Oncologique.</li>",
+     "<li><strong>الجمعية الفرنسية للعلاج بالأشعة في الأورام (SFRO)</strong>.</li>"),
+    ("<li><strong>Institut National du Cancer (INCa)</strong> — Comprendre la radiothérapie ; Comprendre la "
+     "chimiothérapie.</li>",
+     "<li><strong>المعهد الوطني للسرطان بفرنسا (INCa)</strong>: فهم العلاج بالأشعة؛ فهم العلاج الكيميائي.</li>"),
+    ("<li><strong>ESMO</strong> — Guides pour les patients.</li>",
+     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO)</strong>: أدلة للمرضى.</li>"),
+    ("<li><strong>American Cancer Society</strong> — Radiation therapy and chemotherapy: what to expect.</li>",
+     "<li><strong>الجمعية الأمريكية للسرطان (<bdi>American Cancer Society</bdi>)</strong>: العلاج بالأشعة والعلاج "
+     "الكيميائي، ماذا تتوقع.</li>"),
+    ('data-label="Situation"', 'data-label="الحالة"'),
+    ('data-label="En général"', 'data-label="عمومًا"'),
+]
+GUIDE.update({"Situation": "الحالة", "En général": "عمومًا", "Sources": "المراجع"})
+GABARIT.update({"Voir les adresses des hôpitaux": "عناوين المستشفيات"})
