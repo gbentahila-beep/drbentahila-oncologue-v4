@@ -41,7 +41,7 @@ T = ETAPES_ETRANGER_T + [
      "<p class=\"pg-lead\">يأتي إلى الدار البيضاء مرضى يعيشون في الخارج، من مغاربة العالم المقيمين في أوروبا أو كندا، أو من "
      "مرضى قادمين من مختلف أنحاء إفريقيا، لعلاج سرطان <strong>المستقيم</strong> أو <strong>المريء</strong> أو "
      "<strong>المعدة</strong> أو <strong>القولون</strong> أو <strong>الكبد</strong>. وحسب الحالة، يتعلق الأمر بالعلاج "
-     "بالأشعة، الذي غالبًا ما يُقرن بالعلاج الكيميائي، أو بعلاج دوائي وحده. تجري الاستشارة بالدار البيضاء: احضر ملفك الطبي "
+     "بالأشعة، الذي غالبًا ما يُقرن بالعلاج الكيميائي، أو بعلاج دوائي وحده. تجري الاستشارة بالدار البيضاء: أحضِر ملفك الطبي "
      "كاملًا. وحسب وضعك، راجع أيضًا دليل <a href=\"marocains-du-monde-cancer-casablanca\">مغاربة العالم</a> أو دليل <a "
      "href=\"patients-africains-cancer-maroc\">المرضى القادمين من إفريقيا</a>.</p>"),
     ('alt="Traitement des cancers digestifs à Casablanca par le Dr Rita Bentahila, pour les patients venant de '

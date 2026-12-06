@@ -678,3 +678,16 @@ ETRANGER_D = {
     "Oui, le plus souvent, avec un compte rendu pour votre médecin.": "نعم، في أغلب الأحيان، مع تقرير لطبيبك.",
     "Avis et examens complémentaires": "الرأي والفحوصات التكميلية",
 }
+
+# Version au féminin (pages destinées aux patientes : sein, cancers gynécologiques)
+_FEM = (("احجز موعدًا", "احجزي موعدًا"), ("اجمع ملفك", "اجمعي ملفك"), ("كم من الوقت تبقى", "كم من الوقت تبقين"))
+
+
+def _feminin(t):
+    for a, b in _FEM:
+        t = t.replace(a, b)
+    return t
+
+
+ETAPES_ETRANGER_T_F = [(fr, _feminin(ar)) for fr, ar in ETAPES_ETRANGER_T]
+ETRANGER_D_F = {fr: _feminin(ar) for fr, ar in ETRANGER_D.items()}

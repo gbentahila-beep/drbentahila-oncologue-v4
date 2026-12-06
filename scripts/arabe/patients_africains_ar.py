@@ -36,7 +36,7 @@ T = [
      "remis pour votre médecin. Vous êtes Marocain et vivez en Europe ou au Canada ? Voir le guide <a "
      "href=\"marocains-du-monde-cancer-casablanca\">Marocains du monde (MRE)</a>.</p>",
      "<p class=\"pg-lead\">كل سنة، يأتي مرضى من السنغال وكوت ديفوار والكاميرون ومالي والغابون وموريتانيا وبلدان إفريقية "
-     "أخرى إلى الدار البيضاء لعلاج السرطان. تجري الاستشارة الأولى <strong>بالدار البيضاء</strong>: احضر ملفك الطبي كاملًا. "
+     "أخرى إلى الدار البيضاء لعلاج السرطان. تجري الاستشارة الأولى <strong>بالدار البيضاء</strong>: أحضِر ملفك الطبي كاملًا. "
      "وعند العودة، يُسلَّم تقرير مفصّل لطبيبك. هل أنت مغربي وتعيش في أوروبا أو كندا؟ راجع دليل <a "
      "href=\"marocains-du-monde-cancer-casablanca\">مغاربة العالم</a>.</p>"),
     ('alt="Se faire soigner du cancer au Maroc à Casablanca — Dr Rita Bentahila accompagne les patients d\'Afrique '

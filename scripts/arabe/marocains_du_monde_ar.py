@@ -46,7 +46,7 @@ T = [
     li("La consultation a lieu à Casablanca", " : aucun avis n'est donné à distance, ni par téléphone ni par WhatsApp.",
        "تجري الاستشارة بالدار البيضاء", ": لا يُقدَّم أي رأي طبي عن بُعد، لا بالهاتف ولا عبر واتساب."),
     li("Apportez tout votre dossier", " : les comptes rendus rédigés en français ou en anglais sont lus directement.",
-       "احضر ملفك كاملًا", ": التقارير المحرَّرة بالفرنسية أو الإنجليزية تُقرأ مباشرة."),
+       "أحضِر ملفك كاملًا", ": التقارير المحرَّرة بالفرنسية أو الإنجليزية تُقرأ مباشرة."),
     li("Une radiothérapie ne s'interrompt pas", " : prévoyez toute sa durée sur place.",
        "العلاج بالأشعة لا ينقطع", ": خطّط للبقاء طوال مدته."),
     li("Au retour", ", un compte rendu détaillé est remis pour le médecin qui vous suit dans votre pays.",
@@ -72,7 +72,7 @@ T = [
        "dernières prises de sang et la liste de vos médicaments. Les documents en français ou en anglais sont lus "
        "directement ; pour une autre langue, apportez si possible une traduction.",
        "الملف", ": تقارير الخزعة والعملية الجراحية والتصوير، والصور نفسها (قرص مدمج أو مفتاح USB)، وآخر تحاليل الدم، "
-       "وقائمة أدويتك. الوثائق المحرَّرة بالفرنسية أو الإنجليزية تُقرأ مباشرة؛ وبالنسبة للغات الأخرى، احضر ترجمة إن "
+       "وقائمة أدويتك. الوثائق المحرَّرة بالفرنسية أو الإنجليزية تُقرأ مباشرة؛ وبالنسبة للغات الأخرى، أحضِر ترجمة إن "
        "أمكن."),
     li("Les examens manquants", " peuvent être faits à Casablanca, pendant votre séjour.",
        "الفحوصات الناقصة", " يمكن إجراؤها بالدار البيضاء، خلال إقامتك."),

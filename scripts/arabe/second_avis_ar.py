@@ -71,7 +71,7 @@ T = ATTRIBUTS[:1] + [
      "Roussy, à l'Institut Curie et dans les hôpitaux de Sorbonne Université, puis exercice à l'Institut Bergonié "
      "(Bordeaux). Elle connaît donc de l'intérieur les recommandations suivies en France et en Europe. <a "
      "href=\"a-propos-casablanca\">Voir son parcours</a>.</p>",
-     "<p>وتستند إلى تكوين في كبرى المراكز الأوروبية لطب الأورام: الإقامة في معهد غوستاف روسي، ومعهد كوري، ومستشفيات "
+     "<p>وتستند إلى تكوين في كبريات المراكز الأوروبية لطب الأورام: الإقامة في معهد غوستاف روسي، ومعهد كوري، ومستشفيات "
      "جامعة السوربون، ثم الممارسة في معهد بيرغونيي (بوردو). لذلك فهي تعرف من الداخل التوصيات المتبعة في فرنسا "
      "وأوروبا. <a href=\"a-propos-casablanca\">اطّلع على مسارها</a>.</p>"),
     ('<aside aria-label="Profil du médecin" class="oncologue-card">', '<aside aria-label="بطاقة الطبيبة" class="oncologue-card">'),

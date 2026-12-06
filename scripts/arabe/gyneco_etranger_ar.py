@@ -7,7 +7,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from communs_pages import (ETAPES_ETRANGER_T, ETIQUETTES, ETRANGER_D, FRAGMENTS_GUIDE, GABARIT, GUIDE,  # noqa: E402
+from communs_pages import (ETAPES_ETRANGER_T_F, ETIQUETTES, ETRANGER_D_F, FRAGMENTS_GUIDE, GABARIT, GUIDE,  # noqa: E402
                            PATIENTS_INTERNATIONAUX, maladie, redige)
 from moteur import mois, page  # noqa: E402
 
@@ -23,7 +23,7 @@ def q(fr, ar):
     return (f"<summary><span class=q>{fr}</span></summary>", f"<summary>{ar}</summary>")
 
 
-T = ETAPES_ETRANGER_T + [
+T = ETAPES_ETRANGER_T_F + [
     redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="patients-internationaux">Patients internationaux</a> › '
      "Cancers gynécologiques</nav>",
@@ -42,7 +42,7 @@ T = ETAPES_ETRANGER_T + [
      "من مريضات قادمات من مختلف أنحاء إفريقيا، لعلاج سرطان <strong>عنق الرحم</strong> أو <strong>بطانة الرحم</strong> أو "
      "<strong>المبيض</strong> أو <strong>الفرج</strong> أو <strong>المهبل</strong>. وحسب الحالة، يتعلق الأمر بالعلاج "
      "بالأشعة، الذي غالبًا ما يُقرن بالعلاج الكيميائي، أو <strong>بالعلاج الإشعاعي الموضعي</strong>، أو بعلاج دوائي. تجري "
-     "الاستشارة بالدار البيضاء: احضري ملفك الطبي كاملًا. وحسب وضعك، راجعي أيضًا دليل <a "
+     "الاستشارة بالدار البيضاء: أحضري ملفك الطبي كاملًا. وحسب وضعك، راجعي أيضًا دليل <a "
      "href=\"marocains-du-monde-cancer-casablanca\">مغاربة العالم</a> أو دليل <a "
      "href=\"patients-africains-cancer-maroc\">المرضى القادمين من إفريقيا</a>.</p>"),
     ('alt="Traitement des cancers gynécologiques à Casablanca par le Dr Rita Bentahila, pour les patientes venant de '
@@ -116,6 +116,6 @@ D.update({
 
 if __name__ == "__main__":
     page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", PATIENTS_INTERNATIONAUX, NOM],
-         optionnels={**GABARIT, **ETIQUETTES, **GUIDE, **ETRANGER_D}, fragments_opt=FRAGMENTS_GUIDE,
+         optionnels={**GABARIT, **ETIQUETTES, **GUIDE, **ETRANGER_D_F}, fragments_opt=FRAGMENTS_GUIDE,
          noeuds={"MedicalCondition": maladie(NOM, ["سرطانات الجهاز التناسلي الأنثوي"],
                                               associatedAnatomy=["عنق الرحم", "بطانة الرحم", "المبيض", "الفرج", "المهبل"])})

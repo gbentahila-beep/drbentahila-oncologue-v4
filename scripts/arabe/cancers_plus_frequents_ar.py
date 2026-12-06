@@ -46,7 +46,7 @@ T = [
      "nouveaux cas de cancer et 26 459 décès sont survenus dans l'année. Voici ce que disent ces chiffres, et ce qu'ils "
      "changent pour vous.</p>",
      '<p class="pg-lead"><strong>في المغرب، سرطان الثدي هو الأكثر شيوعًا وسرطان الرئة هو الأكثر فتكًا.</strong> فحسب '
-     "تقديرات 2024 للوكالة الدولية لأبحاث السرطان (CIRC، التابعة لمنظمة الصحة العالمية)، سُجّلت خلال السنة 47 944 حالة "
+     "تقديرات 2024 للوكالة الدولية لأبحاث السرطان (IARC، التابعة لمنظمة الصحة العالمية)، سُجّلت خلال السنة 47 944 حالة "
      "جديدة من السرطان و26 459 وفاة. إليك ما تقوله هذه الأرقام، وما تغيّره بالنسبة لك.</p>"),
     ('alt="Graphique : les 5 cancers les plus fréquents au Maroc en 2024 (sein, poumon, côlon-rectum, prostate, '
      'thyroïde), source CIRC GLOBOCAN 2024"',
@@ -69,7 +69,7 @@ T = [
      'data-label="السرطان"><a href="cancer-colon-casablanca">القولون</a> و<a href="cancer-rectum-casablanca">المستقيم</a>'),
     *[(f'data-label="Cancer"><a href="{h}">{fr}</a>', f'data-label="السرطان"><a href="{h}">{ar}</a>')
       for h, fr, ar in LIENS],
-    ("<dfn>CIRC</dfn>", "<dfn><bdi>CIRC</bdi></dfn>"),
+    ("<dfn>CIRC</dfn>", "<dfn><bdi>IARC</bdi></dfn>"),
     ("<dfn>GLOBOCAN</dfn>", "<dfn><bdi>GLOBOCAN</bdi></dfn>"),
     *[(f'data-label="{fr}"', f'data-label="{ar}"') for fr, ar in LIBELLES.items()],
     (f"<p><small>{SRC} Les pourcentages se rapportent aux 47 944 nouveaux cas de l'année.</small></p>",
@@ -126,7 +126,7 @@ T = [
     ("<li><strong>Un classement ne dit rien de votre situation.</strong> Le pronostic dépend du type de cancer, de son "
      "stade et du traitement. Seul votre médecin peut l'évaluer.</li>",
      "<li><strong>الترتيب لا يقول شيئًا عن حالتك.</strong> فالتوقعات تتوقف على نوع السرطان، ومرحلته، والعلاج. ولا يمكن "
-     "تقييمها إلا لطبيبك.</li>"),
+     "أن يقيّمها إلا طبيبك.</li>"),
     ("<li><strong>Plus de 113 000 personnes</strong> (113 159) vivent au Maroc avec un cancer diagnostiqué dans les cinq "
      "dernières années.</li>",
      "<li><strong>أكثر من 113 000 شخص</strong> (113 159) يعيشون في المغرب مع سرطان شُخّص خلال السنوات الخمس الأخيرة.</li>"),

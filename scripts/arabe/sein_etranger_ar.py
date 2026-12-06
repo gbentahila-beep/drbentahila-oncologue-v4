@@ -7,7 +7,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from communs_pages import (ETAPES_ETRANGER_T, ETIQUETTES, ETRANGER_D, FRAGMENTS_GUIDE, GABARIT, GUIDE,  # noqa: E402
+from communs_pages import (ETAPES_ETRANGER_T_F, ETIQUETTES, ETRANGER_D_F, FRAGMENTS_GUIDE, GABARIT, GUIDE,  # noqa: E402
                            PATIENTS_INTERNATIONAUX, maladie, redige)
 from moteur import mois, page  # noqa: E402
 
@@ -23,7 +23,7 @@ def q(fr, ar):
     return (f"<summary><span class=q>{fr}</span></summary>", f"<summary>{ar}</summary>")
 
 
-T = ETAPES_ETRANGER_T + [
+T = ETAPES_ETRANGER_T_F + [
     redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="patients-internationaux">Patients internationaux</a> › '
      "Cancer du sein</nav>",
@@ -40,7 +40,7 @@ T = ETAPES_ETRANGER_T + [
      "href=\"patients-africains-cancer-maroc\">patients d'Afrique</a>.</p>",
      "<p class=\"pg-lead\">تأتي إلى الدار البيضاء مريضات يعشن في الخارج، من مغربيات العالم المقيمات في أوروبا أو كندا، أو "
      "من مريضات قادمات من السنغال وكوت ديفوار والكاميرون وبلدان إفريقية أخرى، من أجل <strong>العلاج بالأشعة</strong> أو "
-     "<strong>العلاجات الدوائية</strong> لسرطان الثدي. تجري الاستشارة بالدار البيضاء: احضري ملفك الطبي كاملًا. أما العلاج "
+     "<strong>العلاجات الدوائية</strong> لسرطان الثدي. تجري الاستشارة بالدار البيضاء: أحضري ملفك الطبي كاملًا. أما العلاج "
      "الهرموني، الذي يُتناول غالبًا لعدة سنوات، فيتواصل بعد ذلك في بلدك. وحسب وضعك، راجعي أيضًا دليل <a "
      "href=\"marocains-du-monde-cancer-casablanca\">مغاربة العالم</a> أو دليل <a "
      "href=\"patients-africains-cancer-maroc\">المرضى القادمين من إفريقيا</a>.</p>"),
@@ -77,7 +77,7 @@ D = {
     "Plusieurs mois : parfois une partie des cures peut se faire dans votre pays":
         "عدة أشهر: أحيانًا يمكن إجراء جزء من الدورات في بلدك",
     "Venir accompagnée est conseillé. Pendant la radiothérapie, les séances ont lieu en semaine : le week-end reste libre.":
-        "يُنصح بالقدوم برفقة أحد. وخلال العلاج بالأشعة، تُجرى الحصص أيام الأسبوع: وتبقى عطلة نهاية الأسبوع حرة.",
+        "يُنصح بالقدوم برفقة أحد. وخلال العلاج بالأشعة، تُجرى الجلسات من الاثنين إلى الجمعة، وتبقى عطلة نهاية الأسبوع حرة.",
     "Au retour, vous recevez un compte rendu détaillé. L'hormonothérapie, quand elle est prescrite, se poursuit avec votre "
     "médecin, et les contrôles (examen, mammographie) se font dans votre pays.":
         "عند العودة، تتسلّمين تقريرًا مفصّلًا. ويتواصل العلاج الهرموني، حين يكون موصوفًا، مع طبيبك، وتُجرى فحوصات المراقبة "
@@ -98,5 +98,5 @@ D = {
 
 if __name__ == "__main__":
     page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", PATIENTS_INTERNATIONAUX, NOM],
-         optionnels={**GABARIT, **ETIQUETTES, **GUIDE, **ETRANGER_D}, fragments_opt=FRAGMENTS_GUIDE,
+         optionnels={**GABARIT, **ETIQUETTES, **GUIDE, **ETRANGER_D_F}, fragments_opt=FRAGMENTS_GUIDE,
          noeuds={"MedicalCondition": maladie(NOM, ["السرطانة الغدية للثدي"], anatomie="الثدي")})

@@ -32,7 +32,7 @@ T = [
      "possible, un arrêt de travail peut être prescrit.</p>",
      '<p class="pg-lead"><strong>نعم، في أغلب الحالات يمكن مواصلة العمل خلال العلاج بالأشعة.</strong> فالجلسات قصيرة '
      "وغير مؤلمة ولا تتطلب المبيت في المستشفى. أما التعب، الذي يزداد في نهاية العلاج، والتنقلات اليومية، فيستدعيان في "
-     "الغالب بعض التعديلات. وإذا تعذّر ذلك، يمكن وصف عطلة مرضية.</p>"),
+     "الغالب بعض التعديلات. وإذا تعذّر ذلك، يمكن وصف رخصة مرضية.</p>"),
     ('alt="Travailler pendant la radiothérapie"', f'alt="{NOM}"'),
     ('data-label="Facteur"', 'data-label="العامل"'),
     (f'data-label="{CC}"', 'data-label="ما الذي يغيّره"'),
@@ -48,7 +48,7 @@ T = [
      "est possible pour votre travail selon la zone traitée et le traitement associé, et établit les certificats "
      "nécessaires.</p>",
      "<p><strong>الدكتورة غيثة بنتهيلة</strong> طبيبة اختصاصية في الأورام والعلاج بالأشعة بالدار البيضاء. تساعدك على "
-     "تقييم ما هو ممكن بالنسبة لعملك حسب المنطقة المعالَجة والعلاج المصاحب، وتحرّر الشواهد الطبية اللازمة.</p>"),
+     "تقييم ما هو ممكن بالنسبة لعملك حسب المنطقة المعالَجة والعلاج المصاحب، وتحرّر الشهادات الطبية اللازمة.</p>"),
     # questions fréquentes
     ("<summary><span class=q><span class=nw>Peut-on</span> travailler pendant une radiothérapie ?</span></summary>",
      "<summary>هل يمكن العمل خلال العلاج بالأشعة؟</summary>"),
@@ -57,7 +57,7 @@ T = [
     ("<summary><span class=q><span class=nw>Suis-je</span> radioactif au travail ?</span></summary>",
      "<summary>هل أكون مشعًّا في العمل؟</summary>"),
     ("<summary><span class=q><span class=nw>Faut-il</span> un arrêt de travail ?</span></summary>",
-     "<summary>هل تلزم عطلة مرضية؟</summary>"),
+     "<summary>هل تلزم رخصة مرضية؟</summary>"),
     ("<summary><span class=q><span class=nw>Dois-je</span> informer mon employeur ?</span></summary>",
      "<summary>هل يجب أن أُخبر مشغّلي؟</summary>"),
 ]
@@ -75,12 +75,12 @@ D = {
         "الثدي أو البروستاتا: يتلاءم في الغالب مع العمل. الرأس والعنق أو البطن أو الدماغ: تعب أو انزعاج أكثر، وتلزم "
         "تعديلات في الغالب",
     "Une chimiothérapie associée": "علاج كيميائي مصاحب",
-    "Le traitement est plus fatigant ; un arrêt est souvent utile": "العلاج أكثر إرهاقًا؛ وتكون العطلة مفيدة في الغالب",
+    "Le traitement est plus fatigant ; un arrêt est souvent utile": "العلاج أكثر إرهاقًا؛ وتكون الرخصة المرضية مفيدة في الغالب",
     "Le type de travail": "نوع العمل",
     "Un poste de bureau est souvent compatible ; un travail physique lourd l'est rarement":
         "العمل المكتبي يتلاءم في الغالب؛ أما العمل البدني الشاق فنادرًا ما يتلاءم",
     "Les trajets": "التنقلات",
-    "Des séances chaque jour de la semaine : la distance compte": "جلسات كل يوم من أيام الأسبوع: المسافة مهمة",
+    "Des séances chaque jour de la semaine : la distance compte": "جلسات من الاثنين إلى الجمعة: المسافة مهمة",
     "Votre état général": "حالتك العامة",
     "Âge, autres maladies, fatigue": "السن، والأمراض الأخرى، والتعب",
     "demander un horaire de séance compatible avec votre travail, souvent tôt le matin ou en fin de journée ;":
@@ -93,7 +93,7 @@ D = {
         "فترات استراحة، وماء في متناول اليد، وسهولة الوصول إلى المراحيض حسب المنطقة المعالَجة.",
     "Vous n'êtes pas obligé de détailler votre maladie à votre employeur. Votre médecin peut établir un certificat ou un "
     "arrêt de travail si nécessaire.":
-        "لست ملزمًا بتفصيل مرضك لمشغّلك. ويمكن لطبيبك تحرير شهادة طبية أو عطلة مرضية عند الحاجة.",
+        "لست ملزمًا بتفصيل مرضك لمشغّلك. ويمكن لطبيبك تحرير شهادة طبية أو رخصة مرضية عند الحاجة.",
     "Écoutez votre fatigue : elle augmente souvent dans les dernières semaines.":
         "أنصت لتعبك: فهو يزداد غالبًا في الأسابيع الأخيرة.",
     "Mangez suffisamment et buvez régulièrement.": "كُل بما يكفي واشرب بانتظام.",
@@ -104,7 +104,7 @@ D = {
     "traitement.":
         "نعم، في أغلب الحالات، خاصة في العمل المكتبي. وتكون بعض التعديلات مفيدة في الغالب في نهاية العلاج.",
     "Une séance dure en général 15 à 30 minutes, chaque jour de la semaine. Le temps de trajet compte aussi.":
-        "تدوم الجلسة عادة من 15 إلى 30 دقيقة، كل يوم من أيام الأسبوع. ووقت التنقل مهم أيضًا.",
+        "تدوم الجلسة عادة من 15 إلى 30 دقيقة، من الاثنين إلى الجمعة. ووقت التنقل مهم أيضًا.",
     "Non. Après une radiothérapie externe, vous pouvez côtoyer vos collègues et vos proches sans précaution.":
         "لا. بعد العلاج بالأشعة الخارجية، يمكنك مخالطة زملائك وأقاربك دون أي احتياط.",
     "Pas toujours. Il est surtout utile en cas de chimiothérapie associée, de travail physique ou de fatigue importante. "
@@ -112,7 +112,7 @@ D = {
         "ليس دائمًا. فهي مفيدة خاصة في حالة علاج كيميائي مصاحب، أو عمل بدني، أو تعب شديد. تحدّث عن ذلك مع طبيبك.",
     "Vous n'êtes pas obligé de détailler votre maladie. Un certificat médical suffit pour demander un aménagement ou un "
     "arrêt.":
-        "لست ملزمًا بتفصيل مرضك. وتكفي شهادة طبية لطلب تعديل أو عطلة.",
+        "لست ملزمًا بتفصيل مرضك. وتكفي شهادة طبية لطلب تعديل أو رخصة مرضية.",
 }
 
 

@@ -70,7 +70,7 @@ T = [
      "2016).</span></li>"),
     ("<li><b>2018 – 2023 · Internat en oncologie-radiothérapie, Sorbonne Université</b><span>Une formation dans les grands "
      "centres de référence :",
-     "<li><b>2018 – 2023 · الإقامة في الأورام والعلاج بالأشعة، جامعة السوربون</b><span>تكوين في كبرى المراكز "
+     "<li><b>2018 – 2023 · الإقامة في الأورام والعلاج بالأشعة، جامعة السوربون</b><span>تكوين في كبريات المراكز "
      "المرجعية:"),
     ("<li><strong>Institut Gustave Roussy</strong> (Villejuif) :<ul class=\"frise-l2\"><li>oncologie médicale</li><li>imagerie "
      "médicale</li><li>curiethérapie gynécologique et urologique</li><li>radiothérapie</li></ul></li>",
