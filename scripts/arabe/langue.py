@@ -444,10 +444,12 @@ def redirections():
     # 2. accueil arabe
     if "index" in PAGES_AR:
         r = re.sub(r"^/ar +/ +301!\n/ar/ +/ +301!\n/ar/index\.html +/ +301!\n",
-                   "/ar                                                /ar/                                             301!\n"
                    "/ar/                                               /ar/index.html                                   200\n"
                    "/ar/index.html                                     /ar/                                             301!\n",
                    r, flags=re.M)
+    # Netlify ignore la barre finale pour comparer les règles : « /ar → /ar/ » s'appliquerait aussi à /ar/
+    # et bouclerait à l'infini. /ar est servi par la règle /ar/ ci-dessous ; le canonical reste /ar/.
+    r = re.sub(r"^/ar +/ar/ +301!\n", "", r, flags=re.M)
     # 3. anciennes adresses arabes (/ar-…) : vers la page arabe dès qu'elle existe
     def cible(m):
         src, dst, code = m.group(1), m.group(2), m.group(3)
