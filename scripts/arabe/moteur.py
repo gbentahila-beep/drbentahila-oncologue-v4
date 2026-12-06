@@ -9,6 +9,7 @@ Si un texte français a changé depuis la traduction, le script s'arrête en le 
 """
 import html
 import json
+from sujets_medicaux import traduire_sujet
 import re
 import sys
 
@@ -145,6 +146,8 @@ def entete(head, slug, titre, description, date, image_alt=None, noeuds=None):
                 n["name"] = titre
                 n["description"] = description
                 n["dateModified"] = date
+                if "about" in n:
+                    n["about"] = traduire_sujet(n["about"])
                 if "lastReviewed" in n:
                     n["lastReviewed"] = date
         if noeuds and n.get("@type") in noeuds:

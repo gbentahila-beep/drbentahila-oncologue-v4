@@ -456,6 +456,22 @@ def redirections():
             dst = "/ar/" if base == "index" else f"/ar/{base}"
         return src.ljust(49) + " " + dst.ljust(48) + " " + code
     r = re.sub(r"^(/ar-[^\s]+)\s+(/[^\s]*)\s+(301!?)$", cible, r, flags=re.M)
+    # 4. pages françaises : une seule URL, sans .html (la règle /*.html ne fonctionne pas sur Netlify)
+    debut, fin = "# Pages françaises : adresse sans .html servie, .html redirigée\n", "# Fin des pages françaises\n"
+    bloc = debut
+    for f in sorted(glob.glob("*.html")):
+        slug = f[:-5]
+        if slug in ("index", "404") or slug.startswith("google"):
+            continue
+        bloc += f"/{slug:<49} /{slug}.html{' ' * max(1, 42 - len(slug))}200\n"
+        bloc += f"/{slug + '.html':<49} /{slug}{' ' * max(1, 47 - len(slug))}301!\n"
+    bloc += fin
+    if debut in r:
+        r = r[:r.index(debut)] + bloc + r[r.index(fin) + len(fin):]
+    else:
+        k = r.index("# Règle globale : strip .html")
+        k = r.rindex("# ----", 0, k)
+        r = r[:k] + bloc + "\n" + r[k:]
     open("_redirects", "w", encoding="utf-8").write(r)
 
 
