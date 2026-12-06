@@ -122,6 +122,9 @@ PAGES_AR = [
     "cancers-gynecologiques-traitement-maroc-afrique",
     "cancers-digestifs-traitement-maroc-afrique",
     "marocains-du-monde-cancer-casablanca",
+    "mentions-legales",
+    "politique-confidentialite",
+    "politique-cookies",
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
