@@ -36,7 +36,7 @@ T = [
     ('alt="Symptômes du cancer du poumon"', f'alt="{NOM}"'),
     ('<p>Pour en savoir plus sur la toux : <a href="toux-persistante-cancer-casablanca">toux qui dure, quand s\'inquiéter ?'
      "</a></p>",
-     '<p>لمعرفة المزيد عن السعال: <a href="toux-persistante-cancer-casablanca">السعال الذي يدوم، متى يجب القلق؟</a></p>'),
+     '<p>لمعرفة المزيد عن السعال: <a href="toux-persistante-cancer-casablanca">السعال المستمر: متى يجب القلق؟</a></p>'),
     ("<li><strong>Les fumeurs et anciens fumeurs</strong> : le tabac est de loin la première cause. Le risque diminue "
      "après l'arrêt, mais reste plus élevé pendant des années.</li>",
      "<li><strong>المدخّنون والمدخّنون السابقون</strong>: التبغ هو السبب الأول بفارق كبير. ويتراجع الخطر بعد الإقلاع، "

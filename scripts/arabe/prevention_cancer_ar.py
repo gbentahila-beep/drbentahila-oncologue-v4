@@ -15,7 +15,7 @@ DATE = "2026-12-05"
 NOM = "الوقاية من السرطان"
 TITRE = f"{NOM}: عوامل الخطر، واللقاحات، والكشف | د. بنتهيلة"
 DESCRIPTION = (f"{NOM}: التبغ، والكحول، والوزن، والنشاط البدني، والتغذية، ولقاحا فيروس الورم الحليمي البشري والتهاب الكبد "
-               "ب، وفحوصات الكشف حسب السن. د. غيثة بنتهيلة، الدار البيضاء.")
+               "B، وفحوصات الكشف حسب السن. د. غيثة بنتهيلة، الدار البيضاء.")
 CA, AP = "Ce qui aide", "À partir de"
 
 T = [
@@ -32,7 +32,7 @@ T = [
      "selon son âge.</p>",
      '<p class="pg-lead"><strong>جزء مهم من السرطانات، نحو 4 من كل 10، مرتبط بعوامل يمكن التأثير فيها</strong>: التبغ، '
      "والكحول، وزيادة الوزن، وقلة الحركة، والتغذية، والشمس، وبعض أنواع العدوى. وتقوم الوقاية على ثلاث خطوات: الحدّ من "
-     "هذه العوامل، والتلقيح (ضد فيروس الورم الحليمي البشري HPV والتهاب الكبد ب)، وإجراء الكشف حسب السن.</p>"),
+     "هذه العوامل، والتلقيح (ضد فيروس الورم الحليمي البشري HPV والتهاب الكبد B)، وإجراء الكشف حسب السن.</p>"),
     ('alt="Prévention du cancer"', f'alt="{NOM}"'),
     (f"<thead><tr><th>Facteur</th><th>Cancers concernés</th><th>{CA}</th></tr></thead>",
      "<thead><tr><th>العامل</th><th>السرطانات المعنية</th><th>ما يساعد</th></tr></thead>"),
@@ -49,11 +49,11 @@ T = [
      "للتلقيح.</li>"),
     ("<li><strong>Le vaccin contre l'hépatite B</strong>, donné aux nourrissons, protège contre une cause majeure de "
      '<a href="cancer-foie-casablanca">cancer du foie</a>.</li>',
-     "<li><strong>اللقاح ضد التهاب الكبد ب</strong>، الذي يُعطى للرضّع، يحمي من سبب رئيسي "
+     "<li><strong>اللقاح ضد التهاب الكبد B</strong>، الذي يُعطى للرضّع، يحمي من سبب رئيسي "
      '<a href="cancer-foie-casablanca">لسرطان الكبد</a>.</li>'),
     ("<p>Traiter certaines infections aide aussi : l'hépatite C, ou la bactérie de l'estomac <em>Helicobacter pylori</em>."
      "</p>",
-     "<p>ويساعد أيضًا علاج بعض أنواع العدوى: التهاب الكبد ج، أو بكتيريا المعدة "
+     "<p>ويساعد أيضًا علاج بعض أنواع العدوى: التهاب الكبد C، أو بكتيريا المعدة "
      "(<em><span class=nw><bdi>Helicobacter pylori</bdi></span></em>).</p>"),
     (f"<thead><tr><th>Cancer</th><th>Dépistage</th><th>{AP}</th></tr></thead>",
      "<thead><tr><th>السرطان</th><th>الكشف</th><th>ابتداءً من</th></tr></thead>"),
@@ -87,9 +87,9 @@ T = [
     ("<summary><span class=q>Les antécédents familiaux <span class=nw>changent-ils</span> le dépistage ?</span></summary>",
      "<summary>هل تغيّر السوابق العائلية الكشف؟</summary>"),
     ("<li><strong>Centre International de Recherche sur le Cancer (CIRC)</strong> — Code européen contre le cancer.</li>",
-     "<li><strong>الوكالة الدولية لأبحاث السرطان (CIRC)</strong>: المدوّنة الأوروبية لمكافحة السرطان.</li>"),
+     "<li><strong>الوكالة الدولية لأبحاث السرطان (IARC)</strong>: المدوّنة الأوروبية لمكافحة السرطان.</li>"),
     ("<li><strong>Organisation Mondiale de la Santé (OMS)</strong> — Prévention du cancer.</li>",
-     "<li><strong>منظمة الصحة العالمية (OMS)</strong>: الوقاية من السرطان.</li>"),
+     "<li><strong>منظمة الصحة العالمية (WHO)</strong>: الوقاية من السرطان.</li>"),
     ("<li><strong>Ministère de la Santé du Maroc</strong> — Plan national de prévention et de contrôle du cancer.</li>",
      "<li><strong>وزارة الصحة المغربية</strong>: المخطط الوطني للوقاية من السرطان ومكافحته.</li>"),
 ]

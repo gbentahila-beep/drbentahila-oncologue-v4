@@ -234,7 +234,7 @@ D = {
     "important, d'essoufflement nouveau, de faiblesse ou d'engourdissement des jambes, de troubles de la parole ou de la "
     "vue. Rendez-vous aux urgences sans attendre.":
         "في حال حمّى بدرجة 38 مئوية أو أكثر خلال العلاج الكيميائي أو المناعي، أو ألم شديد، أو نزيف مهم، أو ضيق تنفس جديد، "
-        "أو ضعف أو خدر في الساقين، أو اضطرابات في الكلام أو الرؤية. توجّه إلى المستعجلات دون انتظار.",
+        "أو ضعف أو تنميل في الساقين، أو اضطرابات في الكلام أو الرؤية. توجّه إلى المستعجلات دون انتظار.",
     "Comment joindre le secrétariat en dehors des heures d'ouverture ?": "كيف أتواصل مع الكتابة خارج أوقات العمل؟",
     "Par e-mail ou via le formulaire de contact : la réponse arrive dès la réouverture. Pour une urgence, rendez-vous aux "
     "urgences de l'hôpital le plus proche.":

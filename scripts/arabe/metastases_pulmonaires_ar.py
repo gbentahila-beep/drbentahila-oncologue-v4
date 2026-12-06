@@ -144,7 +144,7 @@ D = {
     "Quand les lésions sont peu nombreuses": "حين تكون الآفات قليلة العدد",
     "Quand les lésions sont nombreuses": "حين تكون الآفات كثيرة",
     "Pour soulager": "للتخفيف",
-    "On vous a découvert des métastases pulmonaires ?": f"اكتُشفت لديك {NOM}؟",
+    "On vous a découvert des métastases pulmonaires ?": "اكتُشفت لديك نقائل رئوية؟",
     "Souvent non : les métastases pulmonaires sont fréquemment sans symptôme et le poumon a une grande réserve. Si une "
     "gêne apparaît, des soins adaptés vous aident.":
         "غالبًا لا: فالنقائل الرئوية كثيرًا ما تكون دون أعراض، وللرئة احتياطي كبير. وإذا ظهر انزعاج، تساعدك رعاية مناسبة.",

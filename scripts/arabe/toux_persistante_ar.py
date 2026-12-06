@@ -61,7 +61,7 @@ T = [
      "سن 50.</p>"),
     ('<h2 id="alerte">Quand <span class=nw>faut-il</span> s\'inquiéter ?</h2>', '<h2 id="alerte">متى يجب القلق؟</h2>'),
     ("<strong>Consultez rapidement si la toux s'accompagne de :</strong>",
-     "<strong>استشر الطبيب بسرعة إذا كان السعال مصحوبًا بـ:</strong>"),
+     "<strong>استشر الطبيب بسرعة إذا كان السعال مصحوبًا بإحدى العلامات التالية:</strong>"),
     ("<p>Chez un <strong>fumeur ou ancien fumeur</strong>, toute toux nouvelle de plus de 3 semaines, ou une toux "
      "habituelle qui change, justifie aussi un avis médical.</p>",
      "<p>لدى <strong>المدخّن أو المدخّن السابق</strong>، يستوجب أيضًا كلُّ سعال جديد يدوم أكثر من 3 أسابيع، أو سعال "

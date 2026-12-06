@@ -246,7 +246,7 @@ D = {
     "D'où viennent ces chiffres ?": "من أين تأتي هذه الأرقام؟",
     "Des estimations GLOBOCAN 2024 du Centre international de recherche sur le cancer (CIRC), l'agence de l'OMS "
     "spécialisée dans le cancer. Pour le Maroc, elles s'appuient sur les registres régionaux des cancers.":
-        "من تقديرات GLOBOCAN 2024 للوكالة الدولية لأبحاث السرطان (CIRC)، وكالة منظمة الصحة العالمية المتخصصة في "
+        "من تقديرات GLOBOCAN 2024 للوكالة الدولية لأبحاث السرطان (IARC)، وكالة منظمة الصحة العالمية المتخصصة في "
         "السرطان. وبالنسبة للمغرب، تستند إلى السجلات الجهوية للسرطان.",
     "Lexique : les mots techniques expliqués": "معجم: شرح المصطلحات التقنية",
     "Incidence": "معدل الإصابة",

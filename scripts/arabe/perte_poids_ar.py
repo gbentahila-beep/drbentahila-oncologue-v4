@@ -89,7 +89,7 @@ D = {
     "Digestive": "هضمي",
     "Ulcère, maladie inflammatoire de l'intestin, intolérance au gluten":
         "القرحة، والمرض الالتهابي للأمعاء، وعدم تحمّل الغلوتين",
-    "Infectieuse": "التهابي (عدوى)",
+    "Infectieuse": "عدوى",
     "Tuberculose, parasites, autres infections chroniques": "السلّ، والطفيليات، والالتهابات المزمنة الأخرى",
     "Psychologique": "نفسي",
     "Stress, dépression, anxiété": "التوتر، والاكتئاب، والقلق",

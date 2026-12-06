@@ -73,7 +73,7 @@ D = {
         "يتيح العلاج الدقيق بالأشعة غالبًا علاجها مع حماية باقي الدماغ.",
     "La radiothérapie soulage très efficacement la douleur, souvent en peu de séances.":
         "يخفّف العلاج بالأشعة الألم بفعالية كبيرة، غالبًا في جلسات قليلة.",
-    "Métastases de la colonne": "نقائل العمود الفقري",
+    "Métastases de la colonne": "النقائل الفقرية",
     "Elles demandent une attention particulière pour protéger la moelle épinière.":
         "تتطلب عناية خاصة لحماية النخاع الشوكي.",
     "Métastases pulmonaires": "النقائل الرئوية",
@@ -97,7 +97,7 @@ D = {
     "Quels signes doivent faire consulter en urgence ?": "ما العلامات التي تستوجب استشارة مستعجلة؟",
     "Une faiblesse ou un engourdissement des jambes, des troubles pour uriner, des maux de tête violents ou une "
     "confusion. Rendez-vous aux urgences sans attendre.":
-        "ضعف أو خدر في الساقين، أو اضطرابات في التبوّل، أو صداع حاد، أو تشوّش ذهني. توجّه إلى المستعجلات دون انتظار.",
+        "ضعف أو تنميل في الساقين، أو اضطرابات في التبوّل، أو صداع حاد، أو تشوّش ذهني. توجّه إلى المستعجلات دون انتظار.",
 }
 
 

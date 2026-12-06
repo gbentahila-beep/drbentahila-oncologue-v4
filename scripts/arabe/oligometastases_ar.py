@@ -49,7 +49,7 @@ T = [
      "médicaments. On sait aujourd'hui que, lorsque les métastases sont <strong>peu nombreuses</strong>, les traiter une "
      "par une peut ralentir durablement la maladie.</p>",
      "<p>لمدة طويلة، كان السرطان المصحوب بنقائل يُعتبر مرضًا لا يُعالَج إلا بالأدوية. ونعلم اليوم أنه حين تكون النقائل "
-     "<strong>قليلة العدد</strong>، قد يُبطئ علاجها واحدة تلو الأخرى المرض بشكل دائم.</p>"),
+     "<strong>قليلة العدد</strong>، قد يتيح علاجها واحدة تلو الأخرى السيطرة على المرض لمدة طويلة.</p>"),
     ("<p>C'est le traitement le plus utilisé. La <a href=\"radiotherapie-stereotaxique-sbrt-casablanca\">radiothérapie "
      "stéréotaxique</a> délivre une dose élevée sur chaque métastase, en quelques séances, sans incision ni "
      "hospitalisation, en épargnant les tissus voisins. Elle peut traiter plusieurs endroits du corps et être répétée si "
