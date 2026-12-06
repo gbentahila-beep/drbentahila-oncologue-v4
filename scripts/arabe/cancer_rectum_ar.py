@@ -44,7 +44,7 @@ T = [
      "<li><strong>ما العلاجات؟</strong> الجراحة، التي يسبقها غالبًا علاج بالأشعة وعلاج كيميائي لتقليص الورم.</li>"),
     ("<li><strong>Vais-je avoir une poche ?</strong> Tout est fait pour l'éviter. Quand elle est nécessaire, elle est souvent "
      "temporaire.</li>",
-     "<li><strong>هل سأحمل كيسًا؟</strong> يُبذل كل شيء لتجنّبه. وحين يكون ضروريًا، يكون غالبًا مؤقتًا.</li>"),
+     "<li><strong>هل سأحمل كيسًا؟</strong> يُبذل كل جهد لتجنّبه. وحين يكون ضروريًا، يكون غالبًا مؤقتًا.</li>"),
     ESSENTIEL_PEC,
     ("<li><strong>Par où commencer ?</strong> Une consultation avec votre dossier complet (endoscopie, biopsies, IRM) à "
      "Casablanca.</li>",
@@ -164,7 +164,7 @@ D = {
     "Les séances sont courtes et indolores. En fin de traitement, des envies plus fréquentes d'aller à la selle ou d'uriner "
     "et une irritation locale sont possibles ; elles sont traitées et passagères.":
         "الجلسات قصيرة وغير مؤلمة. وفي نهاية العلاج، قد تحدث رغبة أكثر تكرارًا في التبرز أو التبول وتهيّج موضعي؛ وهي "
-        "تُعالَج وعابرة.",
+        "أعراض عابرة يمكن علاجها.",
     "Comment fonctionnera mon intestin après ?": "كيف ستعمل أمعائي بعد ذلك؟",
     "Les selles peuvent être plus fréquentes ou plus urgentes pendant plusieurs mois. Une alimentation adaptée et une "
     "rééducation aident à retrouver un rythme confortable.":

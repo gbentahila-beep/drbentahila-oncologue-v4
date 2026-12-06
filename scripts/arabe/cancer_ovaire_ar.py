@@ -122,7 +122,7 @@ D = {
     "Une partie des cancers de l'ovaire est liée à une anomalie génétique héréditaire (gènes BRCA). Un test est donc "
     "proposé à toutes les patientes. Son résultat aide à choisir le traitement d'entretien, et peut conduire à proposer un "
     "dépistage aux membres de la famille.":
-        "يرتبط جزء من سرطانات المبيض بخلل جيني وراثي (جينات BRCA). لذلك يُقترح فحص على جميع المريضات. وتساعد نتيجته على "
+        "يرتبط جزء من سرطانات المبيض بخلل جيني وراثي (جينات BRCA). لذلك يُقترح فحص جيني على جميع المريضات. وتساعد نتيجته على "
         "اختيار علاج الصيانة، وقد تؤدي إلى اقتراح الكشف على أفراد العائلة.",
     "Le cancer de l'ovaire s'étend souvent à la membrane qui tapisse l'intérieur du ventre (le péritoine). Le stade décrit "
     "cette extension et guide le choix entre une chirurgie d'emblée ou une chimiothérapie d'abord.":
@@ -180,7 +180,7 @@ D = {
     "Combien de temps dure le traitement ?": "كم يدوم العلاج؟",
     "En général plusieurs mois : la chirurgie, environ 6 séances de chimiothérapie espacées de 3 semaines, puis "
     "éventuellement un traitement d'entretien.":
-        "عادة عدة أشهر: الجراحة، ونحو 6 جلسات من العلاج الكيميائي يفصل بينها 3 أسابيع، ثم علاج صيانة عند الاقتضاء.",
+        "عادة عدة أشهر: الجراحة، ونحو 6 جلسات من العلاج الكيميائي بفاصل 3 أسابيع بين كل جلسة وأخرى، ثم علاج صيانة عند الاقتضاء.",
 }
 
 

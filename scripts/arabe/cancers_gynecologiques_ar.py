@@ -95,6 +95,8 @@ T = [
 ]
 
 D = {
+    "Choisissez votre localisation": "اختاري الموضع الذي يخصّك",
+    "Vous ne savez pas par où commencer ?": "لا تعرفين من أين تبدئين؟",
     "Cancer du col de l'utérus": "سرطان عنق الرحم",
     "Fréquent au Maroc et presque toujours lié au HPV. Le dépistage et le vaccin le préviennent.":
         "شائع بالمغرب ومرتبط في كل الحالات تقريبًا بفيروس HPV. والكشف المبكر واللقاح يقيان منه.",
@@ -145,7 +147,7 @@ D = {
         "يستمر.",
     "Oui pour le col de l'utérus : frottis ou test HPV régulier à partir de 25 à 30 ans. Pour les autres, c'est la "
     "consultation devant un symptôme qui compte.":
-        "نعم بالنسبة لعنق الرحم: لطاخة أو اختبار HPV منتظم ابتداء من سن 25 إلى 30. وبالنسبة للسرطانات الأخرى، المهم هو "
+        "نعم بالنسبة لعنق الرحم: لطاخة أو اختبار HPV منتظم ابتداءً من سن 25 أو 30. وبالنسبة للسرطانات الأخرى، المهم هو "
         "الاستشارة عند ظهور عرض.",
     "Il protège contre la plupart des cancers du col, du vagin et de la vulve. Il ne protège pas contre les cancers de "
     "l'endomètre et de l'ovaire.":

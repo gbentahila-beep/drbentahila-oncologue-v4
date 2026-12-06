@@ -70,7 +70,7 @@ T = [
      "chimiothérapie. L'objectif est de contrôler la maladie le plus longtemps possible. La radiothérapie peut traiter "
      'quelques <a href="metastases-casablanca">métastases</a> ou soulager un symptôme.</p>',
      "<p>حسب نمط الورم: علاج موجّه، غالبًا على شكل أقراص، أو علاج مناعي، وحده أو مع علاج كيميائي. والهدف هو السيطرة على "
-     'المرض أطول مدة ممكنة. ويمكن للعلاج بالأشعة علاج بعض <a href="metastases-casablanca">النقائل</a> أو تخفيف عرض.</p>'),
+     'المرض أطول مدة ممكنة. ويمكن للعلاج بالأشعة علاج بعض <a href="metastases-casablanca">النقائل</a> أو تخفيف بعض الأعراض.</p>'),
     ("<summary><span class=q><span class=nw>Pourrai-je</span> respirer normalement après le traitement ?</span></summary>",
      "<summary>هل سأتمكن من التنفس بشكل طبيعي بعد العلاج؟</summary>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> perdre mes cheveux ?</span></summary>",

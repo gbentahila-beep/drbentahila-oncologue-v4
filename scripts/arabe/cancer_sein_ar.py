@@ -77,7 +77,7 @@ T = [
      "la biopsie demande en général 10 à 15 jours. Le traitement ne peut être décidé qu'avec ce résultat : ce délai est "
      "normal et ne fait pas perdre de chances.</div>",
      '<div class="callout callout-alerte"><strong>لماذا يجب انتظار النتائج؟</strong> يتطلب التحليل الكامل للخزعة عادة '
-     "من 10 إلى 15 يومًا. ولا يمكن تقرير العلاج إلا بهذه النتيجة: هذا الأجل عادي ولا يُفقد أي فرصة.</div>"),
+     "من 10 إلى 15 يومًا. ولا يمكن تقرير العلاج إلا بهذه النتيجة: هذا الأجل عادي ولا يُفقدك أي فرصة.</div>"),
     (f'data-label="{AQ}"', 'data-label="فائدته"'),
     ('data-label="Examen"', 'data-label="الفحص"'),
     # traitements
@@ -161,7 +161,7 @@ T = [
      "change : encadre l'usage de la respiration contrôlée pour le sein gauche et l'hypofractionnement modéré (protocole "
      "court).</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): إجماع حول سرطان الثدي.</strong> ما الذي تغيّره: "
-     "تؤطّر استعمال التنفس المتحكَّم فيه بالنسبة للثدي الأيسر، والتجزئة المخفَّضة المعتدلة (بروتوكول قصير).</li>"),
+     "تؤطّر استعمال التنفس المتحكَّم فيه بالنسبة للثدي الأيسر، وتقليص عدد الجلسات بشكل معتدل (بروتوكول قصير).</li>"),
     ("<li><strong>OMS / WHO — Classification of Tumours of the Breast.</strong> Ce que ça change : standardise la "
      "nomenclature anatomopathologique utilisée dans le compte-rendu de votre biopsie.</li>",
      "<li><strong>منظمة الصحة العالمية (WHO): تصنيف أورام الثدي.</strong> ما الذي تغيّره: توحّد المصطلحات التشريحية "

@@ -68,7 +68,7 @@ D = {
         "مفسَّر، أو اليرقان. ولهذه العلامات غالبًا سبب آخر، لكنها تستدعي استشارة طبيب الجهاز الهضمي.",
     "Oui. À partir de 50 ans, un test de recherche de sang dans les selles est recommandé. En cas de test positif ou "
     "d'antécédents familiaux, une coloscopie est proposée. Parlez-en à votre médecin traitant.":
-        "نعم. ابتداء من سن 50، يُنصح باختبار البحث عن الدم في البراز. وفي حالة اختبار إيجابي أو سوابق عائلية، يُقترح "
+        "نعم. ابتداءً من سن 50، يُنصح باختبار البحث عن الدم في البراز. وفي حالة اختبار إيجابي أو سوابق عائلية، يُقترح "
         "تنظير القولون. تحدّث عن ذلك مع طبيبك المعالج.",
     "Rarement. Une petite partie des cancers du côlon et du rectum est liée à une prédisposition familiale. En cas de "
     "plusieurs cancers dans la famille, une consultation de génétique peut être proposée.":

@@ -260,7 +260,7 @@ T = [
      "الأسئلة الشائعة</a></p>"),
     # pages liées
     ('<section aria-label="Articles connexes" class=related-articles><h2 class=related-h>Approfondir — pages liées</h2>',
-     '<section aria-label="صفحات ذات صلة" class=related-articles><h2 class=related-h>مزيد من المعلومات — صفحات ذات صلة</h2>'),
+     '<section aria-label="صفحات ذات صلة" class=related-articles><h2 class=related-h>لمزيد من المعلومات</h2>'),
     ("<span class=rel-card-label>Catégorie</span><span class=rel-card-title>Cancers pris en charge</span>",
      "<span class=rel-card-label>محور</span><span class=rel-card-title>السرطانات المشمولة بالتكفل</span>"),
     ("<span class=rel-card-label>Catégorie</span><span class=rel-card-title>Traitements du cancer</span>",

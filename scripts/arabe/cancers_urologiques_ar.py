@@ -82,7 +82,7 @@ D = {
         "يصيب خاصة الرجل الشاب. ويُشفى في الغالبية العظمى من الحالات.",
     "du sang dans les urines, même une seule fois ;": "دم في البول، ولو مرة واحدة؛",
     "des troubles urinaires qui s'installent : jet faible, envies fréquentes, surtout la nuit ;":
-        "اضطرابات بولية تستقر: تدفق ضعيف، ورغبة متكررة في التبول، خاصة ليلًا؛",
+        "اضطرابات بولية تستمر: تدفق ضعيف، ورغبة متكررة في التبول، خاصة ليلًا؛",
     "une douleur du flanc qui persiste ;": "ألم في الخاصرة يستمر؛",
     "une boule ou une augmentation de volume d'un testicule.": "كتلة في إحدى الخصيتين أو زيادة في حجمها.",
     "La place de la radiothérapie": "مكانة العلاج بالأشعة",
@@ -98,7 +98,7 @@ D = {
         "ليس بالضرورة، لكن يجب دائمًا الاستشارة، ولو حدث ذلك مرة واحدة فقط، لمعرفة السبب.",
     "Il se discute avec votre médecin à partir de 50 ans, ou 45 ans en cas d'antécédent familial ou d'origine africaine "
     "subsaharienne.":
-        "يُناقَش مع طبيبك ابتداء من سن 50، أو 45 في حالة سوابق عائلية أو أصول إفريقية من جنوب الصحراء.",
+        "يُناقَش مع طبيبك ابتداءً من سن 50، أو 45 في حالة سوابق عائلية أو أصول إفريقية من جنوب الصحراء.",
     "Oui, surtout pour la vessie et le rein. Arrêter de fumer réduit le risque.":
         "نعم، خاصة بالنسبة للمثانة والكلية. والإقلاع عن التدخين يقلّل الخطر.",
     "Elle peut en avoir, de façon variable. Parlez-en avant le traitement : des solutions existent.":

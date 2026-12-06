@@ -69,7 +69,7 @@ T = [
      'href="hormonotherapie-casablanca">hormonothérapie</a>. La radiothérapie peut soulager un symptôme.</p>',
      "<p>الهدف هو السيطرة على المرض أطول مدة ممكنة. وحسب نمط الورم، يجمع العلاج بين العلاج الكيميائي و<a "
      'href="immunotherapie-casablanca">العلاج المناعي</a> أو <a href="hormonotherapie-casablanca">العلاج الهرموني</a>. '
-     "ويمكن للعلاج بالأشعة تخفيف عرض.</p>"),
+     "ويمكن للعلاج بالأشعة تخفيف بعض الأعراض.</p>"),
     ("<summary><span class=q>La curiethérapie vaginale <span class=nw>est-elle</span> douloureuse ?</span></summary>",
      "<summary>هل العلاج الإشعاعي الموضعي المهبلي مؤلم؟</summary>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> perdre mes cheveux ?</span></summary>",

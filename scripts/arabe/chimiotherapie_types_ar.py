@@ -127,8 +127,8 @@ T = [
      "traitements médicaux du cancer, dont la chimiothérapie, et réalise la radiothérapie : quand les deux sont associés, "
      "vous gardez le même médecin.</p>",
      "<p><strong>الدكتورة غيثة بنتهيلة</strong> طبيبة اختصاصية في الأورام والعلاج بالأشعة بالدار البيضاء. تصف وتتابع "
-     "العلاجات الدوائية للسرطان، ومنها العلاج الكيميائي، وتُجري العلاج بالأشعة: وحين يُجمع بين العلاجين، تحتفظ بالطبيب "
-     "نفسه.</p>"),
+     "العلاجات الدوائية للسرطان، ومنها العلاج الكيميائي، وتُجري العلاج بالأشعة: وحين يُجمع بين العلاجين، تتابعك "
+     "الطبيبة نفسها في العلاجين معًا.</p>"),
     ("<li><strong>Où :</strong> à l'Hôpital Universitaire International Cheikh Khalifa (Hay Hassani) et à l'Hôpital Général "
      "de Casablanca (Sidi Bernoussi).</li>",
      "<li><strong>أين:</strong> في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) وفي المستشفى العام بالدار البيضاء "

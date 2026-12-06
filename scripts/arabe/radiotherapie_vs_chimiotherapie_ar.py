@@ -183,7 +183,7 @@ D = {
     "Laquelle est la plus efficace ?": "أيهما الأكثر فعالية؟",
     "Aucune n'est « meilleure » que l'autre : elles n'ont pas le même rôle. Le traitement proposé dépend du type de cancer "
     "et de son étendue, et les deux sont souvent associées.":
-        "لا أحد منهما «أفضل» من الآخر: فليس لهما الدور نفسه. ويتوقف العلاج المقترح على نوع السرطان ومدى انتشاره، وغالبًا "
+        "ليس أيٌّ منهما «أفضل» من الآخر: فليس لهما الدور نفسه. ويتوقف العلاج المقترح على نوع السرطان ومدى انتشاره، وغالبًا "
         "ما يُجمع بينهما.",
     "Oui, c'est fréquent dans certains cancers. La chimiothérapie renforce l'effet des rayons, mais les effets secondaires "
     "sont plus marqués et demandent un suivi rapproché.":

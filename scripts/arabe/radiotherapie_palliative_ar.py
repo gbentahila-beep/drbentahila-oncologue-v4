@@ -207,7 +207,7 @@ D = {
     "Métastase": "نقيلة",
     "localisation d'un cancer à distance de l'organe où il a commencé": "توطّن السرطان بعيدًا عن العضو الذي بدأ فيه",
     "Compression médullaire": "انضغاط النخاع",
-    "écrasement de la moelle épinière par une tumeur, une urgence": "انسحاق النخاع الشوكي بفعل ورم، وهي حالة مستعجلة",
+    "écrasement de la moelle épinière par une tumeur, une urgence": "ضغط ورم على النخاع الشوكي، وهي حالة مستعجلة",
     "Flare": "التوهّج",
     "augmentation passagère de la douleur dans les jours qui suivent la séance":
         "ازدياد عابر للألم في الأيام التي تلي الجلسة",

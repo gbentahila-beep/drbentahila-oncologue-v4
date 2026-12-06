@@ -65,7 +65,7 @@ T = [
      "biopsie et les examens d'imagerie demandent en général une à deux semaines. Ce délai permet de choisir le traitement "
      "le plus adapté et ne fait pas perdre de chances.</div>",
      '<div class="callout callout-alerte"><strong>لماذا يجب انتظار النتائج؟</strong> يتطلب تحليل الخزعة وفحوصات التصوير '
-     "عادة أسبوعًا إلى أسبوعين. ويتيح هذا الأجل اختيار العلاج الأنسب ولا يُفقد أي فرصة.</div>"),
+     "عادة أسبوعًا إلى أسبوعين. ويتيح هذا الأجل اختيار العلاج الأنسب ولا يُفقدك أي فرصة.</div>"),
     (f'data-label="{AQ}"', 'data-label="فائدته"'),
     ('data-label="Examen"', 'data-label="الفحص"'),
     ("<p>La <strong>chirurgie</strong> est le traitement principal. Selon l'étendue, elle retire une petite partie du col "

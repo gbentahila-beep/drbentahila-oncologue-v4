@@ -148,7 +148,7 @@ D = {
     "En cas de récidive": "في حالة الانتكاس",
     "D'autres traitements médicaux sont possibles, choisis selon le délai écoulé et votre état de santé. La radiothérapie "
     "peut soulager un symptôme.":
-        "علاجات دوائية أخرى ممكنة، تُختار حسب المدة المنقضية وحالتك الصحية. ويمكن للعلاج بالأشعة تخفيف عرض.",
+        "علاجات دوائية أخرى ممكنة، تُختار حسب المدة المنقضية وحالتك الصحية. ويمكن للعلاج بالأشعة تخفيف بعض الأعراض.",
     "Parce que ce cancer évolue rapidement. Commencer tôt permet de profiter de sa bonne sensibilité au traitement.":
         "لأن هذا السرطان يتطور بسرعة. والبدء مبكرًا يتيح الاستفادة من حساسيته الجيدة للعلاج.",
     "Oui, avec la chimiothérapie utilisée. La chute est le plus souvent complète, mais les cheveux repoussent quelques "

@@ -157,7 +157,7 @@ T = [
     ("<li><strong>ESTRO (European Society for Radiotherapy and Oncology) — Prostate Consensus.</strong> Ce que ça change : "
      "encadre l'hypofractionnement modéré et la SBRT en plusieurs séances pour les profils sélectionnés.</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): إجماع حول البروستاتا.</strong> ما الذي تغيّره: "
-     "تؤطّر التجزئة المخفَّضة المعتدلة والعلاج بالأشعة التجسيمي على عدة جلسات للحالات المنتقاة.</li>"),
+     "تؤطّر تقليص عدد الجلسات بشكل معتدل والعلاج بالأشعة التجسيمي على عدة جلسات للحالات المنتقاة.</li>"),
     ("<li><strong>OMS / WHO — Classification of Tumours of the Urinary System and Male Genital Organs.</strong> Ce que ça "
      "change : standardise la nomenclature anatomopathologique du compte-rendu de vos biopsies (grades ISUP).</li>",
      "<li><strong>منظمة الصحة العالمية (WHO): تصنيف أورام الجهاز البولي والأعضاء التناسلية الذكرية.</strong> ما الذي "

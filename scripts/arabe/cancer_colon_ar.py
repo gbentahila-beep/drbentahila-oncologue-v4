@@ -72,7 +72,7 @@ T = [
      'repose sur la chimiothérapie, associée selon le profil de la tumeur à une <a href="therapies-ciblees-casablanca">'
      'thérapie ciblée</a> ou remplacée par une <a href="immunotherapie-casablanca">immunothérapie</a>.</p>',
      "<p>الهدف هو السيطرة على المرض أطول مدة ممكنة مع جودة حياة جيدة. ويرتكز العلاج على العلاج الكيميائي، المقرون حسب "
-     'نمط الورم ب<a href="therapies-ciblees-casablanca">علاج موجّه</a>، أو المعوَّض ب<a href="immunotherapie-casablanca">'
+     'نمط الورم ب<a href="therapies-ciblees-casablanca">علاج موجّه</a>، أو المستبدَل ب<a href="immunotherapie-casablanca">'
      "علاج مناعي</a>.</p>"),
     ('<p>Quand il n\'y a que quelques <a href="metastases-casablanca">métastases</a>, au foie ou aux poumons, elles peuvent '
      'parfois être retirées par chirurgie ou traitées par <a href="radiotherapie-stereotaxique-sbrt-casablanca">'
@@ -183,7 +183,7 @@ D = {
         "أسابيع.",
     "La chimiothérapie donnée après l'opération fait rarement tomber tous les cheveux ; ils peuvent s'éclaircir. Certaines "
     "chimiothérapies utilisées aux stades avancés provoquent une chute plus marquée, temporaire.":
-        "نادرًا ما يُسقط العلاج الكيميائي المعطى بعد العملية الشعر كله؛ وقد يخفّ. وبعض أنواع العلاج الكيميائي المستعملة "
+        "نادرًا ما يُسقط العلاج الكيميائي المعطى بعد العملية الشعر كله، وإن كان قد يصبح أخفّ. وبعض أنواع العلاج الكيميائي المستعملة "
         "في المراحل المتقدمة تسبّب تساقطًا أشد، لكنه مؤقت.",
     "L'alimentation redevient le plus souvent normale après quelques semaines. Le transit peut être modifié au début ; des "
     "conseils diététiques vous aident.":
@@ -209,7 +209,7 @@ D = {
         "المراقبة غالبًا.",
     "Oui. À partir de 50 ans, un test de recherche de sang dans les selles est recommandé ; une coloscopie est proposée "
     "s'il est positif ou en cas d'antécédents familiaux.":
-        "نعم. ابتداء من سن 50، يُنصح باختبار البحث عن الدم في البراز؛ ويُقترح تنظير القولون إذا كان إيجابيًا أو في حالة "
+        "نعم. ابتداءً من سن 50، يُنصح باختبار البحث عن الدم في البراز؛ ويُقترح تنظير القولون إذا كان إيجابيًا أو في حالة "
         "سوابق عائلية.",
     "Parfois oui, quand les métastases sont peu nombreuses et peuvent être retirées ou traitées localement. Dans les autres "
     "cas, l'objectif est de contrôler la maladie le plus longtemps possible.":
