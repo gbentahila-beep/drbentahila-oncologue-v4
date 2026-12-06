@@ -13,7 +13,7 @@ from moteur import mois, page  # noqa: E402
 SLUG = "curietherapie-casablanca"
 DATE = "2026-12-05"
 NOM = "العلاج الإشعاعي الموضعي"
-TITRE = f"{NOM} بالدار البيضاء: عنق الرحم، بطانة الرحم، البروستاتا"
+TITRE = "العلاج الإشعاعي الموضعي بالدار البيضاء: سرطانات الرحم والبروستاتا"
 DESCRIPTION = (f"{NOM} عالي الجرعة بالدار البيضاء: عنق الرحم، وبطانة الرحم، والبروستاتا. مراحل العلاج، والآثار، "
                "والتكفّل. د. غيثة بنتهيلة.")
 CG = "curietherapie-gynecologique-casablanca"
