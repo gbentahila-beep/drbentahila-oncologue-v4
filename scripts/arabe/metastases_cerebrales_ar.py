@@ -150,7 +150,7 @@ D = {
     "de la mémoire.":
         "يُخصَّص للحالات التي تكون فيها النقائل كثيرة جدًا. وتحمي التقنيات الحديثة مناطق الذاكرة.",
     "Les traitements médicaux": "العلاجات الدوائية",
-    "On vous a découvert des métastases cérébrales ?": f"اكتُشفت لديك {NOM}؟",
+    "On vous a découvert des métastases cérébrales ?": "اكتُشفت لديك نقائل دماغية؟",
     "Non. Le traitement des métastases cérébrales a beaucoup progressé. Selon la situation, de nombreux patients vivent "
     "longtemps avec une bonne qualité de vie.":
         "لا. فقد تقدّم علاج النقائل الدماغية كثيرًا. وحسب الحالة، يعيش كثير من المرضى طويلًا بجودة حياة جيدة.",

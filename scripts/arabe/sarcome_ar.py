@@ -56,7 +56,7 @@ D = {
     "Cancer du cartilage, surtout chez l'adulte, traité avant tout par chirurgie.":
         "سرطان الغضروف، خاصة لدى البالغين، يُعالَج أساسًا بالجراحة.",
     "Touche surtout l'enfant et le jeune adulte. Il associe plusieurs traitements.":
-        "يصيب خاصة الأطفال والبالغين الشباب. ويجمع بين عدة علاجات.",
+        "تصيب خاصة الأطفال والبالغين الشباب، ويقوم علاجها على الجمع بين عدة وسائل.",
     "Une tumeur rare du muscle de l'utérus.": "ورم نادر في عضلة الرحم.",
     "une boule sous la peau ou dans un muscle qui grossit, surtout si elle mesure plus de 5 cm ou est profonde ;":
         "كتلة تحت الجلد أو في عضلة تكبر، خاصة إذا تجاوز قطرها 5 سنتيمترات أو كانت عميقة؛",

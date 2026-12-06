@@ -82,7 +82,7 @@ T = [
     ("<li><strong>EANO (European Association of Neuro-Oncology) — Guidelines on Glioblastoma.</strong> Ce que ça change : "
      "encadre la radio-chimiothérapie standard, l'usage de la chimiothérapie selon MGMT et les options en récidive.</li>",
      f"<li><strong>الجمعية الأوروبية لطب أورام الجهاز العصبي (EANO): إرشادات حول {NOM}.</strong> {CHANGE} تؤطّر العلاج "
-     "الكيميائي الإشعاعي المعياري، واستعمال العلاج الكيميائي حسب حالة MGMT، والخيارات في حالة الانتكاس.</li>"),
+     "الإشعاعي الكيميائي المعياري، واستعمال العلاج الكيميائي حسب حالة MGMT، والخيارات في حالة الانتكاس.</li>"),
     ("<li><strong>ESMO (European Society for Medical Oncology) — Clinical Practice Guidelines : High-Grade Gliomas."
      "</strong> Ce que ça change : actualise les options thérapeutiques en récidive (thérapie ciblée, chimiothérapie) et "
      "les critères de prise en charge des sujets âgés.</li>",
@@ -137,7 +137,7 @@ D = {
         "على التشخيص.",
     "La radiothérapie et la chimiothérapie": "العلاج بالأشعة والعلاج الكيميائي",
     "Pour les personnes âgées ou fatiguées, un traitement plus court est souvent proposé.":
-        "بالنسبة للمسنّين أو المُتعَبين، يُقترح غالبًا علاج أقصر.",
+        "بالنسبة للمسنّين أو لمن تكون حالتهم العامة هشّة، يُقترح غالبًا علاج أقصر.",
     "Les soins de support": "الرعاية الداعمة",
     "Des médicaments peuvent réduire le gonflement autour de la tumeur ou prévenir les crises d'épilepsie. La "
     "kinésithérapie, l'orthophonie et un soutien psychologique font partie de la prise en charge.":
@@ -166,7 +166,7 @@ D = {
     "Combien de temps dure la radiothérapie ?": "كم تدوم مدة العلاج بالأشعة؟",
     "En général environ 6 semaines, du lundi au vendredi. Un schéma plus court est proposé aux personnes âgées ou "
     "fatiguées.":
-        "عمومًا نحو 6 أسابيع، من الاثنين إلى الجمعة. ويُقترح بروتوكول أقصر على المسنّين أو المُتعَبين.",
+        "عمومًا نحو 6 أسابيع، من الاثنين إلى الجمعة. ويُقترح بروتوكول أقصر على المسنّين أو على من تكون حالتهم العامة هشّة.",
     "Pourquoi analyser les marqueurs de la tumeur ?": "لماذا تحليل واسمات الورم؟",
     "Ils renseignent sur la sensibilité de la tumeur à la chimiothérapie et aident à choisir le traitement le plus "
     "adapté.":

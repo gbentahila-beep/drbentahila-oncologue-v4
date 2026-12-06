@@ -36,7 +36,7 @@ T = [
      "الشباب.</li>"),
     ("<li><strong>Est-ce grave ?</strong> C'est un cancer sérieux, mais les traitements actuels permettent de guérir de "
      "nombreux patients, surtout quand la maladie est localisée.</li>",
-     "<li><strong>هل هي خطيرة؟</strong> هو سرطان جدّي، لكن العلاجات الحالية تتيح شفاء كثير من المرضى، خاصة حين يكون "
+     "<li><strong>هل هي خطيرة؟</strong> إنها سرطان جدّي، لكن العلاجات الحالية تتيح شفاء كثير من المرضى، خاصة حين يكون "
      "المرض موضعيًا.</li>"),
     ("<li><strong>Quels traitements ?</strong> Une chimiothérapie intensive, puis un traitement local par chirurgie et/ou "
      "radiothérapie, puis la suite de la chimiothérapie.</li>",
@@ -119,7 +119,7 @@ D = {
     "C'est un cancer rare, traité dans un centre habitué aux sarcomes, avec une équipe qui associe chirurgien, oncologue "
     "et radiothérapeute. Les enfants sont suivis dans des centres pédiatriques spécialisés ; le Dr Bentahila reçoit les "
     "adultes.":
-        "هو سرطان نادر، يُعالَج في مركز متعوّد على الساركومات، مع فريق يضمّ الجرّاح وطبيب الأورام وطبيب العلاج بالأشعة. "
+        "إنها سرطان نادر، يُعالَج في مركز متعوّد على الساركومات، مع فريق يضمّ الجرّاح وطبيب الأورام وطبيب العلاج بالأشعة. "
         "ويُتابَع الأطفال في مراكز متخصصة في طب الأطفال؛ أما الدكتورة بنتهيلة فتستقبل البالغين.",
     "IRM de la zone atteinte": "الرنين المغناطيسي للمنطقة المصابة",
     "Voir la tumeur et son étendue": "رؤية الورم وامتداده",
@@ -166,7 +166,7 @@ D = {
         "في مركز متعوّد على الساركومات، يجمع الجرّاح وطبيب الأورام وطبيب العلاج بالأشعة.",
     "sarcome d'Ewing": NOM,
     "sarcome osseux agressif touchant souvent les enfants et jeunes adultes":
-        "ساركوما عظمية عدوانية تصيب غالبًا الأطفال والبالغين الشباب",
+        "ساركوما عدوانية تنشأ غالبًا في العظم، وتصيب خاصة الأطفال والبالغين الشباب",
 }
 
 

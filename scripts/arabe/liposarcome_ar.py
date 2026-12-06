@@ -131,11 +131,11 @@ D = {
     "Elle est particulièrement efficace pour certains types de liposarcome.":
         f"وهو فعّال بشكل خاص في بعض أنواع {NOM}.",
     "La chimiothérapie": "العلاج الكيميائي",
-    "Elle est réservée aux formes agressives ou étendues.": "ويُخصَّص للأشكال العدوانية أو الممتدة.",
+    "Elle est réservée aux formes agressives ou étendues.": "يُخصَّص للأشكال العدوانية أو الممتدة.",
     "Dans la grande majorité des cas, oui, grâce à l'association de la chirurgie et de la radiothérapie.":
         "في الغالبية العظمى من الحالات، نعم، بفضل الجمع بين الجراحة والعلاج بالأشعة.",
     "Non. Les séances sont indolores. Une réaction de la peau ou un retard de cicatrisation sont possibles et surveillés.":
-        "لا. فالحصص غير مؤلمة. وقد يحدث تفاعل جلدي أو تأخر في التئام الجرح، ويخضعان للمراقبة.",
+        "لا. فالجلسات غير مؤلمة. وقد يحدث تفاعل جلدي أو تأخر في التئام الجرح، ويخضعان للمراقبة.",
     "C'est possible, surtout pour les tumeurs du ventre. Une surveillance régulière par imagerie est organisée pendant "
     "plusieurs années.":
         "هذا ممكن، خاصة في أورام البطن. وتُنظَّم مراقبة منتظمة بالتصوير لعدة سنوات.",
@@ -146,7 +146,7 @@ D = {
     "Le lipome est une boule de graisse bénigne, très fréquente. Une masse de plus de 5 cm, profonde ou qui grossit doit "
     "être vérifiée par une IRM, pour ne pas méconnaître un liposarcome.":
         "الورم الشحمي كتلة دهنية حميدة، شائعة جدًا. ويجب التحقق بالرنين المغناطيسي من كل كتلة يتجاوز حجمها 5 سنتيمترات، "
-        f"أو تكون عميقة، أو تكبر، حتى لا تفوت {NOM}.",
+        f"أو تكون عميقة، أو تكبر، حتى لا يفوت تشخيص {NOM}.",
     "Radiothérapie avant ou après l'opération ?": "العلاج بالأشعة قبل العملية أم بعدها؟",
     "Les deux sont possibles. Avant l'opération, elle réduit souvent la tumeur ; après, elle réduit le risque de récidive. "
     "Le choix dépend de la situation.":

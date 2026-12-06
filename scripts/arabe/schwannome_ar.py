@@ -138,7 +138,7 @@ D = {
     "est réalisée par un neurochirurgien ou un ORL spécialisé.":
         "تُقترح للأورام الكبيرة التي تضغط على الدماغ، أو لدى بعض المرضى الشباب. ويُجريها جرّاح أعصاب أو طبيب أنف وأذن "
         "وحنجرة متخصص.",
-    "On vous a découvert un schwannome ?": f"اكتُشف لديك {NOM}؟",
+    "On vous a découvert un schwannome ?": "اكتُشف لديك ورم شفاني؟",
     "L'audition est souvent déjà diminuée au moment du diagnostic. L'objectif du traitement est de préserver l'audition "
     "restante le plus longtemps possible.":
         "يكون السمع غالبًا قد ضعف عند التشخيص. وهدف العلاج هو الحفاظ على ما تبقّى من السمع أطول مدة ممكنة.",

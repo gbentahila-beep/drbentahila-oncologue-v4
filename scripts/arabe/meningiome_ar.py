@@ -143,7 +143,7 @@ D = {
         "تُقترح للأورام السحائية التي تكبر، أو تسبب أعراضًا، أو تضغط على الدماغ، حين يمكن الوصول إليها. ويتيح الاستئصال "
         "الكامل الشفاء في الغالب.",
     "La radiothérapie": "العلاج بالأشعة",
-    "On vous a découvert un méningiome ?": f"اكتُشف لديك {NOM}؟",
+    "On vous a découvert un méningiome ?": "اكتُشف لديك ورم سحائي؟",
     "Pas toujours. Un petit méningiome sans symptôme est souvent simplement surveillé par IRM, ce qui évite un traitement "
     "inutile.":
         "ليس دائمًا. فالورم السحائي الصغير دون أعراض يُكتفى غالبًا بمراقبته بالرنين المغناطيسي، مما يجنّب علاجًا غير "

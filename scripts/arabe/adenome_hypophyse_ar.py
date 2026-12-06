@@ -141,7 +141,7 @@ D = {
         "الهرمون ويقلّص حجم الورم.",
     "La chirurgie": "الجراحة",
     "La radiothérapie": "العلاج بالأشعة",
-    "On vous a découvert un adénome de l'hypophyse ?": f"اكتُشف لديك {NOM}؟",
+    "On vous a découvert un adénome de l'hypophyse ?": "اكتُشف لديك ورم غدي نخامي؟",
     "Non. L'adénome à prolactine se traite le plus souvent par des comprimés, et un petit adénome sans symptôme peut être "
     "simplement surveillé.":
         "لا. فالورم الغدي المُفرز للبرولاكتين يُعالَج في الغالب بأقراص، والورم الغدي الصغير دون أعراض يمكن الاكتفاء "

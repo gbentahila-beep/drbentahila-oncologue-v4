@@ -97,7 +97,7 @@ T = [
      "Cancer.</strong> Ce que ça change : encadre la radio-chimiothérapie concomitante en LS, l'indication de l'ICP et "
      "l'intégration de l'immunothérapie en ES.</li>",
      f"<li><strong>الجمعية الأوروبية لطب الأورام (ESMO): إرشادات الممارسة السريرية لسرطان الرئة صغير الخلايا.</strong> "
-     f"{CHANGE} تؤطّر العلاج الكيميائي الإشعاعي المتزامن في المرحلة المحدودة، ودواعي العلاج الوقائي بالأشعة للدماغ، "
+     f"{CHANGE} تؤطّر العلاج الإشعاعي الكيميائي المتزامن في المرحلة المحدودة، ودواعي العلاج الوقائي بالأشعة للدماغ، "
      "وإدماج العلاج المناعي في المرحلة الممتدة.</li>"),
     ("<li><strong>NCCN (National Comprehensive Cancer Network) — Small Cell Lung Cancer Guidelines.</strong> Ce que ça "
      "change : actualise les schémas hyperfractionnés vs normofractionnés, les options de 2e ligne (chimiothérapie de 2e "
@@ -196,7 +196,7 @@ if __name__ == "__main__":
          optionnels={**GABARIT, **ETIQUETTES, **GUIDE}, fragments_opt=FRAGMENTS_GUIDE,
          noeuds={"MedicalCondition": maladie(
              NOM, ["سرطانة الرئة صغيرة الخلايا"],
-             possibleTreatment=["العلاج الكيميائي الإشعاعي المتزامن (المرحلة المحدودة)",
+             possibleTreatment=["العلاج الإشعاعي الكيميائي المتزامن (المرحلة المحدودة)",
                                 "العلاج الوقائي بالأشعة للدماغ",
                                 "العلاج الكيميائي",
                                 "العلاج المناعي المقرون بالعلاج الكيميائي (المرحلة الممتدة)",

@@ -36,7 +36,7 @@ T = [
      "</li>"),
     ("<li><strong>Est-ce grave ?</strong> C'est un cancer sérieux, mais les traitements actuels permettent de guérir de "
      "nombreux patients, surtout quand la maladie est localisée.</li>",
-     "<li><strong>هل هي خطيرة؟</strong> هو سرطان جدّي، لكن العلاجات الحالية تتيح شفاء كثير من المرضى، خاصة حين يكون "
+     "<li><strong>هل هي خطيرة؟</strong> إنها سرطان جدّي، لكن العلاجات الحالية تتيح شفاء كثير من المرضى، خاصة حين يكون "
      "المرض موضعيًا.</li>"),
     ("<li><strong>Quels traitements ?</strong> Une chimiothérapie avant et après la chirurgie, dans un centre spécialisé. "
      "La radiothérapie a une place limitée.</li>",
@@ -119,7 +119,7 @@ D = {
     "C'est un cancer rare : la biopsie, la chimiothérapie et la chirurgie doivent être réalisées par une équipe habituée "
     "aux sarcomes des os. Les enfants sont suivis dans des centres pédiatriques spécialisés ; le Dr Bentahila reçoit les "
     "adultes.":
-        "هو سرطان نادر: لذلك يجب أن يُجري الخزعة والعلاج الكيميائي والجراحة فريق متعوّد على ساركومات العظام. ويُتابَع "
+        "إنها سرطان نادر: لذلك يجب أن يُجري الخزعة والعلاج الكيميائي والجراحة فريق متعوّد على ساركومات العظام. ويُتابَع "
         "الأطفال في مراكز متخصصة في طب الأطفال؛ أما الدكتورة بنتهيلة فتستقبل البالغين.",
     "Radiographie et IRM de l'os": "التصوير بالأشعة السينية والرنين المغناطيسي للعظم",
     "Voir la tumeur et son étendue": "رؤية الورم وامتداده",
