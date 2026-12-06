@@ -14,8 +14,8 @@ import sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from appliquer_design import traiter_head, traiter_commun, SVG_CAL, SVG_WA, WA  # noqa: E402
 
-TEL = "+212694153190"
-TEL_AFF = "+212 6 94 15 31 90"
+TEL = "+212782426808"
+TEL_AFF = "+212 7 82 42 68 08"
 
 
 def ico(d, plein=False):

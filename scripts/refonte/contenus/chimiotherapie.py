@@ -133,8 +133,7 @@ CONTENT = {
             ],
         },
     ],
-    "description": "Chimiothérapie à Casablanca : comment elle fonctionne, déroulement des séances, effets secondaires "
-                   "et prise en charge AMO, CNSS, CNOPS. Dr Rita Bentahila.",
+    "description": "Chimiothérapie à Casablanca : comment elle fonctionne, déroulement des séances, effets secondaires. Prise en charge CNSS, AMO, CNOPS et mutuelles.",
     "valide_le": ("novembre 2026", "2026-11-28"),
     "faq_titre": "Questions fréquentes",
     "faq": [

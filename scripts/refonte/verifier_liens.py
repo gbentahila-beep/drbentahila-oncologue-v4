@@ -16,6 +16,8 @@ for f in sorted(glob.glob("*.html") + glob.glob("ar/*.html")):
                 continue
             h = re.sub(r"https?://[^/]+", "", h)
         p = h.split("#")[0].split("?")[0].lstrip("/")
+        if p.endswith("/"):
+            p += "index"  # dossier : sa page index (ex. /ar/)
         if p in ("", "index"):
             continue
         slug = p[:-5] if p.endswith(".html") else p

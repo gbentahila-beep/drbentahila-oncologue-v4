@@ -32,7 +32,7 @@ CONTENT = {
              "Non. Les consultations concernent les adultes ; les enfants sont orientés vers des centres "
              "pédiatriques."),
             ("Comment prendre rendez-vous ?",
-             "Par téléphone ou WhatsApp au +212 6 94 15 31 90, par e-mail ou via la <a href=\"contact\">page "
+             "Par téléphone ou WhatsApp au +212 7 82 42 68 08, par e-mail ou via la <a href=\"contact\">page "
              "contact</a>. Une consultation rapide est proposée en cas de diagnostic récent."),
             ("Que faut-il apporter à la première consultation ?",
              "Les comptes rendus de biopsie (anatomopathologie), d'opération et d'imagerie, les images sur CD ou clé "

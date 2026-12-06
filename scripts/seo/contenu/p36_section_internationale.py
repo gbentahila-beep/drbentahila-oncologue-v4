@@ -22,10 +22,10 @@ def ariane(s, courant_ancien, courant_nouveau=None):
     """Accueil › Patients internationaux › <page> (visible + BreadcrumbList)."""
     cn = courant_nouveau or courant_ancien
     s = re.sub(r'<nav class="breadcrumb">.*?</nav>',
-               f'<nav class="breadcrumb"><a href="index#hero">Accueil</a> › <a href="patients-internationaux">Patients '
+               f'<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="patients-internationaux">Patients '
                f'internationaux</a> › {cn}</nav>', s, count=1, flags=re.S)
     url = SITE + F[:-5]
-    liste = ('"itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"' + SITE + '#hero"},'
+    liste = ('"itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"' + SITE + '"},'
              '{"@type":"ListItem","position":2,"name":"Patients internationaux","item":"' + SITE + 'patients-internationaux"},'
              '{"@type":"ListItem","position":3,"name":"' + cn + '","item":"' + url + '"}]')
     s, n = re.subn(r'("@type":"BreadcrumbList","@id":"[^"]+","itemListElement":)\[.*?\]', lambda m: m.group(1) + liste[18:], s,
@@ -56,7 +56,7 @@ if F == "traitement-cancer-maroc.html":
     s = remplacer(s, "Pour les étapes du parcours médical, voir <a href=\"patients-africains-cancer-maroc\">patients d'Afrique "
                      "francophone</a>. Vous vivez en Europe ou au Canada ? Voir <a href=\"marocains-du-monde-cancer-casablanca\">"
                      "Marocains du monde (MRE)</a>.</p>",
-                  f"Il s'adresse à tous les patients qui viennent de l'étranger. Pour les étapes du parcours, voir le guide qui "
+                  f"Elle s'adresse à tous les patients qui viennent de l'étranger. Pour les étapes du parcours, voir le guide qui "
                   f"vous correspond : {MRE} ou {AFR} et d'autres pays.</p>")
     s = remplacer(s, 'alt="Guide pratique pour venir se faire soigner d\'un cancer au Maroc — Casablanca, Dr Rita Bentahila, '
                      'patients d\'Afrique francophone"',

@@ -12,7 +12,7 @@ sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from appliquer_design import traiter_head, traiter_commun, SVG_CAL, SVG_WA, WA, SCRIPT_TOC  # noqa: E402
 from accueil import AVIS, e  # noqa: E402
 
-TEL = "+212694153190"
+TEL = "+212782426808"
 
 
 FAQ_AP = [
@@ -25,7 +25,7 @@ FAQ_AP = [
     ("Quelles langues parle-t-elle ?", "Les consultations se font en français, en arabe et en anglais.", None),
     ("Où consulter le Dr Bentahila à Casablanca ?",
      "À l'Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et à l'Hôpital Général de "
-     "Casablanca (Sidi Bernoussi), du lundi au vendredi, sur rendez-vous au +212 6 94 15 31 90.",
+     "Casablanca (Sidi Bernoussi), du lundi au vendredi, sur rendez-vous au +212 7 82 42 68 08.",
      ("contact", "Prendre rendez-vous")),
     ("Quelles assurances et mutuelles sont acceptées ?",
      "La radiothérapie "
@@ -92,7 +92,7 @@ def contenu():
     essentiel = '''<section class="blk blk-intro"><h2 id="essentiel">En bref</h2><ul>
 <li><strong>Formation</strong>&nbsp;: Docteur en médecine et spécialiste en oncologie-radiothérapie (Sorbonne Université, Paris) · Internat à l'Institut Gustave Roussy, l'Institut Curie, l'Hôpital Européen Georges-Pompidou, l'Hôpital Saint-Louis, la Pitié-Salpêtrière et au CHUV (Lausanne) · Médecin à l'Institut Bergonié (Bordeaux).</li>
 <li><strong>Consultations</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li>
-<li><strong>Contact</strong>&nbsp;: <a href="tel:+212694153190">+212 6 94 15 31 90</a> · <a href="https://wa.me/212694153190" rel="noopener" target="_blank">WhatsApp</a></li>
+<li><strong>Contact</strong>&nbsp;: <a href="tel:+212782426808">+212 7 82 42 68 08</a> · <a href="https://wa.me/212782426808" rel="noopener" target="_blank">WhatsApp</a></li>
 </ul></section>'''
 
     parcours = bloc("parcours", "Parcours et formation", '''<ol class=frise>
@@ -145,7 +145,7 @@ def contenu():
                    f'<small>Avis vérifiés Google</small></span></div><div class="avis-grid ap-avis">{av}</div>')
 
     infos = bloc("infos-pratiques", "Informations pratiques", f'''<ul><li><strong>Lieux</strong>&nbsp;: Hôpital Universitaire International Cheikh Khalifa Ibn Zaid (Hay Hassani) et Hôpital Général de Casablanca (Sidi Bernoussi).</li><li><strong>Prise en charge</strong>&nbsp;: radiothérapie et chimiothérapie couvertes selon votre caisse (<strong>CNSS, CNOPS, FAR</strong>) ou votre mutuelle privée (AXA, RMA, Wafa Assurance, Sanlam…), après accord préalable. La demande d'<strong>ALD</strong> réduit votre reste à charge.</li><li><strong>Langues</strong>&nbsp;: consultations en français, arabe et anglais.</li></ul>
-<div class=cta-medical><div><div>Prendre rendez-vous</div><div>Hôpital Universitaire International Cheikh Khalifa, Casablanca &amp; Hôpital Général de Casablanca, Sidi Bernoussi · Casablanca</div></div><a href=tel:{TEL}>+212 6 94 15 31 90</a></div>''')
+<div class=cta-medical><div><div>Prendre rendez-vous</div><div>Hôpital Universitaire International Cheikh Khalifa, Casablanca &amp; Hôpital Général de Casablanca, Sidi Bernoussi · Casablanca</div></div><a href=tel:{TEL}>+212 7 82 42 68 08</a></div>''')
 
     fq = ""
     for k, (q, a, lien) in enumerate(FAQ_AP):

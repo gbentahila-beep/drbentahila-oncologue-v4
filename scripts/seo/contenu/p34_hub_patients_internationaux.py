@@ -59,11 +59,12 @@ GRILLES = (
             "Rectum, œsophage, estomac, côlon : organiser son traitement à Casablanca.")
     + "</div></section>"
     '<section class="blk"><h2 id="a-lire">À lire aussi</h2><div class="subtype-grid">'
-    + carte("second-avis-cancer-maroc", "Deuxième avis", "Faire relire son dossier avant de décider d'un traitement.")
+    + carte("second-avis-cancer-maroc", "Deuxième avis", "Faire relire son dossier avant de décider d'un traitement.",
+            "En savoir plus")
     + carte("cancers-gynecologiques-casablanca", "Cancers gynécologiques",
-            "Col de l'utérus, endomètre, ovaire : radiothérapie et curiethérapie.")
+            "Col de l'utérus, endomètre, ovaire : radiothérapie et curiethérapie.", "En savoir plus")
     + carte("radiotherapie-stereotaxique-sbrt-casablanca", "Radiothérapie stéréotaxique",
-            "Quelques séances très précises, pour un séjour court.")
+            "Quelques séances très précises, pour un séjour court.", "En savoir plus")
     + "</div></section>")
 s = s[:i] + GRILLES + s[j:]
 

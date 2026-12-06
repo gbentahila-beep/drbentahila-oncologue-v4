@@ -68,7 +68,7 @@ s = faq(s, "faq", [
     ("Consulter un oncologue veut-il dire que j'ai un cancer ?",
      "Non. La consultation permet aussi de clarifier une situation douteuse ou de donner un second avis."),
     ("Comment prendre rendez-vous ?",
-     'Par téléphone ou WhatsApp au +212 6 94 15 31 90, ou par le <a href="contact">formulaire de contact</a>. Le secrétariat vous '
+     'Par téléphone ou WhatsApp au +212 7 82 42 68 08, ou par le <a href="contact">formulaire de contact</a>. Le secrétariat vous '
      "propose une date à l'Hôpital Cheikh Khalifa ou à l'Hôpital Général de Casablanca."),
     ("Quels documents apporter ?",
      "Comptes rendus d'imagerie, de biopsie, d'opération et prises de sang, les images si possible, et la liste de vos médicaments."),
