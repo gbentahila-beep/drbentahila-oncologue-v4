@@ -348,6 +348,8 @@ for f in PAGES_FR + PAGES_AR + ["404.html", "ar/404.html"]:
                                 "politique-cookies.html", "ar/politique-cookies.html"):
         if "+212" not in corps and "tel:" not in corps:
             signale("YMYL : PAS DE COORDONNÉES", "", f)
+    if "class=ft-avert" not in corps:
+        signale("YMYL : MENTION MÉDICALE ABSENTE DU PIED DE PAGE", "", f)
     STRUCT[f] = {
         "types": sorted(t for n in ns for t in types(n)),
         "page": {k: squelette(v, k) for k, v in (page[0].items() if len(page) == 1 else [])},

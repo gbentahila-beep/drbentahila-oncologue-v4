@@ -470,7 +470,7 @@ footer strong{color:#fff;font-weight:600}
 .ft-links li{margin:0}
 .ft-links a{color:#d5e2ef;text-decoration:none}
 .ft-links a:hover{color:#fff;text-decoration:underline}
-.ft-bottom{max-width:var(--large);margin:0 auto;padding:1.2rem max(20px,env(safe-area-inset-right,0px)) 1.6rem var(--gout);border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;color:#8fa7c0}
+.ft-avert{max-width:var(--large);margin:0 auto;padding:1rem max(20px,env(safe-area-inset-right,0px)) 0 var(--gout);font-size:.8rem;line-height:1.55;color:#8fa7c0}.ft-bottom{max-width:var(--large);margin:0 auto;padding:1.2rem max(20px,env(safe-area-inset-right,0px)) 1.6rem var(--gout);border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;color:#8fa7c0}
 .ft-bottom a{color:#b7c9dc}
 
 /* 11. Tablette et mobile */

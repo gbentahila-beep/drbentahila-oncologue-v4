@@ -128,7 +128,24 @@ PAGES_AR = [
     "radiotherapie-ou-se-faire-traiter-casablanca",
 ]
 MODELE_FR = "radiotherapie-prix-maroc-casablanca.html"
-CSS_V = "17"
+# Mention médicale du pied de page (YMYL), sur toutes les pages
+AVERT_FR = ("Les informations de ce site sont fournies à titre informatif et ne remplacent pas une consultation "
+            "médicale. Seul un médecin peut établir un diagnostic ou prescrire un traitement adapté à votre situation.")
+AVERT_AR = ("المعلومات الواردة في هذا الموقع مقدَّمة لأغراض إعلامية، ولا تغني عن استشارة طبية. ولا يمكن إلا للطبيب "
+            "تشخيص المرض أو وصف العلاج الملائم لحالتك.")
+
+
+def avertissement_fr():
+    """Pose la mention médicale avant le bas de pied de page de chaque page française (idempotent)."""
+    bloc = f"<p class=ft-avert>{AVERT_FR}</p>"
+    for f in glob.glob("*.html"):
+        s = open(f, encoding="utf-8").read()
+        if "<div class=ft-bottom>" not in s or bloc in s:
+            continue
+        s = re.sub(r"<p class=ft-avert>.*?</p>", "", s)
+        s = s.replace("<div class=ft-bottom>", bloc + "<div class=ft-bottom>", 1)
+        open(f, "w", encoding="utf-8").write(s)
+CSS_V = "18"
 
 WA_FR = ("https://wa.me/212782426808?text=" + quote("Bonjour Dr Bentahila, je souhaite prendre rendez-vous.\n"
                                                     "السلام عليكم دكتورة بنتهيلة، أود حجز موعد.", safe=""))
@@ -206,6 +223,7 @@ TEXTES = {
     "Métastases osseuses": "النقائل العظمية",
     "Lun–Ven · Sur rendez-vous": "من الاثنين إلى الجمعة · بموعد مسبق",
     "Lieux de consultation": "أماكن الاستشارة",
+    AVERT_FR: AVERT_AR,
     "Hôpital Universitaire International Cheikh Khalifa, Casablanca": "المستشفى الجامعي الدولي الشيخ خليفة، الدار البيضاء",
     "Hôpital Général de Casablanca, Sidi Bernoussi": "المستشفى العام بالدار البيضاء، سيدي البرنوصي",
     "© 2026 Dr\xa0Rita Bentahila — Tous droits réservés": f"© 2026 {NOM_AR} — جميع الحقوق محفوظة",
@@ -572,6 +590,7 @@ def seo():
 
 
 def main():
+    avertissement_fr()
     modele = open(MODELE_FR, encoding="utf-8").read()
     i = modele.find("<body")
     i = modele.find(">", i) + 1
