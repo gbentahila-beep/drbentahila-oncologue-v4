@@ -21,14 +21,14 @@ T = [
     redige(mois(DATE)),
     fil_hub("Sarcomes", NOM),
     ('<h1 class="pg-h1">Sarcomes pris en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Les <strong>sarcomes</strong> sont des cancers rares qui naissent des tissus de soutien : graisse, '
      "muscles, os, cartilage. Il en existe de nombreux types, chacun avec ses traitements. Choisissez ci-dessous celui qui "
      "vous concerne pour accéder au guide patient dédié.</p>",
      f'<p class="pg-lead"><strong>{NOM}</strong> سرطانات نادرة تنشأ من الأنسجة الداعمة: الشحم، والعضلات، والعظام، '
      "والغضروف. وتوجد منها أنواع كثيرة، لكل منها علاجاته. اختر أدناه النوع الذي يخصّك للوصول إلى دليل المرضى الخاص به.</p>"),
     ('alt="Sarcomes pris en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<p>La plupart des boules sont bénignes (lipome par exemple). Mais en cas de doute, il est important de faire une IRM "
      "et une biopsie <strong>avant toute opération</strong>, dans une équipe habituée aux sarcomes : une première "
      "chirurgie mal adaptée peut compliquer la suite.</p>",
@@ -64,7 +64,7 @@ D = {
         "ألم في عظم يستمر أو يوقظ من النوم ليلًا، أحيانًا مع انتفاخ.",
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
     "Général de Casablanca (Sidi Bernoussi).":
-        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام للدار البيضاء (سيدي "
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام بالدار البيضاء (سيدي "
         "البرنوصي).",
     "Un cancer rare qui naît des tissus de soutien : graisse, muscle, os ou cartilage.":
         "سرطان نادر ينشأ من الأنسجة الداعمة: الشحم، أو العضلات، أو العظام، أو الغضروف.",

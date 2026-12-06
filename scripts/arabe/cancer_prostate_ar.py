@@ -79,7 +79,7 @@ T = [
      "داخل البروستاتا، لحالات منتقاة.</li>"),
     ('<p>Pour les risques intermédiaire et élevé, une <a href="hormonotherapie-casablanca">hormonothérapie</a> de quelques '
      "mois à quelques années est souvent associée à la radiothérapie.</p>",
-     '<p>بالنسبة للخطر المتوسط والمرتفع، غالبًا ما يُقرن العلاج بالأشعة بـ<a href="hormonotherapie-casablanca">علاج '
+     '<p>بالنسبة للخطر المتوسط والمرتفع، غالبًا ما يُقرن العلاج بالأشعة ب<a href="hormonotherapie-casablanca">علاج '
      "هرموني</a> لمدة تتراوح بين بضعة أشهر وبضع سنوات.</p>"),
     ("<p>L'hormonothérapie est le traitement de base, souvent renforcée par d'autres traitements médicaux. L'objectif est de "
      "contrôler la maladie pendant de longues années. La radiothérapie peut traiter un petit nombre de <a "

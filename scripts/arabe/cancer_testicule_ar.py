@@ -34,7 +34,7 @@ T = [
      "الحيوانات المنوية. التكفّل عبر الصندوق الوطني للضمان الاجتماعي، والتأمين الإجباري عن المرض، والصندوق الوطني "
      "لمنظمات الاحتياط الاجتماعي، والتعاضديات والتأمينات الخاصة.</p>"),
     ('alt="Prise en charge du cancer du testicule à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<li><strong>Est-ce grave ?</strong> C'est l'un des cancers qui se guérissent le mieux : plus de 9 patients sur 10 "
      "guérissent, même aux stades avancés.</li>",
      "<li><strong>هل هو خطير؟</strong> إنه من أكثر السرطانات قابلية للشفاء: يُشفى أكثر من 9 مرضى من كل 10، حتى في "
@@ -53,7 +53,7 @@ T = [
      "البيضاء.</li>"),
     ("<p>Le cancer du testicule se manifeste le plus souvent par une <strong>boule ou un durcissement du testicule</strong>, "
      "souvent indolore, parfois une sensation de lourdeur. Tout changement doit faire consulter rapidement.</p>",
-     "<p>يظهر سرطان الخصية في الغالب بـ<strong>كتلة أو تصلّب في الخصية</strong>، غالبًا غير مؤلم، وأحيانًا بإحساس "
+     "<p>يظهر سرطان الخصية في الغالب ب<strong>كتلة أو تصلّب في الخصية</strong>، غالبًا غير مؤلم، وأحيانًا بإحساس "
      "بالثقل. وكل تغيّر يستوجب الاستشارة بسرعة.</p>"),
     ("<li><strong>Le séminome</strong> : il évolue souvent lentement et est très sensible aux traitements.</li>",
      "<li><strong>الورم المنوي</strong>: يتطور غالبًا ببطء وهو شديد الحساسية للعلاجات.</li>"),

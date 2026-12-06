@@ -66,8 +66,8 @@ T = [
     ("<p>L'objectif est de contrôler la maladie et de préserver la qualité de vie. La chimiothérapie est associée, selon le "
      'profil de la tumeur, à une <a href="therapies-ciblees-casablanca">thérapie ciblée</a> ou à une <a '
      'href="immunotherapie-casablanca">immunothérapie</a>. Les soins de support (nutrition, douleur) sont essentiels.</p>',
-     "<p>الهدف هو السيطرة على المرض والحفاظ على جودة الحياة. ويُقرن العلاج الكيميائي، حسب نمط الورم، بـ<a "
-     'href="therapies-ciblees-casablanca">علاج موجّه</a> أو بـ<a href="immunotherapie-casablanca">علاج مناعي</a>. '
+     "<p>الهدف هو السيطرة على المرض والحفاظ على جودة الحياة. ويُقرن العلاج الكيميائي، حسب نمط الورم، ب<a "
+     'href="therapies-ciblees-casablanca">علاج موجّه</a> أو ب<a href="immunotherapie-casablanca">علاج مناعي</a>. '
      "والرعاية الداعمة (التغذية، والألم) أساسية.</p>"),
     ("<summary><span class=q><span class=nw>Pourrai-je</span> manger normalement après l'opération ?</span></summary>",
      "<summary>هل سأتمكن من الأكل بشكل طبيعي بعد العملية؟</summary>"),

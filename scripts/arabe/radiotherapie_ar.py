@@ -71,7 +71,7 @@ T = ATTRIBUTS + [
      "الفيزيائي الطبي الجرعة. ويتطلب ذلك عادة أسبوعًا إلى أسبوعين.</li>"),
     ("<li><strong>Les séances</strong> : du lundi au vendredi, quelques minutes d'irradiation, sans douleur, pendant "
      "quelques jours à plusieurs semaines selon le cancer. Une image de contrôle vérifie la position.</li>",
-     "<li><strong>الجلسات</strong>: من الإثنين إلى الجمعة، بضع دقائق من التشعيع دون ألم، لمدة تتراوح بين بضعة أيام "
+     "<li><strong>الجلسات</strong>: من الاثنين إلى الجمعة، بضع دقائق من التشعيع دون ألم، لمدة تتراوح بين بضعة أيام "
      "وعدة أسابيع حسب نوع السرطان. وتتحقق صورة مراقبة من الوضعية.</li>"),
     ("<li><strong>Le suivi</strong> : une consultation chaque semaine pendant le traitement, puis des consultations "
      "régulières après.</li>",
@@ -92,7 +92,7 @@ T = ATTRIBUTS + [
      "<p>تسكن في مدينة أخرى أو بلد آخر؟ تتم الاستشارة بالدار البيضاء، ولا يُعطى أي رأي عن بُعد، لا بالهاتف ولا عبر "
      "واتساب. وتحدد لك الكتابة الموعد وقائمة الوثائق التي يجب إحضارها. اطّلع على <a "
      "href=\"radiotherapie-ou-se-faire-traiter-casablanca\">كيف تختار مكان العلاج</a> و<a "
-     "href=\"patients-internationaux\">المرضى القادمون من الخارج</a>.</p>"),
+     "href=\"patients-internationaux\">صفحة المرضى الدوليين</a>.</p>"),
     # prise en charge
     ("<li>Une <strong>demande d'accord préalable</strong> est envoyée à votre caisse (CNSS qui gère l'AMO, CNOPS, FAR, "
      "mutuelle ou assurance privée) avant le début du traitement : une fois l'accord obtenu, vous n'avancez pas les "
@@ -176,7 +176,7 @@ D = {
     "En pratique": "عمليًا",
     # techniques
     "La technique la plus courante : un appareil envoie les rayons depuis l'extérieur du corps.":
-        "التقنية الأكثر شيوعًا: يرسل جهاز الأشعة من خارج الجسم.",
+        "التقنية الأكثر شيوعًا: تُرسَل الأشعة من جهاز خارج الجسم.",
     "Radiothérapie stéréotaxique": "العلاج بالأشعة التجسيمي",
     "Une dose très précise sur une petite tumeur ou une métastase, en quelques séances.":
         "جرعة دقيقة جدًا على ورم صغير أو نقيلة، في بضع جلسات.",

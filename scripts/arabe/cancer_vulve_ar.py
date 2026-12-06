@@ -69,7 +69,7 @@ T = [
      'associée à une <a href="chimiotherapie-casablanca">chimiothérapie</a> est proposée, seule ou avant une chirurgie plus '
      "limitée.</p>",
      '<p>إذا كانت العملية ستُحدث تشويهًا كبيرًا، يُقترح <a href="radiotherapie-externe-casablanca">علاج بالأشعة</a> '
-     'مقرون بـ<a href="chimiotherapie-casablanca">علاج كيميائي</a>، وحده أو قبل جراحة أكثر محدودية.</p>'),
+     'مقرون ب<a href="chimiotherapie-casablanca">علاج كيميائي</a>، وحده أو قبل جراحة أكثر محدودية.</p>'),
     ("<summary><span class=q><span class=nw>Vais-je</span> perdre toute ma vulve ?</span></summary>",
      "<summary>هل سأفقد الفرج كله؟</summary>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> avoir les jambes gonflées ?</span></summary>",

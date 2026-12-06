@@ -75,7 +75,7 @@ T = [
      "<li><strong>إعداد خطة العلاج</strong>: خلال بضعة أيام، يحسب الطبيب والفيزيائي العلاج بدقة.</li>"),
     ("<li><strong>Les séances</strong> : du lundi au vendredi, quelques minutes chacune. Vous êtes seul dans la salle, mais "
      "l'équipe vous voit et vous entend en permanence.</li>",
-     "<li><strong>الجلسات</strong>: من الإثنين إلى الجمعة، بضع دقائق لكل جلسة. تكون وحدك في القاعة، لكن الفريق يراك "
+     "<li><strong>الجلسات</strong>: من الاثنين إلى الجمعة، بضع دقائق لكل جلسة. تكون وحدك في القاعة، لكن الفريق يراك "
      "ويسمعك طوال الوقت.</li>"),
     ("<li><strong>Le suivi</strong> : une consultation chaque semaine pendant le traitement, puis des consultations "
      "régulières après.</li>",
@@ -140,7 +140,7 @@ D = {
     "Non. On ne sent rien pendant la séance, qui dure quelques minutes.":
         "لا. لا تشعر بأي شيء خلال الجلسة، التي تدوم بضع دقائق.",
     "Des séances du lundi au vendredi, pendant quelques jours à quelques semaines selon le cancer, sans hospitalisation.":
-        "جلسات من الإثنين إلى الجمعة، لمدة تتراوح بين بضعة أيام وبضعة أسابيع حسب نوع السرطان، دون مبيت في المستشفى.",
+        "جلسات من الاثنين إلى الجمعة، لمدة تتراوح بين بضعة أيام وبضعة أسابيع حسب نوع السرطان، دون مبيت في المستشفى.",
     # comment
     "Comment fonctionne la radiothérapie externe": "كيف يعمل العلاج بالأشعة الخارجية",
     "Les techniques modernes": "التقنيات الحديثة",
@@ -190,7 +190,7 @@ D = {
         "لا. لا تشعر بأي شيء خلال الجلسة. والآثار الجانبية المحتملة تظهر تدريجيًا وتُعالَج.",
     "Cela dépend du cancer et du but du traitement : d'une seule séance à plusieurs semaines de séances du lundi au "
     "vendredi.":
-        "يتوقف ذلك على نوع السرطان وهدف العلاج: من جلسة واحدة إلى عدة أسابيع من الجلسات من الإثنين إلى الجمعة.",
+        "يتوقف ذلك على نوع السرطان وهدف العلاج: من جلسة واحدة إلى عدة أسابيع من الجلسات من الاثنين إلى الجمعة.",
     "Combien de temps dure une séance ?": "كم تدوم الجلسة؟",
     "Quelques minutes pour l'irradiation elle-même ; comptez 15 à 30 minutes au centre avec l'installation.":
         "بضع دقائق للتشعيع نفسه؛ واحسب من 15 إلى 30 دقيقة في المركز مع التهيئة.",

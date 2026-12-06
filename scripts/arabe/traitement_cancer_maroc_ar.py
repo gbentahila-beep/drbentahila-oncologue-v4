@@ -107,7 +107,7 @@ D = {
     "Le rôle du Dr Bentahila": "دور الدكتورة بنتهيلة",
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca, Hay Hassani) et à "
     "l'Hôpital Général de Casablanca (Sidi Bernoussi).":
-        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء، الحي الحسني) وفي المستشفى العام للدار "
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء، الحي الحسني) وفي المستشفى العام بالدار "
         "البيضاء (سيدي البرنوصي).",
     "Questions fréquentes sur la venue à Casablanca": "أسئلة شائعة حول القدوم إلى الدار البيضاء",
     "Quels documents médicaux apporter ?": "ما الوثائق الطبية التي يجب إحضارها؟",

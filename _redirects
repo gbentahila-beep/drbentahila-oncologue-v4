@@ -39,9 +39,7 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /radiotherapie-vs-casablanca                      /radiotherapie-vs-chimiotherapie-casablanca      301!
 
 # -----------------------------------------------------------------------------
-# === Version arabe SUPPRIMÉE (nov. 2026) ===
-# Toute URL /ar/... est redirigée en 301 vers la page FR équivalente
-# (transfert des liens et de l'ancienneté vers les pages FR).
+# === Version arabe (rétablie, complète depuis le 06/12/2026) ===
 # Pages arabes publiées (servies telles quelles, avant la redirection générale /ar/*)
 /ar/radiotherapie-prix-maroc-casablanca            /ar/radiotherapie-prix-maroc-casablanca.html       200
 /ar/radiotherapie-prix-maroc-casablanca.html       /ar/radiotherapie-prix-maroc-casablanca            301!
@@ -256,8 +254,8 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar                                                /ar/                                             301!
 /ar/                                               /ar/index.html                                   200
 /ar/index.html                                     /ar/                                             301!
-/ar/*.html                                        /:splat                                          301!
-/ar/*                                             /:splat                                          301!
+# Adresse arabe inconnue : page d'erreur arabe (toutes les pages FR ont leur version arabe depuis le 06/12/2026)
+/ar/*                                             /ar/404.html                                     404
 /ar-index.html                                    /ar/                                             301!
 /ar-index                                         /ar/                                             301!
 # -----------------------------------------------------------------------------
@@ -451,12 +449,12 @@ https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.
 /ar-cancer-sein-traitement-casablanca.html        /ar/depistage-cancer-sein-casablanca             301!
 
 # -----------------------------------------------------------------------------
-# CATCH-ALL anciennes URL AR : /ar-xxx → page FR /xxx
+# CATCH-ALL anciennes URL AR : /ar-xxx → page arabe /ar/xxx (toutes les pages ont leur version arabe)
 # DOIT rester APRÈS les aliases courts (sinon ils sont court-circuités).
 # Target extensionless pour éviter chaîne /ar-X.html → /ar/X.html → /ar/X.
 # -----------------------------------------------------------------------------
-/ar-*.html                                        /:splat                                          301!
-/ar-*                                             /:splat                                          301!
+/ar-*.html                                        /ar/:splat                                       301!
+/ar-*                                             /ar/:splat                                       301!
 
 # -----------------------------------------------------------------------------
 # Fusions de pages (refonte nov. 2026)

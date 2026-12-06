@@ -135,7 +135,7 @@ D = {
     "Si l'hypophyse ne produit plus assez d'hormones, un traitement de remplacement est mis en place et suivi par un "
     "endocrinologue.":
         "إذا لم تعد الغدة النخامية تُنتج ما يكفي من الهرمونات، يُوضع علاج تعويضي يتابعه طبيب الغدد الصماء.",
-    "On vous a annoncé un craniopharyngiome ?": f"أُعلن لك عن إصابتك بـ{NOM}؟",
+    "On vous a annoncé un craniopharyngiome ?": f"أُعلن لك عن إصابتك ب{NOM}؟",
     "Protéger la vision est un objectif central. La chirurgie libère souvent les nerfs optiques, et la radiothérapie est "
     "planifiée pour les épargner. La vision est surveillée régulièrement.":
         "حماية البصر هدف أساسي. فالجراحة تحرّر غالبًا الأعصاب البصرية، والعلاج بالأشعة يُخطَّط لتجنيبها. ويُراقَب البصر "

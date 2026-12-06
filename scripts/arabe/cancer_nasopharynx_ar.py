@@ -81,7 +81,7 @@ T = [
     ('<p>La chimiothérapie, associée à une <a href="immunotherapie-casablanca">immunothérapie</a>, permet de contrôler la '
      "maladie. Une nouvelle radiothérapie très précise ou une chirurgie peuvent être discutées pour une récidive "
      "limitée.</p>",
-     '<p>يتيح العلاج الكيميائي، مقرونًا بـ<a href="immunotherapie-casablanca">علاج مناعي</a>، السيطرة على المرض. ويمكن مناقشة '
+     '<p>يتيح العلاج الكيميائي، مقرونًا ب<a href="immunotherapie-casablanca">علاج مناعي</a>، السيطرة على المرض. ويمكن مناقشة '
      "علاج جديد بالأشعة دقيق جدًا أو جراحة لانتكاس محدود.</p>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> perdre l'audition ?</span></summary>",
      "<summary>هل سأفقد السمع؟</summary>"),
@@ -140,7 +140,7 @@ D = {
     "Il est lié au virus Epstein-Barr, un virus très répandu et le plus souvent bénin, qui peut favoriser ce cancer chez "
     "certaines personnes. Des facteurs génétiques et alimentaires (aliments très salés ou conservés) jouent aussi un rôle. "
     "Il peut toucher des adultes jeunes.":
-        f"يرتبط بـ{EBV}، وهو فيروس واسع الانتشار وحميد في الغالب، قد يُسهم في ظهور هذا السرطان لدى بعض الأشخاص. وتؤدي "
+        f"يرتبط ب{EBV}، وهو فيروس واسع الانتشار وحميد في الغالب، قد يُسهم في ظهور هذا السرطان لدى بعض الأشخاص. وتؤدي "
         "عوامل وراثية وغذائية (أطعمة مالحة جدًا أو محفوظة) دورًا أيضًا. وقد يصيب بالغين شبابًا.",
     "Les symptômes du cancer du cavum": "أعراض سرطان الكافوم",
     "Examen du nez avec une petite caméra (nasofibroscopie)": "فحص الأنف بكاميرا صغيرة (تنظير الأنف بالألياف)",
@@ -185,7 +185,7 @@ D = {
         "والحنجرة.",
     "Il est plus fréquent au Maghreb et en Asie, en lien avec le virus Epstein-Barr, des facteurs génétiques et certaines "
     "habitudes alimentaires.":
-        f"هو أكثر شيوعًا في المغرب العربي وآسيا، لارتباطه بـ{EBV}، وبعوامل وراثية وبعض العادات الغذائية.",
+        f"هو أكثر شيوعًا في المغرب العربي وآسيا، لارتباطه ب{EBV}، وبعوامل وراثية وبعض العادات الغذائية.",
     "Rarement. La zone est difficile d'accès et le cancer répond bien à la radiothérapie, qui est le traitement principal.":
         "نادرًا. فالوصول إلى المنطقة صعب، والسرطان يستجيب جيدًا للعلاج بالأشعة، وهو العلاج الرئيسي.",
     "Combien de temps dure le traitement ?": "كم يدوم العلاج؟",

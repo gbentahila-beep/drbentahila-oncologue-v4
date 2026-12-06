@@ -46,7 +46,7 @@ T = [
      'البحث والمنشورات</a><a href="#temoignages">آراء المرضى</a><a href="#infos-pratiques">معلومات عملية</a><a '
      'href="#faq">أسئلة شائعة</a></nav>'),
     ("<div class=aside-rdv><p>Prendre rendez-vous</p><small>Du lundi au vendredi, à Casablanca.</small>",
-     "<div class=aside-rdv><p>احجز موعدًا</p><small>من الإثنين إلى الجمعة، بالدار البيضاء.</small>"),
+     "<div class=aside-rdv><p>احجز موعدًا</p><small>من الاثنين إلى الجمعة، بالدار البيضاء.</small>"),
     # en bref
     ('<h2 id="essentiel">En bref</h2>', '<h2 id="essentiel">باختصار</h2>'),
     ("<li><strong>Formation</strong> : Docteur en médecine et spécialiste en oncologie-radiothérapie (Sorbonne Université, "
@@ -65,7 +65,7 @@ T = [
     ("<li><b>2012 – 2018 · Études de médecine</b><span>Faculté de médecine de l'<strong>Université François-Rabelais</strong> "
      "(Tours). Master 1 de biologie cellulaire, physiologie et pathologie (2016) et stage de recherche clinique à "
      "l'Université Thammasat (Bangkok, 2016).</span></li>",
-     "<li><b>2012 – 2018 · دراسة الطب</b><span>كلية الطب بـ<strong>جامعة فرانسوا رابليه</strong> (تور). ماستر 1 في "
+     "<li><b>2012 – 2018 · دراسة الطب</b><span>كلية الطب ب<strong>جامعة فرانسوا رابليه</strong> (تور). ماستر 1 في "
      "البيولوجيا الخلوية وعلم وظائف الأعضاء وعلم الأمراض (2016)، وتدريب في البحث السريري بجامعة ثاماسات (بانكوك، "
      "2016).</span></li>"),
     ("<li><b>2018 – 2023 · Internat en oncologie-radiothérapie, Sorbonne Université</b><span>Une formation dans les grands "
@@ -81,7 +81,7 @@ T = [
     ("<li><strong>Hôpital Européen Georges-Pompidou</strong> et <strong>Hôpital Saint-Louis</strong>, Paris</li>",
      "<li><strong>المستشفى الأوروبي جورج بومبيدو</strong> و<strong>مستشفى سان لوي</strong>، باريس</li>"),
     ("<li><strong>Centre Hospitalier Universitaire Vaudois (CHUV)</strong>, Lausanne : radiothérapie stéréotaxique</li>",
-     "<li><strong>المركز الاستشفائي الجامعي بفو (CHUV)</strong>، لوزان: العلاج بالأشعة التجسيمي</li>"),
+     "<li><strong>المستشفى الجامعي لكانتون فو (CHUV)</strong>، لوزان: العلاج بالأشعة التجسيمي</li>"),
     ("<li><strong>Hôpital de la Pitié-Salpêtrière</strong>, Paris</li>",
      "<li><strong>مستشفى بيتييه سالبيتريير</strong>، باريس</li>"),
     ("<li><b>2022 · Docteur en médecine, Sorbonne Université</b><span>Thèse réalisée à l'<strong>Institut Curie</strong> sur "
@@ -90,7 +90,7 @@ T = [
      "بالأشعة الاستدراكي الموجَّه بالتصوير بعد جراحة سرطان البروستاتا.</span></li>"),
     ("<li><b>2022 · Certification aux bonnes pratiques de la recherche clinique</b><span>Centre Hospitalier Universitaire "
      "Vaudois (CHUV), Lausanne.</span></li>",
-     "<li><b>2022 · شهادة الممارسات الجيدة في البحث السريري</b><span>المركز الاستشفائي الجامعي بفو (CHUV)، لوزان."
+     "<li><b>2022 · شهادة الممارسات الجيدة في البحث السريري</b><span>المستشفى الجامعي لكانتون فو (CHUV)، لوزان."
      "</span></li>"),
     ("<li><b>2023 · Diplôme d'études spécialisées (DES) d'oncologie-radiothérapie</b><span>Sorbonne Université.</span></li>",
      "<li><b>2023 · شهادة الدراسات المتخصصة (DES) في الأورام والعلاج بالأشعة</b><span>جامعة السوربون.</span></li>"),
@@ -234,7 +234,7 @@ T = [
      "International Cheikh Khalifa Ibn Zaid (Hay Hassani) et à l'Hôpital Général de Casablanca (Sidi Bernoussi), du lundi "
      "au vendredi, sur rendez-vous au +212 7 82 42 68 08. <a href=contact>Prendre rendez-vous</a></p>",
      "<summary>أين تستقبل الدكتورة بنتهيلة المرضى بالدار البيضاء؟</summary><div class=acc-body><p>في المستشفى الجامعي "
-     "الدولي الشيخ خليفة بن زايد (الحي الحسني) وفي المستشفى العام بالدار البيضاء (سيدي البرنوصي)، من الإثنين إلى "
+     "الدولي الشيخ خليفة بن زايد (الحي الحسني) وفي المستشفى العام بالدار البيضاء (سيدي البرنوصي)، من الاثنين إلى "
      f"الجمعة، بموعد مسبق على الرقم {TEL}. <a href=contact>احجز موعدًا</a></p>"),
     ("<summary>Quelles assurances et mutuelles sont acceptées ?</summary><div class=acc-body><p>La radiothérapie et la "
      "chimiothérapie sont prises en charge par la CNSS, l'AMO et la CNOPS, par votre mutuelle (FAR, MGPAP, OMFAM, CMIM, "

@@ -37,7 +37,7 @@ T = [
      "(Sidi Bernoussi).</p>",
      "<p><strong>الدكتورة غيثة بنتهيلة</strong> طبيبة اختصاصية في الأورام والعلاج بالأشعة بالدار البيضاء. تصف العلاج "
      "بالأشعة والعلاجات الدوائية للسرطان وتتابعها (العلاج الكيميائي، والعلاج المناعي، والعلاجات الموجّهة، والعلاج "
-     "الهرموني)، في المستشفى الجامعي الدولي الشيخ خليفة والمستشفى العام للدار البيضاء (سيدي البرنوصي).</p>"),
+     "الهرموني)، في المستشفى الجامعي الدولي الشيخ خليفة والمستشفى العام بالدار البيضاء (سيدي البرنوصي).</p>"),
     # consultation
     q("<span class=nw>Qu'est-ce</span> qu'un oncologue-radiothérapeute ?", "من هو طبيب الأورام والعلاج بالأشعة؟"),
     ("Les cancers de l'adulte : sein, gynécologiques, prostate et urologiques, poumon, ORL, digestifs, tumeurs cérébrales, "
@@ -67,7 +67,7 @@ T = [
      '<a href="radiotherapie-stereotaxique-sbrt-casablanca">radiothérapie stéréotaxique</a>, la '
      '<a href="radiotherapie-igrt-casablanca">radiothérapie guidée par l\'image</a> et la '
      '<a href="curietherapie-casablanca">curiethérapie</a>. Le choix dépend du cancer.',
-     '<a href="radiotherapie-externe-casablanca">العلاج بالأشعة الخارجي</a>، و'
+     '<a href="radiotherapie-externe-casablanca">العلاج بالأشعة الخارجية</a>، و'
      '<a href="radiotherapie-stereotaxique-sbrt-casablanca">العلاج بالأشعة التجسيمي</a>، و'
      '<a href="radiotherapie-igrt-casablanca">العلاج بالأشعة الموجَّه بالصور</a>، و'
      '<a href="curietherapie-casablanca">العلاج الإشعاعي الموضعي</a>. ويتوقف الاختيار على نوع السرطان.'),
@@ -137,7 +137,7 @@ T = [
      "et à l'Hôpital Général de Casablanca (boulevard du Maghreb Arabe, Sidi Bernoussi). Voir la "
      '<a href="contact">page contact</a>.',
      "في المستشفى الجامعي الدولي الشيخ خليفة (كازا أم الربيع، شارع محمد الطيب الناصري، الحي الحسني) والمستشفى العام "
-     'للدار البيضاء (شارع المغرب العربي، سيدي البرنوصي). اطّلع على <a href="contact">صفحة الاتصال</a>.'),
+     'بالدار البيضاء (شارع المغرب العربي، سيدي البرنوصي). اطّلع على <a href="contact">صفحة الاتصال</a>.'),
     ("<dfn>ALD</dfn>", "<dfn>المرض المزمن طويل الأمد (<bdi>ALD</bdi>)</dfn>"),
     ("<dfn>AMO</dfn>", "<dfn>التأمين الإجباري عن المرض (<bdi>AMO</bdi>)</dfn>"),
     ("<dfn>ANAM</dfn>", "<dfn>الوكالة الوطنية للتأمين الصحي (<bdi>ANAM</bdi>)</dfn>"),
@@ -176,7 +176,7 @@ D = {
     "Non, avec la radiothérapie externe : vous pouvez être en contact avec vos proches, y compris les enfants et les "
     "femmes enceintes. Des consignes simples sont données seulement après une curiethérapie par grains permanents de la "
     "prostate.":
-        "لا، مع العلاج بالأشعة الخارجي: يمكنك مخالطة أقاربك، بمن فيهم الأطفال والنساء الحوامل. ولا تُعطى تعليمات بسيطة إلا "
+        "لا، مع العلاج بالأشعة الخارجية: يمكنك مخالطة أقاربك، بمن فيهم الأطفال والنساء الحوامل. ولا تُعطى تعليمات بسيطة إلا "
         "بعد العلاج الإشعاعي الموضعي للبروستاتا بالحبيبات الدائمة.",
     "Quelles techniques existent ?": "ما التقنيات المتوفرة؟",
     "Combien de temps entre la consultation et le début ?": "كم من الوقت بين الاستشارة وبداية العلاج؟",

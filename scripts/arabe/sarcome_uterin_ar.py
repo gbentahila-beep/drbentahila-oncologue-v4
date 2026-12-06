@@ -149,7 +149,7 @@ D = {
         "وإذا كان التشخيص قد تم بعد عملية أولى، فقد تُناقَش جراحة تكميلية أحيانًا.",
     "Les traitements complémentaires": "العلاجات التكميلية",
     "Quand la maladie s'est étendue": "حين يكون المرض قد امتد",
-    "On vient de vous annoncer un sarcome utérin ?": f"أُخبرتِ للتو بإصابتك بـ{NOM}؟",
+    "On vient de vous annoncer un sarcome utérin ?": f"أُخبرتِ للتو بإصابتك ب{NOM}؟",
     "Parce qu'il ressemble beaucoup à un fibrome bénin, à l'échographie comme à l'IRM. C'est l'analyse de l'utérus retiré "
     "qui permet de faire la différence.":
         "لأنها تشبه كثيرًا الورم الليفي الحميد، في التصوير بالصدى كما في الرنين المغناطيسي. وتحليل الرحم المستأصل هو ما "

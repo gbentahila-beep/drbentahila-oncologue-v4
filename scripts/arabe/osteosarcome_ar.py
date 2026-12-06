@@ -98,7 +98,7 @@ T = [
     ("<li><strong>ESTRO — Recommendations on Radiotherapy for Bone and Soft Tissue Sarcomas.</strong> Ce que ça change : "
      "encadre les indications ciblées de radiothérapie externe et de SBRT (marges, tumeur axiale, palliatif).</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): توصيات حول العلاج بالأشعة لساركومات العظام والأنسجة "
-     f"الرخوة.</strong> {CHANGE} تؤطّر الدواعي المحددة للعلاج بالأشعة الخارجي والعلاج بالأشعة التجسيمي (الهوامش، والأورام "
+     f"الرخوة.</strong> {CHANGE} تؤطّر الدواعي المحددة للعلاج بالأشعة الخارجية والعلاج بالأشعة التجسيمي (الهوامش، والأورام "
      "المحورية، والعلاج التلطيفي).</li>"),
     ("<li><strong>OMS / WHO Classification of Tumours of Soft Tissue and Bone (5e édition).</strong> Ce que ça change : "
      "standardise la nomenclature anatomopathologique (sous-types d'ostéosarcome) et l'intégration des marqueurs "
@@ -160,7 +160,7 @@ D = {
     "le membre.":
         "لتقليص الورم، ومعالجة الخلايا السرطانية غير المرئية المحتملة، وتسهيل جراحة تحافظ على الطرف.",
     "Rarement : l'ostéosarcome est peu sensible aux rayons. Elle est réservée à des situations particulières.":
-        f"نادرًا: فـ{NOM} قليلة الحساسية للأشعة. ويُخصَّص لحالات خاصة.",
+        f"نادرًا: ف{NOM} قليلة الحساسية للأشعة. ويُخصَّص لحالات خاصة.",
     "Combien de temps dure le traitement ?": "كم تدوم مدة العلاج؟",
     "En général de 9 à 12 mois au total, chimiothérapie et chirurgie comprises.":
         "عمومًا من 9 إلى 12 شهرًا في المجموع، بما في ذلك العلاج الكيميائي والجراحة.",
@@ -177,7 +177,7 @@ if __name__ == "__main__":
              possibleTreatment=["العلاج الكيميائي متعدد الأدوية قبل الجراحة",
                                 "الجراحة الاستئصالية الواسعة (محافظة أو بالبتر)",
                                 "العلاج الكيميائي المساعد",
-                                "العلاج بالأشعة الخارجي (دواعٍ محددة)",
+                                "العلاج بالأشعة الخارجية (دواعٍ محددة)",
                                 "استئصال النقائل الرئوية القابلة للاستئصال"],
              typicalTest=["الرنين المغناطيسي للجزء المصاب من العظم",
                           "سكانير الصدر المرجعي",

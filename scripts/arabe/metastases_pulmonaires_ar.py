@@ -73,7 +73,7 @@ T = [
      'href="hormonotherapie-casablanca">العلاج الهرموني</a>) هي العلاج الرئيسي.</p>'),
     ('<p>Une <a href="radiotherapie-externe-casablanca">radiothérapie</a> courte peut soulager une toux, un saignement ou '
      "une douleur du thorax.</p>",
-     '<p>يمكن لـ<a href="radiotherapie-externe-casablanca">علاج بالأشعة</a> قصير أن يخفّف السعال، أو النزيف، أو ألم الصدر.'
+     '<p>يمكن ل<a href="radiotherapie-externe-casablanca">علاج بالأشعة</a> قصير أن يخفّف السعال، أو النزيف، أو ألم الصدر.'
      "</p>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> manquer de souffle ?</span></summary>",
      "<summary>هل سأعاني من ضيق التنفس؟</summary>"),

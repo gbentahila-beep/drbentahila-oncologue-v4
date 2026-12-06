@@ -41,7 +41,7 @@ T = [
      "<span class=rdv2-eyebrow>مؤسستان</span><h2 class=rdv2-h2>اختر مكان <span>استشارتك</span></h2>"),
     ("<p class=rdv2-lede>Le Dr Bentahila vous reçoit du <strong>lundi au vendredi</strong>, sur rendez-vous. Choisissez "
      "l'établissement le plus proche de chez vous — l'équipe est joignable au même numéro pour les deux sites.</p>",
-     "<p class=rdv2-lede>تستقبلك الدكتورة بنتهيلة من <strong>الإثنين إلى الجمعة</strong>، بموعد مسبق. اختر المؤسسة "
+     "<p class=rdv2-lede>تستقبلك الدكتورة بنتهيلة من <strong>الاثنين إلى الجمعة</strong>، بموعد مسبق. اختر المؤسسة "
      "الأقرب إلى سكنك، ويمكن الاتصال بالفريق على الرقم نفسه للمؤسستين.</p>"),
     (" Réponse rapide WhatsApp</span>", " ردّ سريع عبر واتساب</span>"),
     (" Confidentialité garantie</span>", " سرية مضمونة</span>"),
@@ -58,7 +58,7 @@ T = [
      "<span>كازا أم الربيع، شارع محمد الطيب الناصري، <strong>الحي الحسني</strong></span>"),
     ("rel=noopener target=_blank>Itinéraire Google Maps</a>", "rel=noopener target=_blank>الاتجاهات على Google Maps</a>"),
     ("<span><strong>Lun – Ven</strong> · Sur rendez-vous</span>",
-     "<span><strong>من الإثنين إلى الجمعة</strong> · بموعد مسبق</span>"),
+     "<span><strong>من الاثنين إلى الجمعة</strong> · بموعد مسبق</span>"),
     (f'title="{H_HOP1}"', 'title="المستشفى الجامعي الدولي الشيخ خليفة بن زايد"'),
     ("<div class=rdv2-card-tag>Sidi Bernoussi · Casablanca</div><h3 class=rdv2-card-n>Hôpital Général de Casablanca</h3>",
      "<div class=rdv2-card-tag>سيدي البرنوصي · الدار البيضاء</div><h3 class=rdv2-card-n>المستشفى العام بالدار البيضاء</h3>"),
@@ -138,7 +138,7 @@ T = [
     # encadrés
     (" Joindre le secrétariat</div>", " التواصل مع الكتابة</div>"),
     ("<span><strong>Lundi au vendredi</strong><br>Consultation sur rendez-vous</span>",
-     "<span><strong>من الإثنين إلى الجمعة</strong><br>الاستشارة بموعد مسبق</span>"),
+     "<span><strong>من الاثنين إلى الجمعة</strong><br>الاستشارة بموعد مسبق</span>"),
     (" Ce que nous demandons</div>", " الوثائق المطلوبة</div>"),
     ("<span>Comptes-rendus médicaux (biopsie)</span>", "<span>التقارير الطبية (الخزعة)</span>"),
     ("<span>Imagerie : IRM, scanner, TEP-scan</span>", "<span>التصوير: الرنين المغناطيسي، السكانير، التصوير المقطعي بالإصدار البوزيتروني (PET)</span>"),

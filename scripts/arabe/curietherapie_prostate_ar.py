@@ -40,7 +40,7 @@ T = [
     ("<strong>Où ?</strong>", "<strong>أين؟</strong>"),
     ('<p>La curiethérapie fait partie des traitements reconnus du <a href="cancer-prostate-casablanca">cancer de la '
      "prostate</a> localisé. Elle est proposée dans trois situations :</p>",
-     '<p>العلاج الإشعاعي الموضعي من العلاجات المعترف بها لـ<a href="cancer-prostate-casablanca">سرطان البروستاتا</a> '
+     '<p>العلاج الإشعاعي الموضعي من العلاجات المعترف بها ل<a href="cancer-prostate-casablanca">سرطان البروستاتا</a> '
      "الموضعي. ويُقترح في ثلاث حالات:</p>"),
     ("<li><strong>Seule</strong>, pour certains cancers localisés de risque faible ou intermédiaire, quand un traitement est "
      "préféré à la surveillance.</li>",

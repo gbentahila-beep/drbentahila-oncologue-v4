@@ -94,7 +94,7 @@ T = [
      'selon le profil de la tumeur, à une <a href="immunotherapie-casablanca">immunothérapie</a>. La radiothérapie peut '
      "soulager une douleur ou un saignement.</p>",
      "<p>الهدف هو السيطرة على المرض أطول مدة ممكنة مع جودة حياة جيدة. ويرتكز العلاج على العلاج الكيميائي، المقرون غالبًا "
-     'بـ<a href="therapies-ciblees-casablanca">علاج موجّه</a>، وحسب نمط الورم، بـ<a href="immunotherapie-casablanca">'
+     'ب<a href="therapies-ciblees-casablanca">علاج موجّه</a>، وحسب نمط الورم، ب<a href="immunotherapie-casablanca">'
      "علاج مناعي</a>. ويمكن للعلاج بالأشعة تخفيف ألم أو نزيف.</p>"),
     ("<summary><span class=q><span class=nw>Pourrai-je</span> encore avoir des enfants ?</span></summary>",
      "<summary>هل سأتمكن من الإنجاب بعد ذلك؟</summary>"),

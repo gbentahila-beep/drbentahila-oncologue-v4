@@ -27,7 +27,7 @@ T = [
      f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › {NOM}'
      "</nav>"),
     ('<h1 class="pg-h1">Cancer du poumon pris en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Il existe deux grands types de <strong>cancer du poumon</strong>, qui ne se traitent pas de la même '
      "façon : le cancer « non à petites cellules », le plus fréquent, et le cancer « à petites cellules ». C'est la biopsie "
      "qui indique le type. Choisissez ci-dessous celui qui vous concerne pour accéder au guide patient dédié.</p>",
@@ -35,7 +35,7 @@ T = [
      "الخلايا»، وهو الأكثر شيوعًا، والسرطان «صغير الخلايا». والخزعة هي التي تحدّد النوع. اختر أدناه النوع الذي يخصّك "
      "للوصول إلى دليل المرضى الخاص به.</p>"),
     ('alt="Cancer du poumon pris en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<li><strong>la chirurgie</strong>, pour les tumeurs découvertes tôt ;</li>",
      "<li><strong>الجراحة</strong>، للأورام المكتشفة مبكرًا؛</li>"),
     ('<li><strong>la radiothérapie</strong>, dont la <a href="radiotherapie-stereotaxique-sbrt-casablanca">radiothérapie '

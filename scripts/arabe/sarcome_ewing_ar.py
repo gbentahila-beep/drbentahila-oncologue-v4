@@ -94,7 +94,7 @@ T = [
     ("<li><strong>ESTRO — Recommendations on Radiotherapy for Bone and Soft Tissue Sarcomas.</strong> Ce que ça change : "
      "encadre les indications de radiothérapie externe (IMRT/VMAT) et d'irradiation pulmonaire totale.</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): توصيات حول العلاج بالأشعة لساركومات العظام والأنسجة "
-     f"الرخوة.</strong> {CHANGE} تؤطّر دواعي العلاج بالأشعة الخارجي (IMRT/VMAT) وتشعيع الرئتين الكلي.</li>"),
+     f"الرخوة.</strong> {CHANGE} تؤطّر دواعي العلاج بالأشعة الخارجية (IMRT/VMAT) وتشعيع الرئتين الكلي.</li>"),
     ("<li><strong>OMS / WHO Classification of Tumours of Soft Tissue and Bone (5e édition).</strong> Ce que ça change : "
      "standardise la classification du sarcome d'Ewing et intègre les marqueurs moléculaires (translocation EWSR1-FLI1 et "
      "variants) dans le diagnostic.</li>",

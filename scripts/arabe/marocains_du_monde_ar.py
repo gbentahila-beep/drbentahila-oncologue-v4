@@ -117,7 +117,7 @@ T = [
      "وبوردو ولوزان، وتستقبل المرضى والعائلات القادمين من الخارج، بالفرنسية أو العربية أو الإنجليزية.</p>"),
     li("Où :", " à l'Hôpital Universitaire International Cheikh Khalifa (Hay Hassani) et à l'Hôpital Général de Casablanca "
        "(Sidi Bernoussi), du lundi au vendredi, sur rendez-vous.",
-       "أين:", " في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) وفي المستشفى العام للدار البيضاء (سيدي البرنوصي)، من "
+       "أين:", " في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) وفي المستشفى العام بالدار البيضاء (سيدي البرنوصي)، من "
        "الاثنين إلى الجمعة، بموعد مسبق."),
     li("Avant de venir :", " le secrétariat vous donne la liste des documents à apporter.",
        "قبل القدوم:", " تسلّمك الكتابة قائمة الوثائق الواجب إحضارها."),
@@ -149,7 +149,7 @@ T = [
 
 D = {
     "Marocains du monde": NOM,
-    "L'essentiel en 30 secondes": "الأساسي في 30 ثانية",
+    "L'essentiel en 30 secondes": "الأهم في 30 ثانية",
     "Trois situations fréquentes": "ثلاث حالات شائعة",
     "Trois situations": "ثلاث حالات",
     "Un parent au Maroc": "أحد الوالدين في المغرب",
@@ -161,7 +161,7 @@ D = {
     "traitement est organisé à l'Hôpital Universitaire International Cheikh Khalifa ou à l'Hôpital Général de Casablanca, "
     "et le suivi est coordonné avec votre médecin à l'étranger si vous y repartez.":
         "لتكون محاطًا بأقاربك خلال العلاج، أو لأنك عائد للاستقرار في المغرب. يُنظَّم العلاج في المستشفى الجامعي الدولي "
-        "الشيخ خليفة أو في المستشفى العام للدار البيضاء، وتُنسَّق المتابعة مع طبيبك في الخارج إن عدت إليه.",
+        "الشيخ خليفة أو في المستشفى العام بالدار البيضاء، وتُنسَّق المتابعة مع طبيبك في الخارج إن عدت إليه.",
     "Vous organisez les soins d'un parent qui vit au Maroc": "تنظّم علاج أحد والديك المقيم في المغرب",
     "Préparer la consultation": "التحضير للاستشارة",
     "Un symptôme vous inquiète ? N'attendez pas les vacances : consultez d'abord votre médecin dans votre pays, puis venez "

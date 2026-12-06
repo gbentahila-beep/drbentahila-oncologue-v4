@@ -40,7 +40,7 @@ T = [
      f"<li><strong>الغراي ({GY})</strong> هو وحدة قياس جرعة الأشعة التي تتلقاها الأنسجة.</li>"),
     ("<li><strong>La dose totale est répartie en séances</strong>, le plus souvent une par jour, du lundi au vendredi : les "
      "cellules saines ont ainsi le temps de se réparer entre deux séances.</li>",
-     "<li><strong>تُوزَّع الجرعة الإجمالية على جلسات</strong>، غالبًا جلسة واحدة في اليوم، من الإثنين إلى الجمعة: فيكون "
+     "<li><strong>تُوزَّع الجرعة الإجمالية على جلسات</strong>، غالبًا جلسة واحدة في اليوم، من الاثنين إلى الجمعة: فيكون "
      "للخلايا السليمة الوقت لإصلاح نفسها بين جلستين.</li>"),
     ("<li><strong>Le nombre de séances</strong> va d'une seule à environ 35, selon le cancer, la zone et le but du "
      "traitement.</li>",
@@ -124,7 +124,7 @@ T = [
      "السرطان.</li>"),
     ('<li><strong>Col de l\'utérus</strong> : le complément de dose est donné par <a '
      'href="curietherapie-gynecologique-casablanca">curiethérapie</a>, au contact de la tumeur.</li>',
-     '<li><strong>عنق الرحم</strong>: تُعطى تكملة الجرعة بـ<a href="curietherapie-gynecologique-casablanca">العلاج '
+     '<li><strong>عنق الرحم</strong>: تُعطى تكملة الجرعة ب<a href="curietherapie-gynecologique-casablanca">العلاج '
      "الإشعاعي الموضعي</a>، ملامسةً للورم.</li>"),
     ("<li><strong>Prostate</strong> : une curiethérapie peut aussi servir de complément à la radiothérapie externe (<a "
      'href="curietherapie-prostate-casablanca">curiethérapie de la prostate</a>).</li>',
@@ -229,7 +229,7 @@ D = {
     "Que signifie 50 Gy en 25 séances ?": "ماذا تعني عبارة 50 غراي في 25 جلسة؟",
     "La dose totale de 50 Gray est répartie en 25 séances de 2 Gray, le plus souvent une par jour du lundi au vendredi, "
     "soit 5 semaines de traitement.":
-        "تُوزَّع الجرعة الإجمالية البالغة 50 غراي على 25 جلسة من 2 غراي، غالبًا جلسة واحدة في اليوم من الإثنين إلى "
+        "تُوزَّع الجرعة الإجمالية البالغة 50 غراي على 25 جلسة من 2 غراي، غالبًا جلسة واحدة في اليوم من الاثنين إلى "
         "الجمعة، أي 5 أسابيع من العلاج.",
     "Répartir la dose permet aux cellules saines de se réparer entre deux séances, mieux que les cellules cancéreuses. La "
     "régularité est importante pour l'efficacité du traitement.":

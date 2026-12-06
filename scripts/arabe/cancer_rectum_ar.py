@@ -59,7 +59,7 @@ T = [
      "<p>يُعطى علاج <strong>قبل الجراحة</strong> لتقليص الورم، وتقليل خطر الانتكاس، وزيادة فرص الحفاظ على العاصرة:</p>"),
     ('<li>une <a href="radiotherapie-externe-casablanca">radiothérapie</a> du bassin, associée à une <a '
      'href="chimiotherapie-casablanca">chimiothérapie</a> en comprimés qui la rend plus efficace ;</li>',
-     '<li><a href="radiotherapie-externe-casablanca">علاج بالأشعة</a> للحوض، مقرون بـ<a href="chimiotherapie-casablanca">'
+     '<li><a href="radiotherapie-externe-casablanca">علاج بالأشعة</a> للحوض، مقرون ب<a href="chimiotherapie-casablanca">'
      "علاج كيميائي</a> على شكل أقراص يجعله أكثر فعالية؛</li>"),
     ("<p>Les traitements médicaux (chimiothérapie, <a href=\"therapies-ciblees-casablanca\">thérapie ciblée</a>, <a "
      'href="immunotherapie-casablanca">immunothérapie</a> selon le profil de la tumeur) visent à contrôler la maladie le '
@@ -67,7 +67,7 @@ T = [
      'href="radiotherapie-stereotaxique-sbrt-casablanca">radiothérapie stéréotaxique</a>.</p>',
      '<p>تهدف العلاجات الدوائية (العلاج الكيميائي، و<a href="therapies-ciblees-casablanca">العلاج الموجّه</a>، و<a '
      'href="immunotherapie-casablanca">العلاج المناعي</a> حسب نمط الورم) إلى السيطرة على المرض أطول مدة ممكنة. ويمكن '
-     'أحيانًا استئصال النقائل القليلة العدد أو علاجها بـ<a href="radiotherapie-stereotaxique-sbrt-casablanca">العلاج '
+     'أحيانًا استئصال النقائل القليلة العدد أو علاجها ب<a href="radiotherapie-stereotaxique-sbrt-casablanca">العلاج '
      "بالأشعة التجسيمي</a>.</p>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> avoir une poche (stomie) ?</span></summary>",
      "<summary>هل سأحمل كيسًا (فغرة)؟</summary>"),

@@ -83,8 +83,8 @@ T = [
     ('<p>Quand les métastases sont peu nombreuses et que l\'état général est bon, une <a '
      'href="radiotherapie-stereotaxique-sbrt-casablanca">radiothérapie stéréotaxique</a>, plus précise et à dose plus '
      'élevée, peut viser un contrôle durable : voir <a href="oligometastases-casablanca">les oligométastases</a>.</p>',
-     '<p>حين تكون النقائل قليلة العدد والحالة العامة جيدة، يمكن لـ<a href="radiotherapie-stereotaxique-sbrt-casablanca">'
-     "العلاج بالأشعة التجسيمي</a>، الأكثر دقة وبجرعة أعلى، أن يستهدف سيطرة دائمة: اطّلع على <a "
+     '<p>حين تكون النقائل قليلة العدد والحالة العامة جيدة، يمكن ل<a href="radiotherapie-stereotaxique-sbrt-casablanca">'
+     "لعلاج بالأشعة التجسيمي</a>، الأكثر دقة وبجرعة أعلى، أن يستهدف سيطرة دائمة: اطّلع على <a "
      'href="oligometastases-casablanca">النقائل القليلة</a>.</p>'),
     ("<p>Ils dépendent de la zone traitée et restent en général légers : fatigue passagère, rougeur de la peau, nausées si "
      "le ventre est dans le champ, gêne pour avaler si l'œsophage l'est. Ils apparaissent pendant le traitement ou dans les "

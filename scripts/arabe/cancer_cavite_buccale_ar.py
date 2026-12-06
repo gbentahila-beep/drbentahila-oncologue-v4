@@ -56,15 +56,15 @@ T = [
      'href="chimiotherapie-casablanca">chimiothérapie</a> quand le risque est le plus élevé. Les techniques modernes de <a '
      'href="radiotherapie-externe-casablanca">radiothérapie</a> protègent au mieux les glandes salivaires.</p>',
      '<p>يُضاف <a href="radiotherapie-apres-chirurgie-casablanca">علاج بالأشعة</a> للعنق حين يكون خطر الانتكاس مرتفعًا '
-     '(هوامش على الحدّ، وعقد لمفاوية مصابة…). ويُقرن غالبًا بـ<a href="chimiotherapie-casablanca">علاج كيميائي</a> حين '
-     'يكون الخطر في أعلى درجاته. وتحمي التقنيات الحديثة لـ<a href="radiotherapie-externe-casablanca">العلاج بالأشعة</a> '
+     '(هوامش على الحدّ، وعقد لمفاوية مصابة…). ويُقرن غالبًا ب<a href="chimiotherapie-casablanca">علاج كيميائي</a> حين '
+     'يكون الخطر في أعلى درجاته. وتحمي التقنيات الحديثة ل<a href="radiotherapie-externe-casablanca">لعلاج بالأشعة</a> '
      "الغدد اللعابية على أفضل وجه.</p>"),
     ('<p>Une radiothérapie associée à une chimiothérapie peut être proposée. Pour certaines petites lésions, une <a '
      'href="curietherapie-casablanca">curiethérapie</a> est parfois possible. Aux stades avancés, l\'<a '
      'href="immunotherapie-casablanca">immunothérapie</a> a aussi une place.</p>',
      '<p>يمكن اقتراح علاج بالأشعة مقرون بعلاج كيميائي. وبالنسبة لبعض الآفات الصغيرة، يكون <a '
-     'href="curietherapie-casablanca">العلاج الإشعاعي الموضعي</a> ممكنًا أحيانًا. وفي المراحل المتقدمة، لـ<a '
-     'href="immunotherapie-casablanca">العلاج المناعي</a> أيضًا مكانة.</p>'),
+     'href="curietherapie-casablanca">العلاج الإشعاعي الموضعي</a> ممكنًا أحيانًا. وفي المراحل المتقدمة، ل<a '
+     'href="immunotherapie-casablanca">لعلاج المناعي</a> أيضًا مكانة.</p>'),
     ("<summary><span class=q><span class=nw>Pourrai-je</span> parler et manger normalement ?</span></summary>",
      "<summary>هل سأتمكن من الكلام والأكل بشكل طبيعي؟</summary>"),
     ("<summary><span class=q><span class=nw>Aurai-je</span> la bouche sèche ?</span></summary>",

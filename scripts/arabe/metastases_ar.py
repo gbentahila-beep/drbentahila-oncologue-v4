@@ -22,14 +22,14 @@ T = [
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › Métastases</nav>',
      f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › {NOM}</nav>'),
     ('<h1 class="pg-h1">Métastases prises en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Une <strong>métastase</strong> est une tumeur qui s\'est formée à distance du cancer d\'origine, '
      "par exemple dans un os, le cerveau ou le poumon. Il existe aujourd'hui de nombreux traitements pour la contrôler et "
      "soulager les symptômes. Choisissez ci-dessous la situation qui vous concerne.</p>",
      '<p class="pg-lead"><strong>النقيلة</strong> ورم تكوّن بعيدًا عن السرطان الأصلي، مثلًا في عظم، أو في الدماغ، أو في '
      "الرئة. وتوجد اليوم علاجات كثيرة للسيطرة عليها وتخفيف الأعراض. اختر أدناه الحالة التي تخصّك.</p>"),
     ('alt="Métastases prises en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ('<h2 id="traitements">Comment <span class=nw>traite-t-on</span> les métastases ?</h2>',
      f'<h2 id="traitements">كيف تُعالَج {NOM}؟</h2>'),
     ("<li><strong>Les traitements médicaux</strong> (chimiothérapie, immunothérapie, thérapie ciblée, hormonothérapie) "
@@ -84,7 +84,7 @@ D = {
         "غالبًا ما تُجمع هذه العلاجات. والهدف هو السيطرة على المرض أطول مدة ممكنة مع الحفاظ على جودة حياتك.",
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
     "Général de Casablanca (Sidi Bernoussi).":
-        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام للدار البيضاء (سيدي "
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام بالدار البيضاء (سيدي "
         "البرنوصي).",
     "Non. De nombreux traitements permettent de contrôler la maladie, parfois pendant des années, et de soulager les "
     "symptômes.":

@@ -81,7 +81,7 @@ T = [
     ('<p><strong>Où et quand ?</strong> À l\'Hôpital Universitaire International Cheikh Khalifa (Hay Hassani) et à '
      "l'Hôpital Général de Casablanca (Sidi Bernoussi), du lundi au vendredi, sur rendez-vous. Voir "
      '<a href="contact">contact et accès</a>.</p>',
-     "<p><strong>أين ومتى؟</strong> في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) والمستشفى العام للدار البيضاء "
+     "<p><strong>أين ومتى؟</strong> في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) والمستشفى العام بالدار البيضاء "
      '(سيدي البرنوصي)، من الاثنين إلى الجمعة، بموعد مسبق. اطّلع على <a href="contact">الاتصال والوصول</a>.</p>'),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Elle vous reçoit dès qu'un "
      "cancer est suspecté ou confirmé, organise le bilan avec vos autres médecins, puis assure les traitements médicaux, la "
@@ -101,7 +101,7 @@ T = [
      "contact</a>. Le secrétariat vous propose une date à l'Hôpital Cheikh Khalifa ou à l'Hôpital Général de "
      "Casablanca.</div>",
      f'<div class="acc-body">عبر الهاتف أو واتساب على الرقم {TEL}، أو عبر <a href="contact">استمارة الاتصال</a>. '
-     "وتقترح عليك الكتابة تاريخًا في مستشفى الشيخ خليفة أو في المستشفى العام للدار البيضاء.</div>"),
+     "وتقترح عليك الكتابة تاريخًا في مستشفى الشيخ خليفة أو في المستشفى العام بالدار البيضاء.</div>"),
     ("<summary><span class=q><span class=nw>Puis-je</span> venir accompagné ?</span></summary>",
      "<summary>هل يمكنني الحضور مع مرافق؟</summary>"),
     ("<li><strong>Institut National du Cancer (INCa)</strong> — Le parcours de soins en cancérologie.</li>",

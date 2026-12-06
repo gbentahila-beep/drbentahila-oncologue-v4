@@ -136,7 +136,7 @@ D = {
         "في أغلب الأحيان في مستشفى النهار، بالتسريب الوريدي أو بالأقراص، مع فترات راحة بين الجلسات. وتعود إلى منزلك في "
         "اليوم نفسه.",
     "Ils dépendent du traitement et varient d'une personne à l'autre. La plupart sont prévenus et bien contrôlés "
-    "aujourd'hui.": "تتوقف على العلاج وتختلف من شخص لآخر. ويمكن اليوم الوقاية من أغلبها والتحكم فيه جيدًا.",
+    "aujourd'hui.": "تتوقف على العلاج وتختلف من شخص لآخر. ويمكن اليوم الوقاية من أغلبها والتحكم فيها جيدًا.",
     "sous chimiothérapie, toute fièvre à 38 °C ou plus est une urgence.":
         "خلال العلاج الكيميائي، كل حمى بدرجة 38 أو أكثر حالة مستعجلة.",
     "Oui, selon votre couverture (CNSS, CNOPS, FAR, mutuelle ou assurance privée), après un accord préalable envoyé avant la "
@@ -230,7 +230,7 @@ D = {
     "Service où le traitement se fait sans hospitalisation, retour à la maison le jour même":
         "مصلحة يتم فيها العلاج دون مبيت، مع العودة إلى المنزل في اليوم نفسه",
     "Mucite": "التهاب الغشاء المخاطي للفم",
-    "Inflammation de la muqueuse de la bouche": "التهاب يصيب الغشاء المخاطي للفم",
+    "Inflammation de la muqueuse de la bouche": "التهاب يصيب بطانة الفم",
     # navigation
     "Immunothérapie": "العلاج المناعي",
     "Traitements médicaux": "العلاجات الدوائية",

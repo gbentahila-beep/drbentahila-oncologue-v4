@@ -113,7 +113,7 @@ D = {
     "Le rôle du Dr Bentahila": "دور الدكتورة بنتهيلة",
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
     "Général de Casablanca (Sidi Bernoussi).":
-        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام للدار البيضاء "
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام بالدار البيضاء "
         "(سيدي البرنوصي).",
     "Un PSA élevé ou une biopsie positive ?": "مستضد بروستاتي نوعي مرتفع أو خزعة إيجابية؟",
     "Questions fréquentes sur les symptômes du cancer de la prostate": f"أسئلة شائعة حول {NOM}",

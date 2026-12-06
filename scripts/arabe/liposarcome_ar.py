@@ -100,7 +100,7 @@ T = [
      "standardise la classification des sous-types de liposarcome et intègre les marqueurs moléculaires (MDM2, FUS-DDIT3) "
      "dans le diagnostic.</li>",
      "<li><strong>منظمة الصحة العالمية (WHO): تصنيف أورام الأنسجة الرخوة والعظام (الطبعة الخامسة).</strong> "
-     f"{CHANGE} توحّد تصنيف الأنواع الفرعية لـ{NOM}، وتدمج الواسمات الجزيئية "
+     f"{CHANGE} توحّد تصنيف الأنواع الفرعية ل{NOM[1:]}، وتدمج الواسمات الجزيئية "
      "(<span class=nw><bdi>MDM2، FUS-DDIT3</bdi></span>) في التشخيص.</li>"),
 ]
 

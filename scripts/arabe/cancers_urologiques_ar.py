@@ -21,14 +21,14 @@ T = [
     redige(mois(DATE)),
     fil_hub("Cancers urologiques", NOM),
     ('<h1 class="pg-h1">Cancers urologiques pris en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Les <strong>cancers urologiques</strong> touchent la prostate, la vessie, le rein ou le testicule. '
      "Chacun a ses propres examens et traitements. Choisissez ci-dessous la localisation qui vous concerne pour accéder au "
      "guide patient dédié.</p>",
      f'<p class="pg-lead">تصيب <strong>{NOM}</strong> البروستاتا، أو المثانة، أو الكلية، أو الخصية. ولكل منها فحوصاته '
      "وعلاجاته الخاصة. اختر أدناه الموضع الذي يخصّك للوصول إلى دليل المرضى الخاص به.</p>"),
     ('alt="Cancers urologiques pris en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ('<a href="#traitements">La place de la radiothérapie</a>', '<a href="#traitements">مكانة العلاج بالأشعة</a>'),
     ("<p>Ces signes ont le plus souvent une cause bénigne, mais ils justifient de consulter un urologue. Voir aussi <a "
      'href="cancer-prostate-symptomes-casablanca">les symptômes du cancer de la prostate</a>.</p>',

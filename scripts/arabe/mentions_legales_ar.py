@@ -40,7 +40,7 @@ T = [
      "<li><strong>العنوان المهني:</strong> المستشفى الجامعي الدولي الشيخ خليفة بن زايد، كازا أم الربيع، شارع محمد الطيب "
      "الناصري، الحي الحسني، الدار البيضاء</li>"),
     ("<li><strong>Établissement secondaire :</strong> Hôpital Général de Casablanca, Sidi Bernoussi, Casablanca</li>",
-     "<li><strong>المؤسسة الثانوية:</strong> المستشفى العام للدار البيضاء، سيدي البرنوصي، الدار البيضاء</li>"),
+     "<li><strong>المؤسسة الثانوية:</strong> المستشفى العام بالدار البيضاء، سيدي البرنوصي، الدار البيضاء</li>"),
     ('<li><strong>Téléphone :</strong> <a href="tel:+212782426808">+212 7 82 42 68 08</a></li>',
      f'<li><strong>الهاتف:</strong> <a href="tel:+212782426808">{TEL}</a></li>'),
     (f"<li><strong>Email :</strong> {MAIL}</li>", f"<li><strong>البريد الإلكتروني:</strong> {MAIL}</li>"),

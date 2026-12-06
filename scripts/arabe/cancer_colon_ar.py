@@ -72,13 +72,13 @@ T = [
      'repose sur la chimiothérapie, associée selon le profil de la tumeur à une <a href="therapies-ciblees-casablanca">'
      'thérapie ciblée</a> ou remplacée par une <a href="immunotherapie-casablanca">immunothérapie</a>.</p>',
      "<p>الهدف هو السيطرة على المرض أطول مدة ممكنة مع جودة حياة جيدة. ويرتكز العلاج على العلاج الكيميائي، المقرون حسب "
-     'نمط الورم بـ<a href="therapies-ciblees-casablanca">علاج موجّه</a>، أو المعوَّض بـ<a href="immunotherapie-casablanca">'
+     'نمط الورم ب<a href="therapies-ciblees-casablanca">علاج موجّه</a>، أو المعوَّض ب<a href="immunotherapie-casablanca">'
      "علاج مناعي</a>.</p>"),
     ('<p>Quand il n\'y a que quelques <a href="metastases-casablanca">métastases</a>, au foie ou aux poumons, elles peuvent '
      'parfois être retirées par chirurgie ou traitées par <a href="radiotherapie-stereotaxique-sbrt-casablanca">'
      "radiothérapie stéréotaxique</a>, avec l'objectif d'un contrôle durable.</p>",
      '<p>حين لا توجد سوى بعض <a href="metastases-casablanca">النقائل</a>، في الكبد أو الرئتين، يمكن أحيانًا استئصالها '
-     'جراحيًا أو علاجها بـ<a href="radiotherapie-stereotaxique-sbrt-casablanca">العلاج بالأشعة التجسيمي</a>، بهدف سيطرة '
+     'جراحيًا أو علاجها ب<a href="radiotherapie-stereotaxique-sbrt-casablanca">العلاج بالأشعة التجسيمي</a>، بهدف سيطرة '
      "دائمة.</p>"),
     ("<summary><span class=q><span class=nw>Vais-je</span> avoir une poche (stomie) ?</span></summary>",
      "<summary>هل سأحمل كيسًا (فغرة)؟</summary>"),

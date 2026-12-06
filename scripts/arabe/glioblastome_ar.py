@@ -51,7 +51,7 @@ T = [
      'semaines, associée à une <a href="chimiotherapie-casablanca">chimiothérapie</a> en comprimés. La chimiothérapie est '
      "ensuite poursuivie seule pendant plusieurs mois.</p>",
      '<p>بعد بضعة أسابيع من العملية يبدأ العلاج المرجعي: <a href="radiotherapie-externe-casablanca">علاج بالأشعة</a> '
-     'للدماغ، في جلسات يومية لمدة 6 أسابيع تقريبًا، مقرون بـ<a href="chimiotherapie-casablanca">علاج كيميائي</a> على شكل '
+     'للدماغ، في جلسات يومية لمدة 6 أسابيع تقريبًا، مقرون ب<a href="chimiotherapie-casablanca">علاج كيميائي</a> على شكل '
      "أقراص. ثم يُواصَل العلاج الكيميائي وحده لعدة أشهر.</p>"),
     ("<p>Plusieurs options peuvent être discutées : nouvelle opération, nouvelle radiothérapie très précise, <a "
      'href="therapies-ciblees-casablanca">thérapie ciblée</a> ou chimiothérapie, selon la situation.</p>',
@@ -144,7 +144,7 @@ D = {
         "يمكن لبعض الأدوية تقليل الانتفاخ حول الورم أو الوقاية من نوبات الصرع. والعلاج الطبيعي، وتقويم النطق، والدعم "
         "النفسي جزء من التكفّل.",
     "En cas de récidive": "في حالة الانتكاس",
-    "On vient de vous annoncer un glioblastome ?": f"أُعلن لك للتو عن إصابتك بـ{NOM}؟",
+    "On vient de vous annoncer un glioblastome ?": f"أُعلن لك للتو عن إصابتك ب{NOM}؟",
     "La tumeur et la radiothérapie peuvent affecter la mémoire, la concentration ou l'humeur. Les techniques modernes "
     "limitent ces effets, et un accompagnement cognitif peut être proposé.":
         "قد يؤثر الورم والعلاج بالأشعة على الذاكرة أو التركيز أو المزاج. وتحدّ التقنيات الحديثة من هذه الآثار، ويمكن "

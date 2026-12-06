@@ -29,7 +29,7 @@ T = [
      f'<p class="pg-lead">{NOM} بالدار البيضاء: تخفيف الألم بالعلاج بالأشعة، والوقاية من الكسور، وعلاجات السرطان '
      "الأصلي.</p>"),
     ('alt="Prise en charge des métastases osseuses à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<li><strong>De quoi s'agit-il ?</strong> Des localisations dans les os d'un cancer qui a commencé ailleurs (sein, "
      "prostate, poumon, rein, thyroïde…). Ce n'est pas un cancer de l'os.</li>",
      "<li><strong>ما هي؟</strong> مواضع في العظام لسرطان بدأ في مكان آخر (الثدي، أو البروستاتا، أو الرئة، أو الكلية، أو "
@@ -59,7 +59,7 @@ T = [
     ('<p>Quand les métastases sont peu nombreuses, la <a href="radiotherapie-stereotaxique-sbrt-casablanca">radiothérapie '
      'stéréotaxique</a>, très précise, peut viser un contrôle durable (voir <a href="oligometastases-casablanca">'
      "oligométastases</a>).</p>",
-     '<p>حين تكون النقائل قليلة العدد، يمكن لـ<a href="radiotherapie-stereotaxique-sbrt-casablanca">العلاج بالأشعة '
+     '<p>حين تكون النقائل قليلة العدد، يمكن ل<a href="radiotherapie-stereotaxique-sbrt-casablanca">لعلاج بالأشعة '
      'التجسيمي</a>، الدقيق جدًا، أن يستهدف سيطرة دائمة (انظر <a href="oligometastases-casablanca">النقائل القليلة</a>).'
      "</p>"),
     ('<p>Les traitements du cancer d\'origine (<a href="hormonotherapie-casablanca">hormonothérapie</a>, <a '

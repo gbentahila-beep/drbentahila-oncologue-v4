@@ -66,7 +66,7 @@ T = [
      'surtout sur la <a href="chimiotherapie-casablanca">chimiothérapie</a>, parfois associée à l\'<a '
      'href="immunotherapie-casablanca">immunothérapie</a>.</li>',
      "<li><strong>ثلاثي السلبية</strong>: الورم ليس حساسًا للهرمونات ولا إيجابيًا لـ HER2. ويرتكز العلاج أساسًا على <a "
-     'href="chimiotherapie-casablanca">العلاج الكيميائي</a>، المقرون أحيانًا بـ<a href="immunotherapie-casablanca">'
+     'href="chimiotherapie-casablanca">العلاج الكيميائي</a>، المقرون أحيانًا ب<a href="immunotherapie-casablanca">'
      "العلاج المناعي</a>.</li>"),
     ("<p>Le stade décrit l'étendue de la maladie. Le cancer est dit <strong>localisé</strong> lorsqu'il reste dans le sein, "
      "avec ou sans atteinte des ganglions de l'aisselle. Il est dit <strong>métastatique</strong> lorsqu'il s'est étendu à "

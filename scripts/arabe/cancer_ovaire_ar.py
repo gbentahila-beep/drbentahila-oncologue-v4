@@ -48,12 +48,12 @@ T = [
      "chirurgie</strong>, ou en partie <strong>avant</strong>, pour réduire la maladie et rendre l'opération plus complète. "
      'Elle peut être associée à une <a href="therapies-ciblees-casablanca">thérapie ciblée</a>.</p>',
      "<p>هو ضروري في جميع الحالات تقريبًا. وحسب امتداد المرض، يُعطى <strong>بعد الجراحة</strong>، أو جزئيًا "
-     "<strong>قبلها</strong>، لتقليص المرض وجعل العملية أشمل. ويمكن أن يُقرن بـ<a href=\"therapies-ciblees-casablanca\">علاج "
+     "<strong>قبلها</strong>، لتقليص المرض وجعل العملية أشمل. ويمكن أن يُقرن ب<a href=\"therapies-ciblees-casablanca\">علاج "
      "موجّه</a>.</p>"),
     ("<p>Plusieurs traitements restent possibles, choisis selon le délai écoulé depuis le dernier traitement. La <a "
      'href="radiotherapie-cancer-casablanca">radiothérapie</a> a une place limitée, surtout pour soulager une douleur ou '
      "un saignement.</p>",
-     "<p>تظل عدة علاجات ممكنة، تُختار حسب المدة التي مرّت منذ آخر علاج. ولـ<a href=\"radiotherapie-cancer-casablanca\">العلاج "
+     "<p>تظل عدة علاجات ممكنة، تُختار حسب المدة التي مرّت منذ آخر علاج. ول<a href=\"radiotherapie-cancer-casablanca\">لعلاج "
      "بالأشعة</a> مكانة محدودة، خاصة لتخفيف ألم أو نزيف.</p>"),
     ("<summary><span class=q>Pourquoi <span class=nw>n'a-t-on</span> pas découvert ce cancer plus tôt ?</span></summary>",
      "<summary>لماذا لم يُكتشف هذا السرطان مبكرًا؟</summary>"),

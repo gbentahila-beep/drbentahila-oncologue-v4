@@ -61,7 +61,7 @@ T = [
     ("<p>Pour certaines formes fréquentes, après l'ablation complète de la thyroïde, un traitement par <strong>iode "
      "radioactif</strong> (une capsule à avaler) détruit les cellules thyroïdiennes restantes. Il nécessite une courte "
      "hospitalisation en chambre protégée et un régime pauvre en iode les semaines précédentes.</p>",
-     "<p>بالنسبة لبعض الأشكال الشائعة، وبعد الاستئصال الكامل للغدة الدرقية، يُتلف علاج بـ<strong>اليود المشع</strong> "
+     "<p>بالنسبة لبعض الأشكال الشائعة، وبعد الاستئصال الكامل للغدة الدرقية، يُتلف علاج ب<strong>اليود المشع</strong> "
      "(كبسولة تُبلع) خلايا الغدة الدرقية المتبقية. ويتطلب مبيتًا قصيرًا في المستشفى في غرفة محمية، ونظامًا غذائيًا فقيرًا "
      "باليود في الأسابيع السابقة.</p>"),
     ('<p>La <a href="radiotherapie-externe-casablanca">radiothérapie externe</a> et les <a '

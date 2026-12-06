@@ -21,14 +21,14 @@ T = [
     redige(mois(DATE)),
     fil_hub("Tumeurs cérébrales", NOM),
     ('<h1 class="pg-h1">Tumeurs cérébrales prises en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Les <strong>tumeurs cérébrales</strong> regroupent des maladies très différentes : certaines sont '
      "cancéreuses, beaucoup sont bénignes, d'autres sont des métastases d'un cancer situé ailleurs. Choisissez ci-dessous "
      "la situation qui vous concerne pour accéder au guide patient dédié.</p>",
      f'<p class="pg-lead">تضم <strong>{NOM}</strong> أمراضًا مختلفة جدًا: بعضها سرطاني، وكثير منها حميد، وبعضها الآخر '
      "نقائل لسرطان موجود في مكان آخر. اختر أدناه الحالة التي تخصّك للوصول إلى دليل المرضى الخاص بها.</p>"),
     ('alt="Tumeurs cérébrales prises en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Pour les tumeurs cérébrales, "
      "elle réalise la radiothérapie, dont la radiothérapie stéréotaxique, et prescrit la chimiothérapie lorsqu'elle est "
      "indiquée, en lien avec votre neurochirurgien et votre neurologue. ",
@@ -66,7 +66,7 @@ D = {
         "في حالة علامة مفاجئة (شلل، أو اضطراب في الكلام، أو نوبة)، توجّه إلى المستعجلات دون انتظار.",
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
     "Général de Casablanca (Sidi Bernoussi).":
-        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام للدار البيضاء (سيدي "
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) والمستشفى العام بالدار البيضاء (سيدي "
         "البرنوصي).",
     "Non. Beaucoup sont bénignes, comme la plupart des méningiomes, des schwannomes ou des adénomes de l'hypophyse.":
         "لا. فكثير منها حميد، مثل أغلب الأورام السحائية، والأورام الشفانية، والأورام الغدية النخامية.",

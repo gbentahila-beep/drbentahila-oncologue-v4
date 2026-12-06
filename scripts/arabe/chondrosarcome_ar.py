@@ -92,7 +92,7 @@ T = [
     ("<li><strong>ESTRO — Recommendations on Radiotherapy for Bone and Soft Tissue Sarcomas.</strong> Ce que ça change : "
      "encadre les indications limitées de radiothérapie externe (IMRT/VMAT) et la gestion des marges insuffisantes.</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): توصيات حول العلاج بالأشعة لساركومات العظام والأنسجة "
-     f"الرخوة.</strong> {CHANGE} تؤطّر الدواعي المحدودة للعلاج بالأشعة الخارجي (المعدَّل الشدة) وتدبير الهوامش غير "
+     f"الرخوة.</strong> {CHANGE} تؤطّر الدواعي المحدودة للعلاج بالأشعة الخارجية (المعدَّل الشدة) وتدبير الهوامش غير "
      "الكافية.</li>"),
     ("<li><strong>OMS / WHO Classification of Tumours of Soft Tissue and Bone (5e édition).</strong> Ce que ça change : "
      "standardise la classification des sous-types de chondrosarcome (conventionnel, dédifférencié, mésenchymateux, à "

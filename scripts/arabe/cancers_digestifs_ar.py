@@ -21,14 +21,14 @@ T = [
     redige(mois(DATE)),
     fil_hub("Cancers digestifs", NOM),
     ('<h1 class="pg-h1">Cancers digestifs pris en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Les <strong>cancers digestifs</strong> touchent le côlon, le rectum, l\'estomac, l\'œsophage, le '
      "foie ou le pancréas. Chacun a ses propres examens et traitements. Choisissez ci-dessous la localisation qui vous "
      "concerne pour accéder au guide patient dédié.</p>",
      f'<p class="pg-lead">تصيب <strong>{NOM}</strong> القولون، أو المستقيم، أو المعدة، أو المريء، أو الكبد، أو البنكرياس. '
      "ولكل منها فحوصاته وعلاجاته الخاصة. اختر أدناه الموضع الذي يخصّك للوصول إلى دليل المرضى الخاص به.</p>"),
     ('alt="Cancers digestifs pris en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Pour les cancers digestifs, elle "
      "prescrit les traitements médicaux (chimiothérapie, immunothérapie, thérapie ciblée) et la radiothérapie lorsqu'elle "
      "est utile. Elle travaille en lien avec votre gastro-entérologue, votre chirurgien et votre hépatologue. ",

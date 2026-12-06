@@ -124,7 +124,7 @@ D = {
     "Le rôle du Dr Bentahila": "دور الدكتورة بنتهيلة",
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca) et à l'Hôpital "
     "Général de Casablanca (Sidi Bernoussi).":
-        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) وفي المستشفى العام للدار البيضاء "
+        "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء) وفي المستشفى العام بالدار البيضاء "
         "(سيدي البرنوصي).",
     "Questions fréquentes des patients venant d'Afrique": "أسئلة شائعة لدى المرضى القادمين من إفريقيا",
     "Comment se faire soigner d'un cancer au Maroc depuis l'Afrique ?": "كيف أتعالج من السرطان في المغرب انطلاقًا من إفريقيا؟",

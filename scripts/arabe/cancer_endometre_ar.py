@@ -98,7 +98,7 @@ T = [
      "(2020-2023).</strong> Ce que ça change : introduction officielle de la <strong>classification moléculaire</strong> "
      "(POLEmut, MMRd, NSMP, p53abn) qui guide les indications adjuvantes (désescalade ou escalade).</li>",
      "<li><strong>الجمعيات الأوروبية لأورام النساء والعلاج بالأشعة وعلم الأمراض (<span class=nw><bdi>ESGO / ESTRO / ESP</bdi></span>): إرشادات "
-     "التكفّل بمريضات سرطانة بطانة الرحم (2020-2023).</strong> ما الذي تغيّره: الإدراج الرسمي لـ<strong>التصنيف "
+     "التكفّل بمريضات سرطانة بطانة الرحم (2020-2023).</strong> ما الذي تغيّره: الإدراج الرسمي ل<strong>لتصنيف "
      "الجزيئي</strong> (<bdi>POLEmut, MMRd, NSMP, p53abn</bdi>) الذي يوجّه دواعي العلاج المساعد (تخفيفه أو "
      "تكثيفه).</li>"),
     ("<li><strong>ESMO — Endometrial Cancer Clinical Practice Guidelines.</strong> Ce que ça change : encadre l'utilisation "

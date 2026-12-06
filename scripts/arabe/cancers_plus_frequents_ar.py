@@ -145,7 +145,7 @@ T = [
      "الجرّاحين وأطبائك الآخرين.</p>"),
     ("<li><strong>Où :</strong> à l'Hôpital Universitaire International Cheikh Khalifa (Hay Hassani) et à l'Hôpital "
      "Général de Casablanca (Sidi Bernoussi).</li>",
-     "<li><strong>أين:</strong> في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) والمستشفى العام للدار البيضاء "
+     "<li><strong>أين:</strong> في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) والمستشفى العام بالدار البيضاء "
      "(سيدي البرنوصي).</li>"),
     ("<li><strong>Prise en charge :</strong> pour la radiothérapie et la chimiothérapie, une demande d'accord préalable "
      "est envoyée à votre caisse (CNSS qui gère l'AMO, CNOPS, FAR, mutuelle ou assurance privée) avant de commencer. La "

@@ -29,7 +29,7 @@ T = [
      f'<p class="pg-lead">{NOM} بالدار البيضاء: العلاج بالأشعة التجسيمي، وتقوية الفقرة، وعلامات الحالة المستعجلة. '
      "الدكتورة غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة.</p>"),
     ('alt="Prise en charge des métastases vertébrales à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ("<li><strong>De quoi s'agit-il ?</strong> Des localisations dans les vertèbres d'un cancer qui a commencé ailleurs "
      "(sein, prostate, poumon, rein…). La colonne est l'endroit le plus fréquent des métastases osseuses.</li>",
      "<li><strong>ما هي؟</strong> مواضع في الفقرات لسرطان بدأ في مكان آخر (الثدي، أو البروستاتا، أو الرئة، أو الكلية…). "

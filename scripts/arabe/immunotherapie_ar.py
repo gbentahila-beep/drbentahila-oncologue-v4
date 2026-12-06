@@ -128,7 +128,7 @@ D = {
     # effets
     "L'immunothérapie est souvent mieux tolérée qu'une chimiothérapie. Mais en stimulant le système immunitaire, elle peut "
     "provoquer une inflammation de certains organes, parfois des mois après le début du traitement :":
-        "يُتحمَّل العلاج المناعي غالبًا أفضل من العلاج الكيميائي. لكنه، بتحفيزه للجهاز المناعي، قد يسبّب التهابًا في "
+        "غالبًا ما يكون تحمّل العلاج المناعي أفضل من تحمّل العلاج الكيميائي. لكنه، بتحفيزه للجهاز المناعي، قد يسبّب التهابًا في "
         "بعض الأعضاء، أحيانًا بعد أشهر من بدء العلاج:",
     "Organe": "العضو",
     "Signes à signaler": "علامات يجب الإبلاغ عنها",
@@ -168,7 +168,7 @@ D = {
         "علاج يعيد تنشيط الجهاز المناعي ليدمّر الخلايا الورمية",
     "Agence Nationale de l'Assurance Maladie — étudie les demandes pour des traitements non couverts, comme "
     "l'immunothérapie":
-        "الوكالة الوطنية للتأمين الصحي: تدرس طلبات العلاجات غير المغطاة، مثل العلاج المناعي",
+        "هيئة تدرس طلبات التكفّل بالعلاجات غير المغطاة، مثل العلاج المناعي",
 }
 
 

@@ -53,7 +53,7 @@ T = [
      "ومدتها. وقد تُطلب فحوصات تكميلية في عين المكان.</li>"),
     ("<li><strong>Le traitement</strong>, à l'Hôpital Universitaire International Cheikh Khalifa (Hay Hassani) ou à "
      "l'Hôpital Général de Casablanca (Sidi Bernoussi).</li>",
-     "<li><strong>العلاج</strong>، في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) أو في المستشفى العام للدار البيضاء "
+     "<li><strong>العلاج</strong>، في المستشفى الجامعي الدولي الشيخ خليفة (الحي الحسني) أو في المستشفى العام بالدار البيضاء "
      "(سيدي البرنوصي).</li>"),
     ("<li><strong>Le retour</strong> : un compte rendu détaillé pour votre médecin et le calendrier des contrôles, qui "
      "peuvent souvent être faits dans votre pays.</li>",

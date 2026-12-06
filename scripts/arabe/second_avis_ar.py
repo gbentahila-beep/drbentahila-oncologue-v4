@@ -21,7 +21,7 @@ T = ATTRIBUTS[:1] + [
     redige(mois(DATE)),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="articles-cancer-casablanca">Articles</a> › Deuxième avis '
      'en cancérologie</nav>',
-     '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="articles-cancer-casablanca">المقالات</a> › الرأي '
+     '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="articles-cancer-casablanca">مقالات</a> › الرأي '
      'الطبي الثاني في طب الأورام</nav>'),
     ('<h1 class="pg-h1">Deuxième avis (second avis) en cancérologie à Casablanca : pourquoi, quand, comment ?</h1>',
      '<h1 class="pg-h1">الرأي الطبي الثاني في طب الأورام بالدار البيضاء: لماذا، ومتى، وكيف؟</h1>'),
@@ -59,7 +59,7 @@ T = ATTRIBUTS[:1] + [
      "<p>يُستقبل المرضى الذين يعيشون في الخارج للاستشارة بالدار البيضاء. اطّلع على دليل <a "
      "href=\"marocains-du-monde-cancer-casablanca\">مغاربة العالم</a>، ودليل <a "
      "href=\"patients-africains-cancer-maroc\">المرضى القادمين من إفريقيا</a>، وصفحة <a "
-     "href=\"patients-internationaux\">المرضى القادمون من الخارج</a>.</p>"),
+     "href=\"patients-internationaux\">المرضى الدوليين</a>.</p>"),
     # rôle
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Elle donne des deuxièmes avis sur "
      "les traitements médicaux comme sur la radiothérapie, après relecture complète du dossier et consultation, et rédige un "
@@ -106,7 +106,7 @@ D = {
     "Et après ?": "وبعد ذلك؟",
     "Questions fréquentes sur le deuxième avis": "أسئلة شائعة حول الرأي الطبي الثاني",
     "Sources": "المراجع",
-    "Guide patient": "دليل المريض",
+    "Guide patient": "دليل المرضى",
     # quand
     "avant de commencer un traitement lourd ou long ;": "قبل بدء علاج ثقيل أو طويل؛",
     "quand plusieurs options sont possibles (par exemple chirurgie ou radiothérapie pour la prostate) ;":
@@ -145,7 +145,7 @@ D = {
     "C'est une démarche courante en cancérologie. Le compte rendu du deuxième avis peut d'ailleurs lui être transmis.":
         "إنه إجراء شائع في طب الأورام. ويمكن أيضًا تسليمه تقرير الرأي الطبي الثاني.",
     "Non, s'il est organisé rapidement : il est en général obtenu en quelques jours.":
-        "لا، إذا نُظّم بسرعة: فهو يُحصل عليه عادة في بضعة أيام.",
+        "لا، إذا نُظّم بسرعة: إذ يمكن الحصول عليه عادة في بضعة أيام.",
     "Pas forcément. Le Dr Bentahila, formée à l'Institut Gustave Roussy et à l'Institut Curie, donne des deuxièmes avis en "
     "consultation à Casablanca, à partir des mêmes recommandations internationales. Elle n'exerce pas dans ces instituts : "
     "l'avis est donné à Casablanca, avec votre dossier complet.":
@@ -171,5 +171,5 @@ D = {
 
 
 if __name__ == "__main__":
-    page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", "المقالات", "الرأي الطبي الثاني في طب الأورام"],
+    page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", "مقالات", "الرأي الطبي الثاني في طب الأورام"],
          optionnels=dict(GABARIT, **ETIQUETTES))

@@ -21,7 +21,7 @@ T = [
     redige(mois(DATE)),
     fil_hub("Cancers ORL", NOM),
     ('<h1 class="pg-h1">Cancers ORL (tête et cou) pris en charge à Casablanca</h1>',
-     f'<h1 class="pg-h1">التكفّل بـ{NOM} (الرأس والعنق) بالدار البيضاء</h1>'),
+     f'<h1 class="pg-h1">التكفّل ب{NOM} (الرأس والعنق) بالدار البيضاء</h1>'),
     ('<p class="pg-lead">Les <strong>cancers ORL</strong>, ou cancers de la tête et du cou, touchent la bouche, la gorge, le '
      "larynx, le cavum (arrière du nez) ou la thyroïde. Chacun a ses propres examens et traitements. Choisissez ci-dessous "
      "la localisation qui vous concerne pour accéder au guide patient dédié.</p>",
@@ -29,7 +29,7 @@ T = [
      "الأنفي (خلف الأنف)، أو الغدة الدرقية. ولكل منها فحوصاته وعلاجاته الخاصة. اختر أدناه الموضع الذي يخصّك للوصول إلى "
      "دليل المرضى الخاص به.</p>"),
     ('alt="Cancers ORL (tête et cou) pris en charge à Casablanca par Dr Rita Bentahila"',
-     f'alt="التكفّل بـ{NOM} (الرأس والعنق) بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
+     f'alt="التكفّل ب{NOM} (الرأس والعنق) بالدار البيضاء لدى الدكتورة غيثة بنتهيلة"'),
     ('<li>une <a href="ganglion-gonfle-cancer-casablanca">boule dans le cou</a> ;</li>',
      '<li><a href="ganglion-gonfle-cancer-casablanca">كتلة في العنق</a>؛</li>'),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Pour les cancers ORL, elle "
