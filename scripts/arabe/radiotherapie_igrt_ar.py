@@ -31,7 +31,7 @@ T = [
      "d'effets secondaires.</p>", f'<p class="pg-lead">{LEAD}</p>'),
     ("alt=\"Radiothérapie guidée par l'image (IGRT) à Casablanca par Dr Rita Bentahila\"",
      f'alt="{NOM} بالدار البيضاء مع د. غيثة بنتهيلة"'),
-    ("<strong>Est-ce contraignant ?</strong>", "<strong>هل هو مُرهِق؟</strong>"),
+    ("<strong>Est-ce contraignant ?</strong>", "<strong>هل هو مزعج؟</strong>"),
     ("<strong>Par où commencer ?</strong>", "<strong>من أين أبدأ؟</strong>"),
     ('data-label="Avantage"', 'data-label="الميزة"'),
     ('data-label="Pour vous"', 'data-label="بالنسبة لك"'),
@@ -87,7 +87,7 @@ D = {
         "يقوم العلاج بالأشعة الموجَّه بالصور على التحقق بواسطة صورة، قبل كل جلسة، من أن الورم يوجد بالضبط في المكان "
         "المتوقع.",
     "À traiter avec une précision de l'ordre du millimètre, et donc à mieux protéger les organes voisins.":
-        "إلى العلاج بدقة تصل إلى المليمتر، وبالتالي إلى حماية الأعضاء المجاورة بشكل أفضل.",
+        "يسمح بالعلاج بدقة تصل إلى المليمتر، وبالتالي بحماية الأعضاء المجاورة بشكل أفضل.",
     "Non : l'image ne prend que quelques instants, sans douleur.": "لا: لا تستغرق الصورة سوى لحظات، دون ألم.",
     "Le guidage par l'image fait partie du traitement de radiothérapie et suit les mêmes règles : accord préalable, taux "
     "selon votre couverture.":

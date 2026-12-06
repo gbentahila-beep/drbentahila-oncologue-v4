@@ -54,7 +54,7 @@ T = [
     ("<p>Le <strong>Gray</strong>, noté <strong>Gy</strong>, mesure l'énergie des rayons absorbée par les tissus : un Gray "
      "correspond à un joule absorbé par kilogramme. Il porte le nom d'un physicien britannique, Louis Harold Gray.</p>",
      f"<p><strong>الغراي</strong>، ورمزه <strong>{GY}</strong>، يقيس طاقة الأشعة التي تمتصها الأنسجة: غراي واحد يعادل "
-     "جول واحدًا ممتصًّا لكل كيلوغرام. ويحمل اسم فيزيائي بريطاني هو لويس هارولد غراي.</p>"),
+     "جولًا واحدًا ممتصًّا لكل كيلوغرام. ويحمل اسم فيزيائي بريطاني هو لويس هارولد غراي.</p>"),
     ("<p>Sur votre plan de traitement, deux chiffres comptent : la <strong>dose totale</strong> (par exemple 50 Gy) et la "
      "<strong>dose par séance</strong> (par exemple 2 Gy). 50 Gy en séances de 2 Gy font 25 séances, soit 5 semaines à "
      "raison de 5 séances par semaine.</p>",
@@ -224,7 +224,7 @@ D = {
     "Que veut dire Gy en radiothérapie ?": "ماذا يعني الرمز Gy في العلاج بالأشعة؟",
     "Gy est l'abréviation de Gray, l'unité de la dose de rayons absorbée par les tissus. Un Gray correspond à un joule "
     "absorbé par kilogramme.":
-        "الرمز Gy اختصار لكلمة الغراي، وهي وحدة قياس جرعة الأشعة التي تمتصها الأنسجة. وغراي واحد يعادل جول واحدًا ممتصًّا "
+        "الرمز Gy اختصار لكلمة الغراي، وهي وحدة قياس جرعة الأشعة التي تمتصها الأنسجة. وغراي واحد يعادل جولًا واحدًا ممتصًّا "
         "لكل كيلوغرام.",
     "Que signifie 50 Gy en 25 séances ?": "ماذا تعني عبارة 50 غراي في 25 جلسة؟",
     "La dose totale de 50 Gray est répartie en 25 séances de 2 Gray, le plus souvent une par jour du lundi au vendredi, "

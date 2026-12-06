@@ -65,7 +65,7 @@ T = [
 D = {
     "Ce qui compte pour décider": "ما المهم لاتخاذ القرار",
     "Les aménagements possibles": "التعديلات الممكنة",
-    "Conseils pour tenir sur la durée": "نصائح للصمود على المدى",
+    "Conseils pour tenir sur la durée": "نصائح للاستمرار طوال مدة العلاج",
     "Questions fréquentes sur le travail pendant la radiothérapie": "أسئلة شائعة حول العمل خلال العلاج بالأشعة",
     "Facteur": "العامل",
     CC: "ما الذي يغيّره",
@@ -75,7 +75,7 @@ D = {
         "الثدي أو البروستاتا: يتلاءم في الغالب مع العمل. الرأس والعنق أو البطن أو الدماغ: تعب أو انزعاج أكثر، وتلزم "
         "تعديلات في الغالب",
     "Une chimiothérapie associée": "علاج كيميائي مصاحب",
-    "Le traitement est plus fatigant ; un arrêt est souvent utile": "العلاج أكثر إتعابًا؛ وتكون العطلة مفيدة في الغالب",
+    "Le traitement est plus fatigant ; un arrêt est souvent utile": "العلاج أكثر إرهاقًا؛ وتكون العطلة مفيدة في الغالب",
     "Le type de travail": "نوع العمل",
     "Un poste de bureau est souvent compatible ; un travail physique lourd l'est rarement":
         "العمل المكتبي يتلاءم في الغالب؛ أما العمل البدني الشاق فنادرًا ما يتلاءم",

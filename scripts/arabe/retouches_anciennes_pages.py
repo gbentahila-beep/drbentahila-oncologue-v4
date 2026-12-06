@@ -37,6 +37,8 @@ R = [
     ("سرطانات ORL و الغدة الدرقية<", "سرطانات الأنف والأذن والحنجرة والغدة الدرقية<"),
     ("طلب رأي طبي ثاني<", "طلب رأي طبي ثانٍ<"),
     ("الثدي، الأنف والحنجرة، ", "الثدي، الأنف والأذن والحنجرة، "),
+    ('alt="غدة ليمفاوية منتفخة: علامات الإنذار و التقييم بالدار البيضاء عند د.',
+     'alt="العقدة اللمفاوية المنتفخة: علامات الإنذار والفحوصات بالدار البيضاء لدى د.'),
     # mot et grammaire
     ("لائحة غير حصرية", "قائمة غير حصرية"),
     ("انظر <a href=/ar/patients-internationaux>المرضى الدوليون</a>",
@@ -44,6 +46,27 @@ R = [
     ("انظر <a href=patients-internationaux>المرضى الدوليون</a>",
      "انظر صفحة <a href=patients-internationaux>المرضى الدوليين</a>"),
 ]
+# Par page : texte de l'image principale (resté « التعب خلال العلاج الإشعاعي » sur 4 pages) et texte de l'image
+# de partage (og:image:alt), en arabe standard
+VIEUX_ALT = 'alt="التعب خلال العلاج الإشعاعي: نصائح عملية للمرضى"'
+PAR_PAGE = {
+    "radiotherapie-prix-maroc-casablanca": "تكلفة العلاج بالأشعة بالمغرب",
+    "prix-chimiotherapie-casablanca-maroc": "تكلفة العلاج الكيميائي بالمغرب",
+    "radiotherapie-alimentation-casablanca": "التغذية خلال العلاج بالأشعة",
+    "radiotherapie-ou-se-faire-traiter-casablanca": "أين تتلقى العلاج بالدار البيضاء",
+    "ganglion-gonfle-cancer-casablanca": "العقدة اللمفاوية المنتفخة: علامات الإنذار والفحوصات بالدار البيضاء",
+}
+import re  # noqa: E402
+for slug, alt in PAR_PAGE.items():
+    f = f"ar/{slug}.html"
+    s = open(f, encoding="utf-8").read()
+    n = s.replace(VIEUX_ALT, f'alt="{alt}"')
+    n = re.sub(r'<meta content=(?:"[^"]*"|[^\s>]+) property=og:image:alt>',
+               lambda m: f'<meta content="{alt}" property=og:image:alt>', n)
+    if n != s:
+        open(f, "w", encoding="utf-8").write(n)
+        print("modifié", f)
+
 fichiers = [f"ar/{p}.html" for p in PAGES] + glob.glob("scripts/refonte/contenus/ar_*.py")
 for f in fichiers:
     s = open(f, encoding="utf-8").read()

@@ -155,7 +155,7 @@ GABARIT.update({
     "Curiethérapie gynécologique": "العلاج الإشعاعي الموضعي النسائي",
     "Curiethérapie de la prostate": "العلاج الإشعاعي الموضعي للبروستاتا",
     "Déroulement d'une séance": "مراحل الجلسة",
-    "Oligométastases": "النقائل المحدودة العدد",
+    "Oligométastases": "النقائل القليلة",
     "Métastases vertébrales": "النقائل الفقرية",
     "Métastases cérébrales": "النقائل الدماغية",
     "Métastases osseuses": "النقائل العظمية",

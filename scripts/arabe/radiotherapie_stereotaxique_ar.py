@@ -107,7 +107,7 @@ T = [
      "oligométastases).</strong> Ce qui change pour vous : cadrent les indications, contraintes dosimétriques et schémas "
      "par site.</li>",
      "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO ACROP): إرشادات العلاج التجسيمي للجسم (الرئة، والكبد، "
-     "والفقرات، والنقائل المحدودة العدد).</strong> ما الذي تغيّره بالنسبة لك: تؤطّر دواعي العلاج وحدود الجرعات وبروتوكولاته "
+     "والفقرات، والنقائل القليلة).</strong> ما الذي تغيّره بالنسبة لك: تؤطّر دواعي العلاج وحدود الجرعات وبروتوكولاته "
      "حسب الموضع.</li>"),
     ("<li><strong>ASTRO — Clinical Practice Guidelines on SBRT.</strong> Ce qui change pour vous : harmonisent les standards "
      "internationaux par localisation.</li>",
@@ -123,7 +123,7 @@ T = [
      "الشفاني).</strong> ما الذي تغيّره بالنسبة لك: تؤطّر دواعي الجراحة الإشعاعية داخل الجمجمة.</li>"),
     ("<li><strong>EAU — Recommandations sur SBRT prostatique.</strong> Ce qui change pour vous : positionnent la SBRT comme "
      "option émergente pour la prostate.</li>",
-     "<li><strong>الجمعية الأوروبية لجراحة المسالك البولية (EAU): توصيات العلاج التجسيمي للبروستاتا.</strong> ما الذي "
+     "<li><strong>الجمعية الأوروبية لطب المسالك البولية (EAU): توصيات العلاج التجسيمي للبروستاتا.</strong> ما الذي "
      "تغيّره بالنسبة لك: تعتبر العلاج التجسيمي خيارًا ناشئًا لعلاج البروستاتا.</li>"),
     # précédent / suivant
     ('<span class="pnl">Suivant</span>IGRT</div>', '<span class="pnl">التالي</span>العلاج الموجَّه بالصور (IGRT)</div>'),
@@ -132,7 +132,7 @@ T = [
 D = {
     # l'essentiel
     "Une radiothérapie de très haute précision qui délivre une dose élevée sur une petite tumeur, en quelques séances "
-    "seulement.": "علاج بالأشعة عالي الدقة جدًا يوجّه جرعة عالية إلى ورم صغير، في بضع جلسات فقط.",
+    "seulement.": "علاج بالأشعة بالغ الدقة يوجّه جرعة عالية إلى ورم صغير، في بضع جلسات فقط.",
     "Petites tumeurs du poumon, du foie, du rein ou de la prostate, métastases peu nombreuses (os, colonne, cerveau, poumon, "
     "foie), certaines tumeurs bénignes du cerveau.":
         "الأورام الصغيرة في الرئة أو الكبد أو الكلية أو البروستاتا، والنقائل القليلة العدد (العظام، والعمود الفقري، "

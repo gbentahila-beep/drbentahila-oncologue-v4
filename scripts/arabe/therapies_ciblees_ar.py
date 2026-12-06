@@ -17,6 +17,7 @@ DESCRIPTION = ("العلاجات الموجّهة بالدار البيضاء: �
 EX = "أمثلة على الحالات"
 
 T = [
+    ('<a href="#comment">Comment ça marche</a>', '<a href="#comment">كيف تعمل</a>'),
     redige(mois(DATE)),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="traitements-cancer-casablanca">Traitements</a> › '
      'Thérapies ciblées</nav>',
@@ -151,7 +152,7 @@ D = {
     "Changement dans la séquence d'un gène qui active anormalement une protéine":
         "تغيّر في تسلسل جين يؤدي إلى تنشيط غير طبيعي لبروتين",
     "Agence Nationale de l'Assurance Maladie — étudie les demandes pour certains traitements non couverts":
-        "الوكالة الوطنية للتأمين الصحي: تدرس طلبات بعض العلاجات غير المغطاة",
+        "هيئة تدرس طلبات التكفّل ببعض العلاجات غير المغطاة",
     # navigation
     "Immunothérapie": "العلاج المناعي",
 }

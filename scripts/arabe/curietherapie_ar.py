@@ -43,7 +43,7 @@ T = [
      "débit.</li>",
      "<li><strong>بالحبيبات الدائمة</strong> (لبعض سرطانات البروستاتا): تُترك حبيبات صغيرة جدًا في مكانها وتفقد نشاطها "
      f"تدريجيًا. أما الدكتورة بنتهيلة فتمارس {NOM} بجرعة عالية.</li>"),
-    ('data-label="Place de la curiethérapie"', 'data-label="دور العلاج الموضعي"'),
+    ('data-label="Place de la curiethérapie"', 'data-label="دور العلاج الإشعاعي الموضعي"'),
     ('<td data-label="Cancer"><a href="cancer-col-uterus-casablanca">Col de l\'utérus</a></td>',
      '<td data-label="السرطان"><a href="cancer-col-uterus-casablanca">عنق الرحم</a></td>'),
     ('<td data-label="Cancer"><a href="cancer-endometre-casablanca">Endomètre</a></td>',
@@ -123,7 +123,7 @@ T = [
 D = {
     # l'essentiel
     "Une radiothérapie « de contact » : la source de rayons est placée à l'intérieur du corps, au contact ou dans la "
-    "tumeur.": "علاج بالأشعة «بالتماس»: يوضع مصدر الأشعة داخل الجسم، ملامسًا للورم أو بداخله.",
+    "tumeur.": "علاج بالأشعة «بالملامسة»: يوضع مصدر الأشعة داخل الجسم، ملامسًا للورم أو بداخله.",
     "Elle délivre une dose élevée sur la tumeur en épargnant très bien les organes voisins.":
         "يوجّه جرعة عالية إلى الورم مع حماية جيدة جدًا للأعضاء المجاورة.",
     "Surtout le col de l'utérus, l'endomètre, la prostate, et parfois le sein, le vagin ou certains cancers de la bouche.":
@@ -143,7 +143,7 @@ D = {
         "تبقى الأعضاء المجاورة محمية.",
     "Deux façons de faire": "طريقتان",
     # pour quels cancers
-    "Place de la curiethérapie": "دور العلاج الموضعي",
+    "Place de la curiethérapie": "دور العلاج الإشعاعي الموضعي",
     "Sein, vagin, bouche, peau": "الثدي، والمهبل، والفم، والجلد",
     "Dans certaines situations": "في بعض الحالات",
     # déroulement

@@ -467,10 +467,106 @@ def citations_ar():
             open(p, "w", encoding="utf-8").write(s)
 
 
+def _dims(chemin):
+    """(largeur, hauteur) d'une image JPEG, PNG ou WebP."""
+    import struct
+    try:
+        d = open(chemin, "rb").read()
+    except OSError:
+        return None
+    if d[:8] == b"\x89PNG\r\n\x1a\n":
+        return struct.unpack(">II", d[16:24])
+    if d[:4] == b"RIFF" and d[8:12] == b"WEBP" and d[12:16] == b"VP8X":
+        return 1 + int.from_bytes(d[24:27], "little"), 1 + int.from_bytes(d[27:30], "little")
+    if d[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(d):
+            if d[i] != 0xFF:
+                i += 1
+                continue
+            if d[i + 1] in (0xC0, 0xC1, 0xC2):
+                h, w = struct.unpack(">HH", d[i + 5:i + 9])
+                return w, h
+            i += 2 + struct.unpack(">H", d[i + 2:i + 4])[0]
+    return None
+
+
+def _meta(head, prop, valeur, apres="og:locale"):
+    """Pose (ou remplace) <meta property=prop>, juste après la balise `apres`."""
+    v = valeur if re.fullmatch(r"[\w:/.\-]+", valeur) else f'"{html.escape(valeur, quote=True)}"'
+    balise = f'<meta content={v} property={prop}>'
+    motif = r'<meta content=(?:"[^"]*"|[^\s>]+) property="?%s"?>' % re.escape(prop)
+    if re.search(motif, head):
+        return re.sub(motif, lambda m: balise, head, count=1)
+    m = re.search(r'<meta content=(?:"[^"]*"|[^\s>]+) property="?%s"?>' % re.escape(apres), head)
+    k = m.end() if m else head.find("</head>")
+    return head[:k] + balise + head[k:]
+
+
+def balises():
+    """Balises de partage (Open Graph, Twitter) et dimensions des images, sur les deux versions de chaque page :
+    og:locale / og:locale:alternate, og:image:alt (texte de l'image ou H1), et en arabe og:title, og:description,
+    twitter:title, twitter:description alignés sur le titre et la description de la page.
+    Images sans width/height : dimensions réelles du fichier (évite les décalages de mise en page, CLS)."""
+    for slug in PAGES_AR:
+        f = "index.html" if slug == "index" else f"{slug}.html"
+        for p, ar in ((f, False), (f"ar/{f}", True)):
+            s = open(p, encoding="utf-8").read()
+            k = s.find("</head>")
+            head, corps = s[:k], s[k:]
+            head = _meta(head, "og:locale", "ar_MA" if ar else "fr_MA", apres="og:type")
+            head = _meta(head, "og:locale:alternate", "fr_MA" if ar else "ar_MA")
+            if ar:
+                titre = html.unescape(re.search(r"<title>([^<]*)</title>", head).group(1))
+                m = re.search(r'<meta content=(?:"([^"]*)"|([^\s>]+)) name="?description"?>', head)
+                desc = html.unescape(m.group(1) or m.group(2))
+                for prop in ("og:title", "og:description"):
+                    head = _meta(head, prop, titre if prop == "og:title" else desc, apres="og:url")
+                for nom in ("twitter:title", "twitter:description"):
+                    val = titre if nom == "twitter:title" else desc
+                    balise = f'<meta content="{html.escape(val, quote=True)}" name={nom}>'
+                    head = re.sub(r'<meta content=(?:"[^"]*"|[^\s>]+) name="?%s"?>' % nom, lambda x: balise, head,
+                                  count=1)
+            img = re.search(r'<meta content="?([^"\s>]+)"? property="?og:image"?>', head)
+            alt_actuel = re.search(r'<meta content=(?:"([^"]*)"|([^\s>]+)) property=og:image:alt>', head)
+            alt_a_refaire = not alt_actuel or (ar and not re.search(r"[\u0600-\u06FF]", alt_actuel.group(0)))
+            if img and alt_a_refaire:
+                base = img.group(1).rsplit("/", 1)[-1].rsplit(".", 1)[0]
+                alt = None
+                for im in re.findall(r"<img\b[^>]*>", corps):
+                    src = re.search(r'src="?([^"\s>]+)', im)
+                    a = re.search(r'alt="([^"]+)"', im)
+                    if src and a and src.group(1).rsplit("/", 1)[-1].rsplit(".", 1)[0] == base:
+                        alt = html.unescape(a.group(1))
+                        break
+                if not alt:
+                    h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", corps, re.S)
+                    alt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h1.group(1)))).strip()
+                head = _meta(head, "og:image:alt", alt, apres="og:image:height")
+
+            def dimensionner(m):
+                im = m.group(0)
+                if re.search(r"\swidth=", im) and re.search(r"\sheight=", im):
+                    return im
+                src = re.search(r'src="?([^"\s>]+)', im)
+                if not src or src.group(1).startswith(("http", "data:")):
+                    return im
+                d = _dims(html.unescape(src.group(1)).lstrip("/").split("?")[0])
+                if not d:
+                    return im
+                fin = "/>" if im.endswith("/>") else ">"
+                return im[:-len(fin)].rstrip() + f' width="{d[0]}" height="{d[1]}"' + fin
+            corps = re.sub(r"<img\b[^>]*>", dimensionner, corps)
+            n = head + corps
+            if n != s:
+                open(p, "w", encoding="utf-8").write(n)
+
+
 def seo():
     citations_ar()
     liens_corps_ar()
     hreflang()
+    balises()
     sitemap()
     redirections()
 

@@ -128,7 +128,7 @@ D = {
         "عدم وضع مزيل العرق أو العطر أو الكريم على المنطقة قبيل الجلسة",
     "Bilan des dents avant de commencer, bonne hygiène de la bouche": "فحص الأسنان قبل البدء، والعناية الجيدة بنظافة الفم",
     "Ventre": "البطن",
-    "Parfois venir à jeun quelques heures avant": "أحيانًا الحضور صائمًا قبل بضع ساعات",
+    "Parfois venir à jeun quelques heures avant": "أحيانًا الامتناع عن الأكل لبضع ساعات قبل الجلسة",
     "Les consignes exactes vous sont données lors du scanner de préparation.":
         "تُعطى لك التعليمات الدقيقة خلال السكانير التحضيري.",
     # quotidien

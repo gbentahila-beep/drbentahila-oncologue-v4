@@ -122,7 +122,7 @@ T = [
     ("<li><strong>Association française d'urologie (CCAFU) — Recommandations françaises sur le cancer de la "
      "prostate.</strong> Ce qui change pour vous : précisent les indications de la curiethérapie selon le groupe de "
      "risque.</li>",
-     "<li><strong>الجمعية الفرنسية لجراحة المسالك البولية (CCAFU): التوصيات الفرنسية حول سرطان البروستاتا.</strong> ما "
+     "<li><strong>الجمعية الفرنسية لطب المسالك البولية (CCAFU): التوصيات الفرنسية حول سرطان البروستاتا.</strong> ما "
      "الذي تغيّره بالنسبة لك: تحدّد دواعي العلاج الإشعاعي الموضعي حسب فئة الخطورة.</li>"),
     ("<li><strong>GEC-ESTRO / ESTRO-ACROP — Recommandations pour la curiethérapie de prostate à haut débit.</strong> Ce qui "
      "change pour vous : décrivent la technique, le calcul de dose et les contre-indications.</li>",
