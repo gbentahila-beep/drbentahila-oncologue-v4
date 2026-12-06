@@ -134,7 +134,7 @@ D = {
     "Une démangeaison qui persiste, une plaie qui ne guérit pas, une petite boule ou une zone de couleur inhabituelle "
     "doivent faire consulter.":
         "حكّة تستمر، أو جرح لا يلتئم، أو كتلة صغيرة أو منطقة بلون غير معتاد: كلها تستوجب الاستشارة.",
-    "Examen de la vulve à la loupe": "فحص الفرج بالمكبّرة",
+    "Examen de la vulve à la loupe": "فحص الفرج بعدسة مكبّرة",
     "Repérer et cartographier les zones suspectes": "تحديد المناطق المشبوهة ورسم خريطتها",
     "Biopsie sous anesthésie locale": "خزعة تحت التخدير الموضعي",
     "Confirmer le cancer et préciser son type": "تأكيد السرطان وتحديد نوعه",

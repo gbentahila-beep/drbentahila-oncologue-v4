@@ -52,7 +52,7 @@ T = [
      "dans le dos, ou une <strong>jaunisse</strong> (peau et yeux jaunes) quand la tumeur bloque le canal de la bile. Un "
      "diabète apparu récemment peut aussi être un signe.</p>",
      "<p>كثيرًا ما يظهر سرطان البنكرياس بفقدان الوزن، أو آلام في أعلى البطن تمتد إلى الظهر، أو <strong>يرقان</strong> "
-     "(اصفرار الجلد والعينين) حين يسدّ الورم قناة الصفراء. وقد يكون داء السكري الذي ظهر حديثًا علامة أيضًا.</p>"),
+     "(اصفرار الجلد والعينين) حين يسدّ الورم القناة الصفراوية. وقد يكون داء السكري الذي ظهر حديثًا علامة أيضًا.</p>"),
     ('<td data-label="Examen">Prise de sang (marqueur CA 19-9)</td>',
      f'<td data-label="Examen">تحليل الدم (الواسم {CA199})</td>'),
     ("<p>La <strong>chirurgie</strong> retire la partie du pancréas atteinte. Pour une tumeur de la tête du pancréas, "
@@ -143,7 +143,7 @@ D = {
     "Préciser l'aspect de la tumeur et des voies biliaires": "تحديد مظهر الورم والقنوات الصفراوية",
     "Écho-endoscopie et biopsie": "التنظير بالصدى والخزعة",
     "Prélever la tumeur pour confirmer le diagnostic": "أخذ عيّنة من الورم لتأكيد التشخيص",
-    "Servir de référence pour suivre l'efficacité du traitement": "اتخاذه مرجعًا لتتبّع فعالية العلاج",
+    "Servir de référence pour suivre l'efficacité du traitement": "مرجع لتتبّع فعالية العلاج",
     "Quand la tumeur est opérable": "حين يكون الورم قابلًا للجراحة",
     "Quand la tumeur touche les vaisseaux": "حين يمسّ الورم الأوعية الدموية",
     "Les soins de support, dès le début": "الرعاية الداعمة، منذ البداية",

@@ -126,7 +126,7 @@ D = {
     "Les causes": "الأسباب",
     "Le tabac (fumé ou chiqué) et l'alcool sont les principaux facteurs de risque, surtout quand ils sont associés. Une "
     "mauvaise hygiène dentaire et certaines lésions blanches de la bouche y contribuent aussi.":
-        "التبغ (المدخَّن أو الممضوغ) والكحول هما أهم عوامل الخطر، خاصة حين يجتمعان. وتُسهم في ذلك أيضًا سوء نظافة الأسنان "
+        "التبغ (المدخَّن أو الممضوغ) والكحول هما أهم عوامل الخطر، خاصة حين يجتمعان. ويُسهم في ذلك أيضًا سوء نظافة الأسنان "
         "وبعض الآفات البيضاء في الفم.",
     "Les signes qui doivent faire consulter": "العلامات التي تستوجب الاستشارة",
     "Une plaie de la bouche qui ne guérit pas en deux à trois semaines, une tache blanche ou rouge, une boule, une douleur "

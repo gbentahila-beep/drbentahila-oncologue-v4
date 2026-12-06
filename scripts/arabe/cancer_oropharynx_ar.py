@@ -36,7 +36,7 @@ T = [
      "عادة مآل جيد؛ أما المرتبطة بالتدخين والكحول فتتطلب علاجًا أكثف.</li>"),
     ("<li><strong>Quels traitements ?</strong> Le plus souvent une radiothérapie, associée ou non à une chimiothérapie ; "
      "parfois une chirurgie.</li>",
-     "<li><strong>ما العلاجات؟</strong> في الغالب علاج بالأشعة، مقرون أو لا بعلاج كيميائي؛ وأحيانًا جراحة.</li>"),
+     "<li><strong>ما العلاجات؟</strong> في الغالب علاج بالأشعة، مقرون أحيانًا بعلاج كيميائي؛ وأحيانًا جراحة.</li>"),
     ("<li><strong>Avaler et parler ?</strong> Préserver ces fonctions est un objectif central du traitement.</li>",
      "<li><strong>البلع والكلام؟</strong> الحفاظ على هاتين الوظيفتين هدف محوري للعلاج.</li>"),
     ESSENTIEL_PEC,

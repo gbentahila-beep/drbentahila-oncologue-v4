@@ -35,7 +35,7 @@ T = [
      "<li><strong>هل هو خطير؟</strong> إنه سرطان جدّي، ويكون علاجه أنجع كلما اكتُشف مبكرًا.</li>"),
     ("<li><strong>Quels traitements ?</strong> Le plus souvent une radiothérapie associée à une chimiothérapie, suivie ou "
      "non d'une chirurgie selon la position de la tumeur et votre état de santé.</li>",
-     "<li><strong>ما العلاجات؟</strong> في الغالب علاج بالأشعة مقرون بعلاج كيميائي، تليه جراحة أو لا حسب موضع الورم "
+     "<li><strong>ما العلاجات؟</strong> في الغالب علاج بالأشعة مقرون بعلاج كيميائي، تليه جراحة أحيانًا، حسب موضع الورم "
      "وحالتك الصحية.</li>"),
     ("<li><strong>Pourrai-je manger ?</strong> La nutrition est une priorité dès le début : des solutions existent pour "
      "garder un apport suffisant pendant le traitement.</li>",
@@ -118,7 +118,7 @@ D = {
     "Les tumeurs hautes sont plutôt traitées sans chirurgie ; les tumeurs basses sont plus souvent opérées après un premier "
     "traitement.":
         "يختلف العلاج حسب وجود الورم في الجزء العلوي أو الأوسط أو السفلي من المريء. فالأورام العلوية تُعالَج في الغالب "
-        "دون جراحة؛ أما الأورام السفلية فتُجرى لها الجراحة أكثر بعد علاج أول.",
+        "دون جراحة؛ أما الأورام السفلية فتُعالَج بالجراحة في الغالب بعد علاج أولي.",
     "L'état nutritionnel": "الحالة الغذائية",
     "La difficulté à avaler entraîne souvent une perte de poids. Préserver la nutrition est essentiel pour bien supporter "
     "les traitements.":

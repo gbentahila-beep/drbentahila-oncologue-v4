@@ -161,7 +161,7 @@ D = {
     "Parce qu'un cancer du col ou de la vulve qui s'étend au vagin se traite selon le protocole de son cancer d'origine.":
         "لأن سرطان عنق الرحم أو الفرج الذي يمتد إلى المهبل يُعالَج حسب بروتوكول سرطانه الأصلي.",
     "colposcopie": "تنظير عنق الرحم",
-    "examen détaillé du col de l'utérus avec une loupe": "فحص مفصّل لعنق الرحم بمكبّرة",
+    "examen détaillé du col de l'utérus avec une loupe": "فحص مفصّل لعنق الرحم بعدسة مكبّرة",
     "Curiethérapie endovaginale": "العلاج الإشعاعي الموضعي داخل المهبل",
 }
 

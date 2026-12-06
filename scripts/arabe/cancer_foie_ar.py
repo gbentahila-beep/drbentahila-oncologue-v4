@@ -50,7 +50,7 @@ T = [
      "<li><strong>الورم</strong>: حجمه، وعدد العقيدات، وموضعها.</li>"),
     ("<li><strong>Le reste du foie</strong> : s'il fonctionne bien, plus de traitements sont possibles. Le foie a une "
      "capacité unique à se régénérer après une opération, à condition d'être en assez bon état.</li>",
-     "<li><strong>بقية الكبد</strong>: إذا كانت تعمل جيدًا، تكون علاجات أكثر ممكنة. وللكبد قدرة فريدة على التجدّد بعد "
+     "<li><strong>بقية الكبد</strong>: إذا كانت تعمل جيدًا، تتاح خيارات علاجية أكثر. وللكبد قدرة فريدة على التجدّد بعد "
      "العملية، شريطة أن يكون في حالة جيدة بما يكفي.</li>"),
     ("<li><strong>La chirurgie</strong> retire la partie du foie atteinte, si le reste du foie le permet.</li>",
      "<li><strong>الجراحة</strong> تستأصل الجزء المصاب من الكبد، إذا سمحت بذلك بقية الكبد.</li>"),

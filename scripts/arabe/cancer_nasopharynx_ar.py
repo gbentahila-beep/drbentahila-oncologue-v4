@@ -57,7 +57,7 @@ T = [
      'href="ganglion-gonfle-cancer-casablanca">ganglion gonflé : quand consulter</a>). Mais aussi une oreille bouchée ou '
      "qui bourdonne d'un seul côté, un nez bouché ou qui saigne, des maux de tête ou une vision double.</p>",
      "<p>غالبًا <strong>عقدة لمفاوية في العنق</strong>، لا تؤلم (انظر <a href=\"ganglion-gonfle-cancer-casablanca\">العقدة "
-     "اللمفاوية المتضخمة: متى تجب الاستشارة</a>). وأيضًا انسداد الأذن أو طنينها من جهة واحدة، أو انسداد الأنف أو نزيفه، "
+     "اللمفاوية المنتفخة: متى تجب الاستشارة</a>). وأيضًا انسداد الأذن أو طنينها من جهة واحدة، أو انسداد الأنف أو نزيفه، "
      "أو آلام الرأس أو ازدواج الرؤية.</p>"),
     ("<p>Ces signes sont le plus souvent dus à une simple inflammation du nez et de la gorge. Ils doivent faire consulter un "
      "ORL <strong>s'ils durent plus de trois semaines</strong>, surtout s'ils ne touchent qu'un seul côté : l'ORL examine "
@@ -70,7 +70,7 @@ T = [
      "ont lieu tous les jours de la semaine pendant environ 7 semaines, avec un masque sur mesure qui garantit la "
      "précision.</p>",
      '<p>يعالج <a href="radiotherapie-externe-casablanca">العلاج بالأشعة عالي الدقة</a> الورم والعقد اللمفاوية للعنق، مع '
-     "حماية الغدد اللعابية والأذن الداخلية والأعصاب المجاورة على أفضل وجه. وتُجرى الجلسات كل أيام الأسبوع لمدة 7 أسابيع "
+     "حماية الغدد اللعابية والأذن الداخلية والأعصاب المجاورة على أفضل وجه. وتُجرى الجلسات من الاثنين إلى الجمعة لمدة 7 أسابيع "
      "تقريبًا، بقناع مصنوع على المقاس يضمن الدقة.</p>"),
     ('<p>Sauf pour les formes très débutantes, une <a href="chimiotherapie-casablanca">chimiothérapie</a> est donnée en même '
      "temps que la radiothérapie pour la rendre plus efficace. Pour les formes plus étendues, une chimiothérapie est souvent "
