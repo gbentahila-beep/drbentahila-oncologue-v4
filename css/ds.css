@@ -764,7 +764,7 @@ ul.formations li::before{content:"";flex:none;width:18px;height:18px;border-radi
 a[href^="mailto:"]{overflow-wrap:anywhere}
 /* Hiérarchie des contacts : « Appeler » (bleu foncé) = action principale, WhatsApp (vert) à côté */
 .nav-links>li>a.nav-call{display:inline-flex;align-items:center;gap:.45rem;padding:.8rem 1.25rem;margin-left:.35rem;background:var(--nuit);color:#fff}
-.nav-links>li>a.nav-call:hover{background:var(--bleu);color:#fff}
+.nav-links>li>a.nav-call:hover{background:var(--bleu);color:#fff}.nav-links>li:has(>a.nav-call),.nav-links>li:has(>a.nav-cta-wa),.nav-links>li.nav-lang{flex-shrink:0}.nav-links>li>a.nav-call,.nav-links>li>a.nav-cta-wa{min-width:max-content;justify-content:center;box-sizing:border-box}
 .md-cta-call{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:700 .95rem/1.2 var(--f-titre);padding:.95rem .7rem;border-radius:var(--r-pill);text-decoration:none;background:var(--nuit);color:#fff;border:1.5px solid var(--nuit)}
 .md-cta-call svg{width:18px;height:18px;flex:none}
 .rdv2-btn-call{background:var(--nuit);color:#fff;border:1.5px solid var(--nuit)}
