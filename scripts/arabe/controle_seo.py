@@ -26,7 +26,7 @@ DOM = "https://drbentahila-oncologue.ma"
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 VERBEUX = "-v" in sys.argv
 
-PAGES_FR = sorted(f for f in glob.glob("*.html") if f != "404.html")
+PAGES_FR = sorted(f for f in glob.glob("*.html") if f != "404.html" and not f.startswith(("google", "openai-business-profile-")))  # fichiers de vérification exclus
 PAGES_AR = sorted(f for f in glob.glob("ar/*.html") if f != "ar/404.html")
 SITEMAP = dict(re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", open("sitemap.xml").read()))
 

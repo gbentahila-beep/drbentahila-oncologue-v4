@@ -77,7 +77,7 @@ def resoudre(chemin, saut=0):
 
 
 # ---------------------------------------------------------------- pages
-PAGES_FR = sorted(f for f in glob.glob("*.html") if f != "404.html")
+PAGES_FR = sorted(f for f in glob.glob("*.html") if f != "404.html" and not f.startswith(("google", "openai-business-profile-")))  # fichiers de vérification exclus
 PAGES_AR = sorted(f for f in glob.glob("ar/*.html") if f != "ar/404.html")
 
 

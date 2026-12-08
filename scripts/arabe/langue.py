@@ -439,7 +439,8 @@ def redirections():
         bloc += f"/ar/{slug:<46} /ar/{slug}.html{' ' * max(1, 42 - len(slug))}200\n"
         bloc += f"/ar/{slug + '.html':<46} /ar/{slug}{' ' * max(1, 47 - len(slug))}301!\n"
     a = r.index("# Pages arabes ")
-    b = r.index("/ar                                               ")
+    # fin du bloc : première règle de l'accueil arabe (« /ar/ … 200 », ou l'ancienne « /ar … 301! »)
+    b = re.search(r"^/ar/? +/", r, flags=re.M).start()
     r = r[:a] + bloc + r[b:]
     # 2. accueil arabe
     if "index" in PAGES_AR:
@@ -463,7 +464,7 @@ def redirections():
     bloc = debut
     for f in sorted(glob.glob("*.html")):
         slug = f[:-5]
-        if slug in ("index", "404") or slug.startswith("google"):
+        if slug in ("index", "404") or slug.startswith(("google", "openai-business-profile-")):
             continue
         bloc += f"/{slug:<49} /{slug}.html{' ' * max(1, 42 - len(slug))}200\n"
         bloc += f"/{slug + '.html':<49} /{slug}{' ' * max(1, 47 - len(slug))}301!\n"
