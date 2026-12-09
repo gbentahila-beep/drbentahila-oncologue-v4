@@ -109,8 +109,7 @@ CONTENT = {
             ],
         },
     ],
-    "description": "Différence entre radiothérapie et chimiothérapie : traitement local ou général, quand les "
-                   "associer, effets secondaires. Dr Rita Bentahila.",
+    "description": "Différence entre radiothérapie et chimiothérapie : l'une traite une zone précise, l'autre tout le corps. Pourquoi l'une plutôt que l'autre, quand les associer.",
     "faq_titre": "Questions fréquentes sur radiothérapie et chimiothérapie",
     "faq": [
         ("Quelle est la différence entre radiothérapie et chimiothérapie ?",

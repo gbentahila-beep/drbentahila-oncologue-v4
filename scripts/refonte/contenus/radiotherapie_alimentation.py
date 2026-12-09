@@ -114,8 +114,7 @@ CONTENT = {
             ],
         },
     ],
-    "description": "Que manger pendant et après une radiothérapie ? Conseils simples selon la zone traitée, nausées, "
-                   "perte d'appétit. Dr Rita Bentahila, Casablanca.",
+    "description": "Quoi manger et quoi éviter pendant et après la radiothérapie, selon la zone traitée (ORL, thorax, abdomen, pelvis) : nausées, perte d'appétit, conseils pratiques.",
     "faq_titre": "Questions fréquentes sur l'alimentation",
     "faq": [
         ("Pourquoi faut-il éviter de perdre du poids pendant la radiothérapie ?",

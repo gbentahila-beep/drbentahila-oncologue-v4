@@ -100,8 +100,7 @@ CONTENT = {
             ],
         },
     ],
-    "description": "Toux qui dure plus de 3 semaines : est-ce un cancer ? Causes fréquentes, signes d'alerte et examens "
-                   "utiles. Dr Rita Bentahila, oncologue à Casablanca.",
+    "description": "Toux qui dure plus de 3 semaines ou la nuit, sèche ou grasse : c'est très rarement un cancer. Causes fréquentes, signes d'alerte et examens utiles.",
     "valide_le": ("novembre 2026", "2026-11-28"),
     "faq_titre": "Questions fréquentes sur la toux persistante",
     "faq": [
