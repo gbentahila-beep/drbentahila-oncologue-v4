@@ -371,6 +371,8 @@ def main():
                   '<meta content="الدكتورة غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة بالدار البيضاء" property=og:image:alt>', head)
     head = head.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/ar/">')
     head = re.sub(r'(href|src)=(?!["/]|https?:)([\w./-]+)', r"\1=/\2", head)
+    # polices latines non préchargées en arabe (le texte est en Cairo ; audit SEO technique, déc. 2026)
+    head = re.sub(r"<link rel=preload href=/fonts/(?:PlusJakartaSans|Inter2)-[\w-]+\.woff2 as=font type=font/woff2 crossorigin>", "", head)
     head = head.replace('<link href=/css/ds.css', '<link rel=preload href=/fonts/Cairo-arabic-695c59aa.woff2 as=font '
                         'type=font/woff2 crossorigin><link href=/css/ds.css')
     # données structurées : page et FAQ en arabe, le reste (médecin, hôpitaux) identique

@@ -125,6 +125,8 @@ def entete(head, slug, titre, description, date, image_alt=None, noeuds=None):
                   f"<meta content={url} property=og:url>", head)
     head = head.replace(f'<link rel="canonical" href="{SITE}/{slug}">', f'<link rel="canonical" href="{url}">')
     head = re.sub(r'(href|src)=(?!["/]|https?:)([\w./-]+)', r"\1=/\2", head)
+    # polices latines non préchargées en arabe (le texte est en Cairo ; audit SEO technique, déc. 2026)
+    head = re.sub(r"<link rel=preload href=/fonts/(?:PlusJakartaSans|Inter2)-[\w-]+\.woff2 as=font type=font/woff2 crossorigin>", "", head)
     if "Cairo-arabic" not in head:
         head = head.replace("<link href=/css/ds.css", '<link rel=preload href=/fonts/Cairo-arabic-695c59aa.woff2 '
                             'as=font type=font/woff2 crossorigin><link href=/css/ds.css')
