@@ -51,8 +51,8 @@ T = [
      "peau. Plus il commence tôt, mieux il marche.</li>",
      "<li><strong>العلاج</strong> يجمع بين التصريف اللمفي، والضمادات، والكُمّ الضاغط، والتمارين، والعناية بالجلد. "
      "وكلما بدأ مبكرًا، كانت نتيجته أفضل.</li>"),
-    ("<li><strong>Un bras rouge, chaud et douloureux avec de la fièvre</strong> doit faire consulter le jour même.</li>",
-     "<li><strong>ذراع حمراء وساخنة ومؤلمة مع حمى</strong> تستدعي استشارة الطبيب في اليوم نفسه.</li>"),
+    ("<li><strong>Un bras rouge, chaud et douloureux</strong>, avec ou sans fièvre, doit faire consulter le jour même.</li>",
+     "<li><strong>ذراع حمراء وساخنة ومؤلمة</strong>، مع حمى أو دونها، تستدعي استشارة الطبيب في اليوم نفسه.</li>"),
     # risque
     ("<li><strong>Le curage de l'aisselle</strong> : le risque est environ quatre fois plus élevé qu'après la seule "
      "biopsie du ganglion sentinelle (environ 20 % contre 6 %).</li>",
@@ -66,7 +66,7 @@ T = [
     ("<li><strong>La radiothérapie des ganglions</strong> (aisselle, creux au-dessus de la clavicule), surtout quand elle "
      "s'ajoute à un curage. Voir <a href=\"radiotherapie-apres-chirurgie-casablanca\">la radiothérapie après la "
      "chirurgie</a>.</li>",
-     "<li><strong>العلاج بالأشعة على العُقد اللمفية</strong> (الإبط، والتجويف فوق الترقوة)، خاصة عندما يُضاف إلى "
+     "<li><strong>العلاج بالأشعة على العُقد اللمفية</strong> (الإبط، والحفرة فوق الترقوة)، خاصة عندما يُضاف إلى "
      'التجريف. اطّلعي على <a href="radiotherapie-apres-chirurgie-casablanca">العلاج بالأشعة بعد '
      "الجراحة</a>.</li>"),
     ("<li><strong>Une infection du bras</strong> du côté opéré.</li>",
@@ -89,8 +89,8 @@ T = [
     ("<li><strong>Bougez</strong> : la marche, la natation et le renforcement musculaire progressif sont bénéfiques. Une "
      "étude a montré que la musculation reprise doucement, avec un manchon, n'aggravait pas le lymphœdème et réduisait "
      "même les poussées.</li>",
-     "<li><strong>تحرّكي</strong>: المشي، والسباحة، وتقوية العضلات التدريجية مفيدة. وقد أظهرت دراسة أن تمارين القوة "
-     "المستأنفة بلطف، مع ارتداء الكُمّ، لا تزيد الوذمة اللمفية سوءًا، بل تقلّل من نوباتها.</li>"),
+     "<li><strong>تحرّكي</strong>: المشي، والسباحة، وتقوية العضلات التدريجية مفيدة. وقد أظهرت دراسة أن استئناف تمارين القوة "
+     "تدريجيًا، مع ارتداء الكُمّ، لا يزيد الوذمة اللمفية سوءًا، بل يقلّل من نوباتها.</li>"),
     ("<li><strong>Prenez soin de la peau</strong> : hydratez-la chaque jour, mettez des gants pour le jardinage et la "
      "vaisselle, désinfectez toute coupure, piqûre ou griffure.</li>",
      "<li><strong>اعتني بجلدك</strong>: رطّبيه كل يوم، والبسي القفازات عند البستنة وغسل الأواني، وطهّري كل جرح أو وخز "

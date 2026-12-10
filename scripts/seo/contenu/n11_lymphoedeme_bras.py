@@ -33,7 +33,7 @@ P = {
             "gonflé.</li>"
             "<li><strong>Le traitement</strong> associe drainage, bandages, manchon de compression, exercices et soins de la "
             "peau. Plus il commence tôt, mieux il marche.</li>"
-            "<li><strong>Un bras rouge, chaud et douloureux avec de la fièvre</strong> doit faire consulter le jour même.</li>"
+            "<li><strong>Un bras rouge, chaud et douloureux</strong>, avec ou sans fièvre, doit faire consulter le jour même.</li>"
             "</ul></div>"},
         {"id": "definition", "court": "Qu'est-ce que c'est ?", "titre": "Qu'est-ce que le lymphœdème du bras ?", "html":
             "<p>La lymphe est un liquide qui circule dans de petits vaisseaux et passe par les ganglions. Ceux de l'aisselle "

@@ -96,7 +96,7 @@ T = [
     # préparer
     ("<li><strong>Faites le point avant le premier jour</strong> : apportez la liste de vos médicaments et décidez "
      "ensemble à quelle heure prendre chacun (au ftour ou au shour). Ne modifiez rien seul.</li>",
-     "<li><strong>راجع وضعك قبل اليوم الأول</strong>: أحضر قائمة أدويتك وحدّدا معًا موعد كل دواء (عند الإفطار أو "
+     "<li><strong>راجع وضعك مع طبيبك قبل اليوم الأول</strong>: أحضر قائمة أدويتك وحدّدا معًا موعد كل دواء (عند الإفطار أو "
      "السحور). ولا تغيّر شيئًا بمفردك.</li>"),
     ("<li><strong>Buvez régulièrement</strong> de l'eau entre le ftour et le shour, par petites quantités, plutôt que "
      "beaucoup d'un coup.</li>",
@@ -111,7 +111,7 @@ T = [
      "والحلويات الشديدة السكر، فهي تسبب العطش وقد تزيد الغثيان.</li>"),
     ("<li><strong>Surveillez votre poids</strong> : si vous en perdez, signalez-le, le jeûne n'est peut-être pas "
      "adapté.</li>",
-     "<li><strong>راقب وزنك</strong>: إذا فقدت منه، فأخبر طبيبك، فقد لا يكون الصيام مناسبًا لك.</li>"),
+     "<li><strong>راقب وزنك</strong>: إذا نقص، فأخبر طبيبك، فقد لا يكون الصيام مناسبًا لك.</li>"),
     ("<li><strong>Reposez-vous</strong> pendant les heures chaudes et évitez les efforts intenses en fin de journée.</li>",
      "<li><strong>استرح</strong> خلال ساعات الحر، وتجنّب المجهود الشديد في آخر النهار.</li>"),
     # prise en charge
@@ -174,21 +174,21 @@ D = {
         "علاج كيميائي جارٍ، خاصة في أيام الحصص والأسبوع الذي يليها؛",
     "des globules blancs bas, ou une fièvre récente ;": "انخفاض الكريات البيضاء، أو حمى حديثة؛",
     "des vomissements, une diarrhée ou des aphtes douloureux dans la bouche ;": "القيء، أو الإسهال، أو تقرحات مؤلمة في الفم؛",
-    "des reins fragiles, un diabète (surtout sous insuline ou avec de la cortisone), une maladie du cœur ;":
+    "des reins fragiles, un diabète (surtout sous insuline ou sous cortisone), une maladie du cœur ;":
         "ضعف الكليتين، أو داء السكري (خاصة مع الأنسولين أو الكورتيزون)، أو مرض في القلب؛",
     "des médicaments contre la douleur à prendre à heures fixes dans la journée ;":
         "أدوية ضد الألم يجب تناولها في ساعات محددة خلال النهار؛",
     "une opération récente ou une grande fatigue.": "عملية جراحية حديثة أو تعب شديد.",
     "Dans ces situations, le jeûne peut aggraver les effets du traitement et obliger à le décaler : protéger votre "
     "traitement passe d'abord.":
-        "في هذه الحالات، قد يزيد الصيام من آثار العلاج ويضطر إلى تأجيله: وحماية علاجك تأتي أولًا.",
+        "في هذه الحالات، قد يزيد الصيام من آثار العلاج ويفرض تأجيله: وحماية علاجك تأتي أولًا.",
     "Si votre médecin vous autorise à jeûner": "إذا سمح لك طبيبك بالصيام",
     "Les signes qui imposent de rompre le jeûne": "العلامات التي تستوجب الإفطار",
     "Arrêtez de jeûner et buvez si vous ressentez :": "أفطر واشرب الماء إذا شعرت بما يلي:",
     "des vertiges, un malaise ou une faiblesse inhabituelle ;": "دوار، أو توعك، أو ضعف غير معتاد؛",
-    "une fièvre au-dessus de 38,5 °C ou des frissons : appelez sans attendre, surtout si vous recevez une "
+    "une fièvre à 38 °C ou plus, ou des frissons : appelez sans attendre, surtout si vous recevez une "
     "chimiothérapie ;":
-        "حمى تفوق 38,5 درجة أو قشعريرة: اتصل دون انتظار، خاصة إذا كنت تتلقى علاجًا كيميائيًا؛",
+        "حمى بدرجة 38 مئوية أو أكثر، أو قشعريرة: اتصل دون انتظار، خاصة إذا كنت تتلقى علاجًا كيميائيًا؛",
     "des vomissements ou une diarrhée ;": "القيء أو الإسهال؛",
     "très peu d'urines, ou des urines très foncées ;": "قلة شديدة في البول، أو بول داكن جدًا؛",
     "une douleur qui n'est plus soulagée ;": "ألم لم يعد يهدأ؛",
@@ -222,7 +222,7 @@ D = {
         "غالبًا عند الإفطار أو السحور، في الساعة نفسها دائمًا. لا تُهمل أي جرعة: وإذا ترددت في الموعد، فاسأل طبيبك.",
     "Non, sans avis médical. Interrompre une radiothérapie ou décaler une chimiothérapie peut réduire l'efficacité du "
     "traitement. Si le jeûne n'est pas compatible, c'est le jeûne qui est reporté.":
-        "لا، دون رأي طبي. فإيقاف العلاج بالأشعة أو تأجيل العلاج الكيميائي قد يقلّل من فعالية العلاج. وإذا لم يكن الصيام "
+        "لا، ليس دون رأي طبي. فإيقاف العلاج بالأشعة أو تأجيل العلاج الكيميائي قد يقلّل من فعالية العلاج. وإذا لم يكن الصيام "
         "متوافقًا مع العلاج، فالصيام هو الذي يُؤجَّل.",
     "Non. Aucun jeûne ni régime n'a montré qu'il guérissait le cancer. Pendant le traitement, perdre du poids et des "
     "muscles est au contraire nuisible.":
@@ -232,7 +232,7 @@ D = {
         "غالبًا نعم، إذا كانت حالتك جيدة وانتهت علاجاتك. واطلب رأي طبيبك إذا كنت ما زلت تتناول أدوية في مواعيد محددة.",
     # lexique
     "Ftour": "الإفطار",
-    "repas de rupture du jeûne, au coucher du soleil": "وجبة الإفطار عند غروب الشمس",
+    "repas de rupture du jeûne, au coucher du soleil": "الوجبة التي يُفطر عليها الصائم عند غروب الشمس",
     "Shour": "السحور",
     "repas pris avant l'aube, avant le début du jeûne": "وجبة تؤخذ قبل الفجر، قبل بداية الصيام",
     "Cure": "الحصة",

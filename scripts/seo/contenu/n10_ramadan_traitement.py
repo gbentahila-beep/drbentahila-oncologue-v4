@@ -66,7 +66,7 @@ P = {
             '<li>une perte de poids pendant le traitement, ou des difficultés à manger (voir <a '
             'href="perte-poids-cancer-casablanca">la perte de poids</a>) ;</li>'
             "<li>des vomissements, une diarrhée ou des aphtes douloureux dans la bouche ;</li>"
-            "<li>des reins fragiles, un diabète (surtout sous insuline ou avec de la cortisone), une maladie du cœur ;</li>"
+            "<li>des reins fragiles, un diabète (surtout sous insuline ou sous cortisone), une maladie du cœur ;</li>"
             "<li>des médicaments contre la douleur à prendre à heures fixes dans la journée ;</li>"
             "<li>une opération récente ou une grande fatigue.</li></ul>"
             "<p>Dans ces situations, le jeûne peut aggraver les effets du traitement et obliger à le décaler : protéger votre "
@@ -88,7 +88,7 @@ P = {
             "Un doute sur le jeûne pendant votre traitement ?", "html":
             "<p>Arrêtez de jeûner et buvez si vous ressentez :</p><ul>"
             "<li>des vertiges, un malaise ou une faiblesse inhabituelle ;</li>"
-            "<li>une fièvre au-dessus de 38,5 °C ou des frissons : appelez sans attendre, surtout si vous recevez une "
+            "<li>une fièvre à 38 °C ou plus, ou des frissons : appelez sans attendre, surtout si vous recevez une "
             "chimiothérapie ;</li>"
             "<li>des vomissements ou une diarrhée ;</li>"
             "<li>très peu d'urines, ou des urines très foncées ;</li>"
