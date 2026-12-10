@@ -43,9 +43,9 @@ T = [
     ("<li><strong>Le bilan de départ</strong> : prise de sang (dont le fonctionnement de la thyroïde, du foie et des reins) "
      "et imagerie de référence.</li>",
      "<li><strong>الفحوصات الأولية</strong>: تحليل دم (يشمل وظائف الغدة الدرقية والكبد والكليتين) وتصوير مرجعي.</li>"),
-    ("<li><strong>Les perfusions</strong> : en hôpital de jour, d'une durée de 30 à 60 minutes, toutes les 3 à 6 "
+    ("<li><strong>Les perfusions</strong> : en hôpital de jour, d'une durée de 30 à 60 minutes, toutes les 2 à 6 "
      "semaines.</li>",
-     "<li><strong>عمليات التسريب</strong>: في مستشفى النهار، لمدة 30 إلى 60 دقيقة، كل 3 إلى 6 أسابيع.</li>"),
+     "<li><strong>عمليات التسريب</strong>: في مستشفى النهار، لمدة 30 إلى 60 دقيقة، كل أسبوعين إلى 6 أسابيع.</li>"),
     ("<li><strong>Le suivi</strong> : une prise de sang avant chaque perfusion et une imagerie tous les 2 à 3 mois.</li>",
      "<li><strong>المتابعة</strong>: تحليل دم قبل كل تسريب، وتصوير كل شهرين إلى ثلاثة أشهر.</li>"),
     ('data-label="Organe"', 'data-label="العضو"'),
@@ -99,7 +99,7 @@ D = {
     "De plus en plus nombreux : poumon, rein, vessie, mélanome, ORL, certains cancers digestifs, du sein ou de l'utérus…":
         "عددها في تزايد: الرئة، والكلية، والمثانة، والورم الميلانيني، والأنف والأذن والحنجرة، وبعض السرطانات الهضمية، "
         "والثدي أو الرحم…",
-    "Des perfusions en hôpital de jour, toutes les 3 à 6 semaines.": "تسريب وريدي في مستشفى النهار، كل 3 إلى 6 أسابيع.",
+    "Des perfusions en hôpital de jour, toutes les 2 à 6 semaines.": "تسريب وريدي في مستشفى النهار، كل أسبوعين إلى 6 أسابيع.",
     "Souvent bien tolérée, mais elle peut provoquer des inflammations de différents organes, à signaler rapidement.":
         "يُتحمَّل جيدًا في الغالب، لكنه قد يسبّب التهابات في أعضاء مختلفة، يجب الإبلاغ عنها بسرعة.",
     "Non, l'immunothérapie n'est pas prise en charge par les caisses. Une demande peut être faite auprès de l'ANAM (Agence "

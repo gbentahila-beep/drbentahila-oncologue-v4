@@ -117,7 +117,7 @@ D = {
     "Faire relire son dossier avant de décider d'un traitement.": "عرض الملف على طبيب آخر قبل اتخاذ قرار العلاج.",
     "Col de l'utérus, endomètre, ovaire : radiothérapie et curiethérapie.":
         "عنق الرحم، وبطانة الرحم، والمبيض: العلاج بالأشعة والعلاج الإشعاعي الموضعي.",
-    "Quelques séances très précises, pour un séjour court.": "بضع حصص عالية الدقة، لإقامة قصيرة.",
+    "Quelques séances très précises, pour un séjour court.": "بضع جلسات عالية الدقة، لإقامة قصيرة.",
     "Questions fréquentes des patients venant de l'étranger": "أسئلة شائعة لدى المرضى القادمين من الخارج",
     "Oui, que vous soyez Marocain du monde ou patient d'un autre pays. La première consultation a lieu à Casablanca, avec "
     "votre dossier complet ; un compte rendu est remis pour le médecin qui vous suit dans votre pays.":

@@ -169,8 +169,8 @@ D = {
     "Les examens dépendent du cancer. Par exemple :": "تتوقف الفحوصات على نوع السرطان. على سبيل المثال:",
     "Les effets qui peuvent apparaître plus tard": "الآثار التي قد تظهر لاحقًا",
     "Quand appeler sans attendre ?": "متى تتصل دون انتظار؟",
-    "une fièvre au-dessus de 38,5 °C, surtout si vous recevez aussi une chimiothérapie ;":
-        "حمى تفوق 38,5 درجة، خاصة إذا كنت تتلقى أيضًا علاجًا كيميائيًا؛",
+    "une fièvre à 38 °C ou plus, surtout si vous recevez aussi une chimiothérapie ;":
+        "حمى بدرجة 38 مئوية أو أكثر، خاصة إذا كنت تتلقى أيضًا علاجًا كيميائيًا؛",
     "une plaie de la peau qui suinte, s'étend ou sent mauvais ;": "جرح في الجلد يرشح أو يتّسع أو تنبعث منه رائحة كريهة؛",
     "une douleur nouvelle et forte, ou une douleur qui augmente au lieu de diminuer ;":
         "ألم جديد وشديد، أو ألم يزداد بدل أن يخفّ؛",

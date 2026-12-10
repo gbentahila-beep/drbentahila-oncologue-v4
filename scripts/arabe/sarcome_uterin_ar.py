@@ -150,7 +150,7 @@ D = {
     "On vient de vous annoncer un sarcome utérin ?": f"أُخبرتِ للتو بإصابتك ب{NOM}؟",
     "Parce qu'il ressemble beaucoup à un fibrome bénin, à l'échographie comme à l'IRM. C'est l'analyse de l'utérus retiré "
     "qui permet de faire la différence.":
-        "لأنها تشبه كثيرًا الورم الليفي الحميد، في التصوير بالصدى كما في الرنين المغناطيسي. وتحليل الرحم المستأصل هو ما "
+        "لأنها تشبه كثيرًا الورم الليفي الحميد، في الفحص بالصدى كما في الرنين المغناطيسي. وتحليل الرحم المستأصل هو ما "
         "يتيح التمييز بينهما.",
     "Si les ovaires sont retirés avant la ménopause, oui. Votre médecin vous explique les conséquences et les solutions "
     "possibles.":

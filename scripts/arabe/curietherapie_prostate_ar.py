@@ -61,7 +61,7 @@ T = [
      "puis de fines aiguilles sont introduites dans la prostate à travers le périnée, sous contrôle échographique. Il n'y a "
      "pas d'incision.</li>",
      "<li><strong>الوضع</strong>: تحت التخدير النصفي أو العام، تُوضع قسطرة بولية، ثم تُدخَل إبر دقيقة في البروستاتا "
-     "عبر العِجان، تحت مراقبة بالموجات فوق الصوتية. ولا يوجد أي شق جراحي.</li>"),
+     "عبر العِجان، تحت المراقبة بالفحص بالصدى. ولا يوجد أي شق جراحي.</li>"),
     ("<li><strong>Le calcul du plan</strong> : la dose est calculée sur les images, au millimètre, pour traiter la prostate "
      "en protégeant l'urètre et le rectum.</li>",
      "<li><strong>حساب الخطة</strong>: تُحسب الجرعة على الصور، بدقة المليمتر، لعلاج البروستاتا مع حماية الإحليل "
@@ -142,7 +142,7 @@ D = {
         "بعض سرطانات البروستاتا الموضعية: وحده، أو مع العلاج بالأشعة الخارجية وأحيانًا مع علاج هرموني.",
     "Sous anesthésie, de fines aiguilles sont placées dans la prostate à travers la peau du périnée, guidées par "
     "échographie, sans incision. L'irradiation dure quelques minutes.":
-        "تحت التخدير، تُوضع إبر دقيقة في البروستاتا عبر جلد العِجان، بتوجيه من الموجات فوق الصوتية، دون شق جراحي. "
+        "تحت التخدير، تُوضع إبر دقيقة في البروستاتا عبر جلد العِجان، بتوجيه من الفحص بالصدى، دون شق جراحي. "
         "ويدوم التشعيع بضع دقائق.",
     "Le plus souvent une ou deux.": "في أغلب الأحيان جلسة أو جلستان.",
     "Courte : retour à domicile le jour même ou le lendemain.": "قصير: العودة إلى المنزل في اليوم نفسه أو في اليوم التالي.",

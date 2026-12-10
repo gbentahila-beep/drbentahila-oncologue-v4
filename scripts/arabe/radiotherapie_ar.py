@@ -67,9 +67,9 @@ T = ATTRIBUTS + [
      "<li><strong>سكانير التحضير</strong>: يُجرى في وضعية العلاج نفسها، أحيانًا مع قناع أو وسادة مصمَّمين على "
      "المقاس.</li>"),
     ("<li><strong>Le plan de traitement</strong> : le médecin dessine la zone à traiter et les organes à protéger, puis le "
-     "physicien calcule la dose. Cela demande en général une à deux semaines.</li>",
+     "physicien calcule la dose. Cela demande en général quelques jours.</li>",
      "<li><strong>خطة العلاج</strong>: تحدد الطبيبة المنطقة المراد علاجها والأعضاء التي يجب حمايتها، ثم يحسب "
-     "الفيزيائي الطبي الجرعة. ويتطلب ذلك عادة أسبوعًا إلى أسبوعين.</li>"),
+     "الفيزيائي الطبي الجرعة. ويتطلب ذلك عادة بضعة أيام.</li>"),
     ("<li><strong>Les séances</strong> : du lundi au vendredi, quelques minutes d'irradiation, sans douleur, pendant "
      "quelques jours à plusieurs semaines selon le cancer. Une image de contrôle vérifie la position.</li>",
      "<li><strong>الجلسات</strong>: من الاثنين إلى الجمعة، بضع دقائق من التشعيع دون ألم، لمدة تتراوح بين بضعة أيام "

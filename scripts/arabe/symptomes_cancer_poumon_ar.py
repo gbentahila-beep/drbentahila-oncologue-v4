@@ -46,7 +46,7 @@ T = [
      "il est découvert tard, plus les options se réduisent. Pour tout savoir sur les traitements : "
      '<a href="cancer-poumon-casablanca">le cancer du poumon</a>.</p>',
      "<p>إذا اكتُشف سرطان الرئة في مرحلة مبكرة، فغالبًا ما يمكن علاجه بهدف الشفاء، بالجراحة أو "
-     '<a href="radiotherapie-stereotaxique-sbrt-casablanca">بالعلاج بالأشعة التجسيمي</a> في بضع حصص. وكلما تأخر '
+     '<a href="radiotherapie-stereotaxique-sbrt-casablanca">بالعلاج بالأشعة التجسيمي</a> في بضع جلسات. وكلما تأخر '
      'اكتشافه، تقلّصت الخيارات. ولمعرفة كل شيء عن العلاجات: <a href="cancer-poumon-casablanca">سرطان الرئة</a>.</p>'),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Si un cancer du poumon est "
      "suspecté, elle peut vous aider à organiser le bilan, en lien avec votre pneumologue, puis assurer le traitement si le "

@@ -180,14 +180,14 @@ D = {
         "بعد العلاج الإشعاعي الموضعي للبروستاتا بالحبيبات الدائمة.",
     "Quelles techniques existent ?": "ما التقنيات المتوفرة؟",
     "Combien de temps entre la consultation et le début ?": "كم من الوقت بين الاستشارة وبداية العلاج؟",
-    "En général quelques jours à une ou deux semaines, le temps du scanner de préparation, du calcul du traitement et de "
+    "En général une à trois semaines, le temps du scanner de préparation, du calcul du traitement et de "
     "l'accord de prise en charge. En cas d'urgence, le traitement peut commencer plus vite.":
-        "عمومًا من بضعة أيام إلى أسبوع أو أسبوعين، وهو الوقت اللازم لسكانير التحضير، وحساب العلاج، والحصول على موافقة "
+        "عمومًا من أسبوع إلى ثلاثة أسابيع، وهو الوقت اللازم لسكانير التحضير، وحساب العلاج، والحصول على موافقة "
         "التكفّل. وفي الحالات المستعجلة، يمكن أن يبدأ العلاج بسرعة أكبر.",
     "Seulement si la tête est traitée, et sur la zone traitée.": "فقط إذا عولج الرأس، وفي المنطقة المعالَجة.",
     "Quels sont les effets secondaires ?": "ما الآثار الجانبية؟",
     "Oui. Elle soulage souvent une douleur liée à une métastase osseuse, ou un saignement, en peu de séances.":
-        "نعم. فهو يخفّف غالبًا الألم المرتبط بنقيلة عظمية، أو النزيف، في حصص قليلة.",
+        "نعم. فهو يخفّف غالبًا الألم المرتبط بنقيلة عظمية، أو النزيف، في جلسات قليلة.",
     "Chimiothérapie et autres traitements médicaux": "العلاج الكيميائي والعلاجات الدوائية الأخرى",
     "Quelle différence entre chimiothérapie, immunothérapie, thérapie ciblée et hormonothérapie ?":
         "ما الفرق بين العلاج الكيميائي، والعلاج المناعي، والعلاج الموجَّه، والعلاج الهرموني؟",

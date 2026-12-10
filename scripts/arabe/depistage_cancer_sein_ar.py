@@ -51,7 +51,7 @@ T = [
      "<li><strong>التصوير الشعاعي للثدي (الماموغرافيا)</strong>: صورة بالأشعة السينية للثديين، وهو الفحص المرجعي.</li>"),
     ("<li><strong>L'échographie</strong> : souvent ajoutée quand les seins sont denses, ce qui est fréquent chez les femmes "
      "jeunes, ou pour préciser une image.</li>",
-     "<li><strong>التصوير بالصدى</strong>: يُضاف غالبًا حين يكون الثديان كثيفين، وهو أمر شائع لدى النساء الشابات، أو "
+     "<li><strong>الفحص بالصدى</strong>: يُضاف غالبًا حين يكون الثديان كثيفين، وهو أمر شائع لدى النساء الشابات، أو "
      "لتوضيح صورة.</li>"),
     ("<li><strong>L'IRM</strong> : réservée aux femmes à haut risque ou à certaines images difficiles à interpréter.</li>",
      "<li><strong>الرنين المغناطيسي</strong>: يُخصَّص للنساء المعرّضات لخطر مرتفع أو لبعض الصور التي يصعب تفسيرها.</li>"),

@@ -30,14 +30,14 @@ T = [
      "s'agir d'un lymphœdème, une complication possible de la chirurgie ou de la radiothérapie des ganglions de l'aisselle. "
      "Pris tôt, il se traite bien. Voici comment le reconnaître, le soigner et protéger votre bras au quotidien.</p>",
      '<p class="pg-lead"><strong>هل أصبحت ذراعك أثقل أو أكثر انتفاخًا منذ علاجك؟</strong> قد يتعلق الأمر بوذمة لمفية، '
-     "وهي مضاعفة محتملة للجراحة أو للعلاج بالأشعة على عُقد الإبط اللمفية. وإذا اكتُشفت مبكرًا، فإن علاجها يعطي نتائج "
+     "وهي مضاعفة محتملة للجراحة أو للعلاج بالأشعة على عقد الإبط اللمفاوية. وإذا اكتُشفت مبكرًا، فإن علاجها يعطي نتائج "
      "جيدة. إليك كيف تتعرّفين عليها، وكيف تعالجينها، وكيف تحمين ذراعك في حياتك اليومية.</p>"),
     ('alt="Pose d\'un bandage de compression sur le bras pour traiter un lymphœdème"',
      'alt="وضع ضمادة ضاغطة على الذراع لعلاج الوذمة اللمفية"'),
     # l'essentiel
     ("<li><strong>Le lymphœdème</strong> est un gonflement du bras dû à une mauvaise circulation de la lymphe, après un "
      "traitement des ganglions de l'aisselle.</li>",
-     "<li><strong>الوذمة اللمفية</strong> انتفاخ في الذراع سببه ضعف دوران اللمف، بعد علاج العُقد اللمفية في "
+     "<li><strong>الوذمة اللمفية</strong> انتفاخ في الذراع سببه ضعف دوران اللمف، بعد علاج العقد اللمفاوية في "
      "الإبط.</li>"),
     ("<li><strong>Il touche environ une femme sur cinq</strong> après un cancer du sein, beaucoup moins souvent après un "
      "ganglion sentinelle qu'après un curage de l'aisselle.</li>",
@@ -59,14 +59,14 @@ T = [
      "<li><strong>التجريف الإبطي</strong>: يكون الخطر أعلى بنحو أربع مرات منه بعد خزعة العقدة الحارسة وحدها (نحو 20 % "
      "مقابل 6 %).</li>"),
     ("<li><strong>Un nombre important de ganglions retirés</strong>, et la mastectomie.</li>",
-     "<li><strong>استئصال عدد كبير من العُقد اللمفية</strong>، واستئصال الثدي.</li>"),
+     "<li><strong>استئصال عدد كبير من العقد اللمفاوية</strong>، واستئصال الثدي.</li>"),
     ("<li><strong>Le surpoids</strong> : c'est l'un des facteurs les mieux démontrés, et l'un des seuls sur lesquels on "
      "peut agir.</li>",
      "<li><strong>زيادة الوزن</strong>: وهي من أكثر العوامل ثبوتًا، ومن العوامل القليلة التي يمكن التأثير فيها.</li>"),
     ("<li><strong>La radiothérapie des ganglions</strong> (aisselle, creux au-dessus de la clavicule), surtout quand elle "
      "s'ajoute à un curage. Voir <a href=\"radiotherapie-apres-chirurgie-casablanca\">la radiothérapie après la "
      "chirurgie</a>.</li>",
-     "<li><strong>العلاج بالأشعة على العُقد اللمفية</strong> (الإبط، والحفرة فوق الترقوة)، خاصة عندما يُضاف إلى "
+     "<li><strong>العلاج بالأشعة على العقد اللمفاوية</strong> (الإبط، والحفرة فوق الترقوة)، خاصة عندما يُضاف إلى "
      'التجريف. اطّلعي على <a href="radiotherapie-apres-chirurgie-casablanca">العلاج بالأشعة بعد '
      "الجراحة</a>.</li>"),
     ("<li><strong>Une infection du bras</strong> du côté opéré.</li>",
@@ -131,7 +131,7 @@ T = [
      "(سيدي البرنوصي).</li>"),
     ("<li><strong>À apporter :</strong> le compte rendu opératoire (nombre de ganglions retirés), le compte rendu de "
      "radiothérapie et, si vous en avez, les mesures de vos bras faites par le kinésithérapeute.</li>",
-     "<li><strong>ما يجب إحضاره:</strong> تقرير العملية الجراحية (عدد العُقد المستأصلة)، وتقرير العلاج بالأشعة، وقياسات "
+     "<li><strong>ما يجب إحضاره:</strong> تقرير العملية الجراحية (عدد العقد المستأصلة)، وتقرير العلاج بالأشعة، وقياسات "
      "ذراعيك التي أجراها أخصائي العلاج الطبيعي إن وُجدت.</li>"),
     # titres avec césure protégée
     ('<h2 id="definition"><span class=nw>Qu\'est-ce</span> que le lymphœdème du bras ?</h2>',
@@ -192,8 +192,8 @@ D = {
     "le bras et une partie du sein. Quand ces ganglions sont retirés (curage) ou traités par radiothérapie, la lymphe peut "
     "moins bien s'évacuer : elle s'accumule et le bras gonfle. Le gonflement peut toucher la main, l'avant-bras, le bras "
     "entier, parfois le sein ou le côté du thorax.":
-        "اللمف سائل يجري في أوعية صغيرة ويمرّ عبر العُقد اللمفية. وعُقد الإبط تصرّف لمف الذراع وجزء من الثدي. وعندما "
-        "تُستأصل هذه العُقد (التجريف) أو تُعالَج بالأشعة، قد يصعب تصريف اللمف: فيتراكم وتنتفخ الذراع. وقد يشمل الانتفاخ "
+        "اللمف سائل يجري في أوعية صغيرة ويمرّ عبر العقد اللمفاوية. وعقد الإبط تصرّف لمف الذراع وجزء من الثدي. وعندما "
+        "تُستأصل هذه العقد (التجريف) أو تُعالَج بالأشعة، قد يصعب تصريف اللمف: فيتراكم وتنتفخ الذراع. وقد يشمل الانتفاخ "
         "اليد، أو الساعد، أو الذراع كلها، وأحيانًا الثدي أو جانب الصدر.",
     "Il peut apparaître quelques semaines après le traitement, mais aussi des mois ou des années plus tard ; le risque est "
     "le plus élevé pendant les deux premières années.":
@@ -201,7 +201,7 @@ D = {
         "السنتين الأوليين.",
     "Qui est le plus à risque ?": "من هي الأكثر عرضة للخطر؟",
     "La radiothérapie du sein seul, sans les ganglions, expose peu à ce risque.":
-        "أما العلاج بالأشعة على الثدي وحده، دون العُقد اللمفية، فلا يعرّض كثيرًا لهذا الخطر.",
+        "أما العلاج بالأشعة على الثدي وحده، دون العقد اللمفاوية، فلا يعرّض كثيرًا لهذا الخطر.",
     "Les premiers signes à surveiller": "العلامات الأولى التي يجب مراقبتها",
     "une sensation de lourdeur, de tension ou de fatigue dans le bras ;": "إحساس بالثقل أو الشد أو التعب في الذراع؛",
     "une bague, une montre ou une manche qui serre plus que d'habitude ;": "خاتم أو ساعة أو كُمّ يضيق أكثر من المعتاد؛",
@@ -246,9 +246,9 @@ D = {
     # lexique
     "Lymphe": "اللمف",
     "liquide clair qui circule dans les vaisseaux lymphatiques et passe par les ganglions":
-        "سائل صافٍ يجري في الأوعية اللمفية ويمرّ عبر العُقد اللمفية",
+        "سائل صافٍ يجري في الأوعية اللمفية ويمرّ عبر العقد اللمفاوية",
     "Curage axillaire": "التجريف الإبطي",
-    "opération qui retire plusieurs ganglions de l'aisselle": "عملية تستأصل عدة عُقد لمفية من الإبط",
+    "opération qui retire plusieurs ganglions de l'aisselle": "عملية تستأصل عدة عقد لمفاوية من الإبط",
     "Ganglion sentinelle": "العقدة الحارسة",
     "premier ganglion qui draine la tumeur, retiré seul pour vérifier s'il est atteint":
         "أول عقدة لمفية تصرّف الورم، تُستأصل وحدها للتحقق من إصابتها",
@@ -275,6 +275,6 @@ if __name__ == "__main__":
          optionnels={**GABARIT, **ETIQUETTES, **GUIDE}, fragments_opt=FRAGMENTS_GUIDE,
          noeuds={"MedicalCondition": maladie(
              NOM, ["الوذمة اللمفية بعد سرطان الثدي", "انتفاخ الذراع بعد سرطان الثدي"], anatomie="الطرف العلوي",
-             riskFactor=["التجريف الإبطي", "العلاج بالأشعة على العُقد اللمفية", "زيادة الوزن"],
+             riskFactor=["التجريف الإبطي", "العلاج بالأشعة على العقد اللمفاوية", "زيادة الوزن"],
              signOrSymptom=["انتفاخ الذراع", "ثقل الذراع"],
              possibleTreatment=["العلاج الطبيعي المزيل للاحتقان", "التصريف اللمفي اليدوي", "الكُمّ الضاغط"])})

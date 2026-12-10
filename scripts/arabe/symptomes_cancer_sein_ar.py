@@ -54,7 +54,7 @@ T = [
     ("<li><strong>Consultez votre médecin ou votre gynécologue</strong>, sans paniquer.</li>",
      "<li><strong>استشيري طبيبك أو طبيبك المختص في أمراض النساء</strong>، دون ذعر.</li>"),
     ("<li><strong>Une mammographie et une échographie</strong> sont demandées selon votre âge ; parfois une IRM.</li>",
-     "<li><strong>يُطلب تصوير الثدي الشعاعي والتصوير بالصدى</strong> حسب سنّك؛ وأحيانًا رنين مغناطيسي.</li>"),
+     "<li><strong>يُطلب تصوير الثدي الشعاعي والفحص بالصدى</strong> حسب سنّك؛ وأحيانًا رنين مغناطيسي.</li>"),
     ("<li><strong>Une biopsie</strong> est faite si une image est suspecte : c'est elle qui confirme ou non le "
      "diagnostic.</li>",
      "<li><strong>تُجرى خزعة</strong> إذا كانت إحدى الصور مشبوهة: فهي التي تؤكد التشخيص أو تنفيه.</li>"),

@@ -54,7 +54,7 @@ T = ETAPES_ETRANGER_T_F + [
      "href=\"cancers-gynecologiques-casablanca\">cancers gynécologiques</a> ; le déroulement des séances est décrit sur la "
      "page <a href=\"curietherapie-gynecologique-casablanca\">curiethérapie gynécologique</a>.</p>",
      "<p>الأعراض والفحوصات والعلاجات مشروحة بالتفصيل في صفحة <a href=\"cancers-gynecologiques-casablanca\">السرطانات "
-     "النسائية</a>؛ أما سير الحصص فموصوف في صفحة <a href=\"curietherapie-gynecologique-casablanca\">العلاج الإشعاعي "
+     "النسائية</a>؛ أما سير الجلسات فموصوف في صفحة <a href=\"curietherapie-gynecologique-casablanca\">العلاج الإشعاعي "
      "الموضعي النسائي</a>.</p>"),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Elle vous reçoit en consultation "
      "à Casablanca, réalise la radiothérapie et la curiethérapie gynécologique, prescrit la chimiothérapie et les autres "

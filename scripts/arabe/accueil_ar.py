@@ -111,7 +111,7 @@ T = [
      "كاملًا.</p><span class=lien>اطلب رأيًا ثانيًا ←</span>"),
     ("<h3>On vous a prescrit une radiothérapie</h3><p>Le déroulement des séances, les effets à attendre, la prise en "
      "charge : ce qu'il faut savoir avant de commencer.</p><span class=lien>Comprendre la radiothérapie →</span>",
-     "<h3>وُصف لك علاج بالأشعة</h3><p>سير الحصص، والآثار المتوقعة، والتكفل: ما يجب معرفته قبل البدء.</p>"
+     "<h3>وُصف لك علاج بالأشعة</h3><p>سير الجلسات، والآثار المتوقعة، والتكفل: ما يجب معرفته قبل البدء.</p>"
      "<span class=lien>فهم العلاج بالأشعة ←</span>"),
     ("<h3>Vous vivez à l'étranger</h3><p>Marocains du monde ou patients d'autres pays : préparez votre venue et votre "
      "consultation à Casablanca.</p><span class=lien>Préparer votre venue →</span>",
@@ -142,7 +142,7 @@ T = [
     ("alt=\"Le Dr Rita Bentahila valide le plan de traitement d'une radiothérapie (dosimétrie)\"",
      "alt=\"الدكتورة غيثة بنتهيلة تصادق على خطة علاج بالأشعة (قياس الجرعات)\""),
     ("<figcaption>Validation d'un plan de radiothérapie : chaque traitement est calculé et vérifié avant la première séance.</figcaption>",
-     "<figcaption>المصادقة على خطة علاج بالأشعة: يُحسب كل علاج ويُراجَع قبل الحصة الأولى.</figcaption>"),
+     "<figcaption>المصادقة على خطة علاج بالأشعة: يُحسب كل علاج ويُراجَع قبل الجلسة الأولى.</figcaption>"),
     ("<span class=eyebrow>Votre accompagnement</span><h2>Vous n'êtes pas seul face à la maladie.</h2>",
      "<span class=eyebrow>مرافقتك</span><h2>لست وحدك في مواجهة المرض.</h2>"),
     ("<p>« Quand on vous annonce un cancer, le plus important est de <strong>savoir que vous êtes soutenu et écouté</strong>. "
