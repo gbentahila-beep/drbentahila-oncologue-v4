@@ -100,11 +100,11 @@ T = [
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات سرطانات الجهاز العصبي المركزي (النقائل الدماغية)."
      f"</strong> {CHANGE} تحيّن مكانة العلاجات الجهازية الحديثة (العلاج المناعي، والعلاجات الموجّهة) والاستراتيجية "
      "متعددة الوسائل.</li>"),
-    ("<li><strong>ESTRO — Recommendations on stereotactic radiotherapy and radiosurgery for brain metastases.</strong> "
+    ("<li><strong>ASCO / SNO / ASTRO — Treatment for Brain Metastases, guideline (2022).</strong> "
      "Ce que ça change : encadre les indications, les volumes cibles et les contraintes dosimétriques de la radiothérapie "
      "stéréotaxique cérébrale.</li>",
-     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): توصيات حول العلاج بالأشعة التجسيمي والجراحة "
-     f"الإشعاعية للنقائل الدماغية.</strong> {CHANGE} تؤطّر الدواعي، والأحجام المستهدفة، وحدود الجرعة في العلاج بالأشعة "
+     "<li><strong>الجمعية الأمريكية لطب الأورام السريري وجمعية أورام الأعصاب والجمعية الأمريكية لعلاج الأورام بالأشعة (ASCO / SNO / ASTRO): إرشادات علاج النقائل الدماغية (2022).</strong>"
+     f" {CHANGE} تؤطّر الدواعي، والأحجام المستهدفة، وحدود الجرعة في العلاج بالأشعة "
      "التجسيمي للدماغ.</li>"),
     ("<li><strong>ASTRO — Whole brain radiation therapy with hippocampal avoidance guidelines.</strong> Ce que ça change : "
      "encadre l'épargne hippocampique pendant l'irradiation cérébrale totale pour préserver la mémoire.</li>",

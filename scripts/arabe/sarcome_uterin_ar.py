@@ -84,10 +84,10 @@ T = [
      f"<summary>هل {NOM} سرطان في بطانة الرحم؟</summary>"),
     faq_pec(feminin=True),
     # sources
-    ("<li><strong>ESMO — Uterine Sarcomas Clinical Practice Guidelines.</strong> Ce que ça change : encadre la prise en "
+    ("<li><strong>ESMO — Soft Tissue and Visceral Sarcomas Clinical Practice Guideline (sarcomes utérins inclus).</strong> Ce que ça change : encadre la prise en "
      "charge chirurgicale (voie abdominale privilégiée pour éviter la morcellation), les indications de chimiothérapie pour "
      "le léiomyosarcome et d'hormonothérapie pour le sarcome stromal endométrial.</li>",
-     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO): إرشادات الممارسة السريرية لساركومات الرحم.</strong> "
+     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO): إرشادات الممارسة السريرية للساركوما الرخوة والحشوية (بما فيها ساركوما الرحم).</strong> "
      f"{CHANGE} تؤطّر التكفّل الجراحي (تفضيل الشق البطني لتجنّب تقطيع الورم)، ودواعي العلاج الكيميائي في الساركوما "
      "العضلية الملساء، والعلاج الهرموني في ساركوما سدى بطانة الرحم.</li>"),
     ("<li><strong>NCCN — Uterine Neoplasms Clinical Practice Guidelines in Oncology.</strong> Ce que ça change : précise la "
@@ -99,12 +99,11 @@ T = [
      "de métastasectomie pulmonaire et la stratégie de surveillance.</li>",
      "<li><strong>الجمعية الأمريكية لطب الأورام السريري (ASCO): موارد تثقيفية حول ساركومات الرحم.</strong> "
      f"{CHANGE} تحيّن دواعي استئصال النقائل الرئوية واستراتيجية المراقبة.</li>"),
-    ("<li><strong>ESGO–ESTRO–ESP — Guidelines for the Management of Patients with Endometrial Carcinoma (with section on "
-     "uterine sarcomas).</strong> Ce que ça change : standardise la classification FIGO 2009 et l'analyse "
+    ("<li><strong>ESGO–ESTRO–ESP — Guidelines for the Management of Patients with Endometrial Carcinoma (2021).</strong>"
+     " Ce que ça change : standardise la classification FIGO 2009 et l'analyse "
      "anatomopathologique.</li>",
-     "<li><strong>الجمعيات الأوروبية لأورام النساء، والعلاج بالأشعة، وعلم الأمراض "
-     "(<span class=nw><bdi>ESGO–ESTRO–ESP</bdi></span>): إرشادات التكفّل بمريضات سرطان بطانة الرحم (مع فصل عن ساركومات "
-     f"الرحم).</strong> {CHANGE} توحّد تصنيف الاتحاد الدولي لأمراض النساء والتوليد (FIGO 2009) والتحليل التشريحي المرضي."
+     "<li><strong>الجمعية الأوروبية لأورام النساء والجمعية الأوروبية للعلاج بالأشعة والأورام والجمعية الأوروبية لعلم الأمراض (ESGO–ESTRO–ESP): إرشادات التكفّل بمريضات سرطان بطانة الرحم (2021).</strong>"
+     f" {CHANGE} توحّد تصنيف الاتحاد الدولي لأمراض النساء والتوليد (FIGO 2009) والتحليل التشريحي المرضي."
      "</li>"),
     ("<li><strong>OMS / WHO Classification of Female Genital Tumours (5e édition).</strong> Ce que ça change : standardise "
      "la nomenclature des sous-types (léiomyosarcome, sarcome stromal endométrial bas/haut grade, adénosarcome) et intègre "

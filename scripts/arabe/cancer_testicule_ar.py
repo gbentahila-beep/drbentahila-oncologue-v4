@@ -120,9 +120,9 @@ T = [
      "et type histologique.</li>",
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات سرطان الخصية.</strong> "
      f"{CH} توحّد القرارات حسب المرحلة والنوع النسيجي.</li>"),
-    ("<li><strong>ESTRO — Guidelines on radiotherapy for seminoma.</strong> Ce qui change pour vous : cadre les volumes "
+    ("<li><strong>German Clinical Practice Guideline — Germ Cell Tumours of the Testes, Part II: treatment (2021).</strong> Ce qui change pour vous : cadre les volumes "
      "lombo-aortiques et la protection du testicule controlatéral.</li>",
-     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): إرشادات العلاج بالأشعة للورم المنوي.</strong> "
+     "<li><strong>الإرشادات السريرية الألمانية حول أورام الخلايا الجرثومية في الخصية، الجزء الثاني: العلاج (2021).</strong> "
      f"{CH} تؤطّر الأحجام القطنية الأبهرية وحماية الخصية المقابلة.</li>"),
     ("<li><strong>WHO Classification of Tumours of the Urinary System and Male Genital Organs (5e édition).</strong> Ce qui "
      "change pour vous : harmonise la classification anatomopathologique séminome / TGNS.</li>",

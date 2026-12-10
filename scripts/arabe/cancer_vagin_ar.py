@@ -80,10 +80,10 @@ T = [
      "التكفّل بمريضات سرطان المهبل (2023).</strong> ما الذي تغيّره: تؤطّر مكانة العلاج الإشعاعي الموضعي المهبلي الحصري "
      "في المرحلة الأولى، والجمع بين العلاج الإشعاعي الكيميائي والعلاج الإشعاعي الموضعي في المرحلتين الثانية "
      "والثالثة.</li>"),
-    ("<li><strong>ESMO — Vulvar and Vaginal Cancer Clinical Practice Guidelines.</strong> Ce que ça change : encadre "
+    ("<li><strong>FIGO Cancer Report 2021 — Cancer of the vagina.</strong> Ce que ça change : encadre "
      "l'utilisation de la radio-chimiothérapie concomitante et l'introduction de l'immunothérapie en situation "
      "avancée.</li>",
-     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO): إرشادات الممارسة السريرية لسرطان الفرج والمهبل.</strong> ما الذي "
+     "<li><strong>تقرير الاتحاد الدولي لأمراض النساء والتوليد (FIGO) حول السرطان 2021: سرطان المهبل.</strong> ما الذي "
      "تغيّره: تؤطّر استعمال العلاج الإشعاعي الكيميائي المتزامن وإدخال العلاج المناعي في المرحلة المتقدمة.</li>"),
     ("<li><strong>NCCN — Vaginal Cancer Guidelines.</strong> Ce que ça change : actualise les schémas de radiothérapie "
      "pelvienne modulée (IMRT/VMAT) et de curiethérapie interstitielle pour les lésions épaisses.</li>",

@@ -109,10 +109,10 @@ T = [
      "chimiothérapie, de radiothérapie pelvienne et de curiethérapie vaginale selon le risque.</li>",
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات أورام الرحم.</strong> ما الذي تغيّره: تحيّن دواعي "
      "العلاج الكيميائي، والعلاج بالأشعة للحوض، والعلاج الإشعاعي الموضعي المهبلي حسب الخطر.</li>"),
-    ("<li><strong>ASCO — Recommendations on adjuvant therapy for endometrial cancer.</strong> Ce que ça change : précise les "
+    ("<li><strong>ESGO / ESTRO / ESP — Guidelines for the management of patients with endometrial carcinoma, update 2025.</strong> Ce que ça change : précise les "
      "indications de la séquence chimio-radiothérapie en stade III et le rôle de l'immunothérapie en stade avancé "
      "MMRd.</li>",
-     "<li><strong>الجمعية الأمريكية لطب الأورام السريري (ASCO): توصيات حول العلاج المساعد لسرطان بطانة الرحم.</strong> "
+     "<li><strong>الجمعية الأوروبية لأورام النساء والجمعية الأوروبية للعلاج بالأشعة والأورام والجمعية الأوروبية لعلم الأمراض (ESGO / ESTRO / ESP): إرشادات التكفّل بمريضات سرطان بطانة الرحم، تحديث 2025.</strong> "
      "ما الذي تغيّره: تحدّد دواعي تسلسل العلاج الكيميائي ثم العلاج بالأشعة في المرحلة الثالثة، ودور العلاج المناعي في "
      "المرحلة المتقدمة ذات النمط MMRd.</li>"),
     ("<li><strong>OMS / WHO Classification of Female Genital Tumours (5e édition).</strong> Ce que ça change : standardise la "

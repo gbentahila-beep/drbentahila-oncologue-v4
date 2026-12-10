@@ -202,6 +202,8 @@ def page(slug, T, D, titre, description, date, fil, permis=(), optionnels=None, 
     fr = open(f"{slug}.html", encoding="utf-8").read()
     i, j = fr.index("<main"), fr.index("</main>") + len("</main>")
     c = fr[i:j].replace("&nbsp;", " ").replace("\xa0", " ").replace("\u202f", " ")
+    # Références ajoutées sous les sources (p50_sources_verifiables) : remises après traduction
+    c = re.sub(r' <span class="src-ref"[^>]*>.*?</span>(?=</li>)', "", c)
     for avant, apres in T:
         c = remplacer(c, avant, apres)
     for avant, apres in fragments_opt:

@@ -100,10 +100,10 @@ T = [
      "</strong> Ce que ça change : standardise la classification des schwannomes et leur grade OMS.</li>",
      "<li><strong>منظمة الصحة العالمية (WHO): تصنيف أورام الجهاز العصبي المركزي (الطبعة الخامسة، 2021).</strong> "
      f"{CHANGE} توحّد تصنيف الأورام الشفانية ودرجتها حسب منظمة الصحة العالمية.</li>"),
-    ("<li><strong>Manchester International Consensus on Vestibular Schwannoma Management.</strong> Ce que ça change : "
+    ("<li><strong>Congress of Neurological Surgeons — Guidelines on the Treatment of Adults With Vestibular Schwannomas (2018).</strong> Ce que ça change : "
      "harmonise les critères de décision entre surveillance, radiothérapie et chirurgie selon la taille (système "
      "Koos).</li>",
-     "<li><strong>إجماع مانشستر الدولي حول التكفّل بالورم الشفاني الدهليزي.</strong> "
+     "<li><strong>مؤتمر جرّاحي الأعصاب (CNS): إرشادات علاج البالغين المصابين بالأورام الشفانية الدهليزية (2018).</strong> "
      f"{CHANGE} يوحّد معايير الاختيار بين المراقبة والعلاج بالأشعة والجراحة حسب الحجم (تصنيف كوس).</li>"),
 ]
 

@@ -101,19 +101,19 @@ T = [
      "<li><strong>الجمعيات الأوروبية لأورام النساء والعلاج بالأشعة وعلم الأمراض (<span class=nw><bdi>ESGO / ESTRO / ESP</bdi></span>): إرشادات "
      "سرطان الفرج (2023).</strong> ما الذي تغيّره: تؤطّر مكانة العقدة الحارسة الأُربية، ودواعي الجراحة المحافِظة، ودور "
      "العلاج الإشعاعي الكيميائي المساعد أو الحصري.</li>"),
-    ("<li><strong>ESMO — Vulvar Cancer Clinical Practice Guidelines.</strong> Ce que ça change : encadre l'utilisation de la "
+    ("<li><strong>FIGO Cancer Report 2021 — Cancer of the vulva.</strong> Ce que ça change : encadre l'utilisation de la "
      "radio-chimiothérapie concomitante, les stratégies en stade avancé et l'introduction de l'immunothérapie en situation "
      "métastatique.</li>",
-     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO): إرشادات الممارسة السريرية لسرطان الفرج.</strong> ما الذي تغيّره: "
+     "<li><strong>تقرير الاتحاد الدولي لأمراض النساء والتوليد (FIGO) حول السرطان 2021: سرطان الفرج.</strong> ما الذي تغيّره: "
      "تؤطّر استعمال العلاج الإشعاعي الكيميائي المتزامن، والاستراتيجيات في المرحلة المتقدمة، وإدخال العلاج المناعي في "
      "المرحلة النقيلية.</li>"),
     ("<li><strong>NCCN — Vulvar Cancer Guidelines.</strong> Ce que ça change : actualise les schémas de radiothérapie "
      "pelvienne et inguinale modulée (IMRT/VMAT) et les indications de chimiothérapie radiosensibilisante.</li>",
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات سرطان الفرج.</strong> ما الذي تغيّره: تحيّن بروتوكولات "
      "العلاج بالأشعة المعدَّل الشدة للحوض والأُربية (<bdi>IMRT/VMAT</bdi>) ودواعي العلاج الكيميائي المحسِّس للأشعة.</li>"),
-    ("<li><strong>ASCO — Recommendations on management of vulvar cancer.</strong> Ce que ça change : précise les "
+    ("<li><strong>BGCS — Vulval cancer guidelines, update on recommendations for practice (2023).</strong> Ce que ça change : précise les "
      "indications du ganglion sentinelle, du curage et de la séquence chirurgie-radiothérapie.</li>",
-     "<li><strong>الجمعية الأمريكية لطب الأورام السريري (ASCO): توصيات حول التكفّل بسرطان الفرج.</strong> ما الذي تغيّره: "
+     "<li><strong>الجمعية البريطانية لسرطانات النساء (BGCS): إرشادات سرطان الفرج، تحديث توصيات الممارسة (2023).</strong> ما الذي تغيّره: "
      "تحدّد دواعي العقدة الحارسة، والتجريف، وتسلسل الجراحة ثم العلاج بالأشعة.</li>"),
     ("<li><strong>OMS / WHO Classification of Female Genital Tumours (5e édition).</strong> Ce que ça change : standardise la "
      "nomenclature anatomopathologique (carcinome épidermoïde HPV-associé vs HPV-indépendant, VIN) intégrée dans votre "

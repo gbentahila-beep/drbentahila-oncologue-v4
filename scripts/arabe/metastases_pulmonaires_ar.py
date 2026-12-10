@@ -102,9 +102,9 @@ T = [
      "<summary>هل يجب إعادة الخزعة؟</summary>"),
     faq_pec(feminin=False),
     # sources
-    ("<li><strong>ESMO — Clinical Practice Guidelines: Oligometastatic Disease.</strong> Ce que ça change : définit "
+    ("<li><strong>ESTRO / EORTC — Consensus on characterisation and classification of oligometastatic disease (2020).</strong> Ce que ça change : définit "
      "l'oligométastase et précise les indications de traitement local agressif (SBRT, chirurgie) dans cette situation.</li>",
-     "<li><strong>الجمعية الأوروبية لطب الأورام (ESMO): إرشادات الممارسة السريرية للمرض قليل النقائل.</strong> "
+     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام والمنظمة الأوروبية لأبحاث وعلاج السرطان (ESTRO / EORTC): إجماع حول توصيف وتصنيف المرض قليل النقائل (2020).</strong> "
      f"{CHANGE} تعرّف النقائل القليلة وتحدّد دواعي العلاج الموضعي المكثّف (العلاج بالأشعة التجسيمي، والجراحة) في هذه "
      "الحالة.</li>"),
     ("<li><strong>ASTRO — Guideline on Stereotactic Body Radiation Therapy (SBRT).</strong> Ce que ça change : encadre "
@@ -115,9 +115,9 @@ T = [
      "standardise la prise en charge des métastases pulmonaires selon l'origine et le contexte.</li>",
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات سرطان الرئة غير صغير الخلايا والنقائل حسب الموضع."
      f"</strong> {CHANGE} توحّد التكفّل بالنقائل الرئوية حسب المصدر والسياق.</li>"),
-    ("<li><strong>EORTC — Standards d'imagerie pulmonaire en oncologie.</strong> Ce que ça change : harmonise les "
+    ("<li><strong>RECIST 1.1 (EORTC) — Critères d'évaluation de la réponse des tumeurs solides en imagerie.</strong> Ce que ça change : harmonise les "
      "protocoles de scanner et de TEP pour la détection et le suivi des métastases.</li>",
-     "<li><strong>المنظمة الأوروبية لأبحاث وعلاج السرطان (EORTC): معايير التصوير الرئوي في طب الأورام.</strong> "
+     "<li><strong>معايير RECIST 1.1 (EORTC): معايير تقييم استجابة الأورام الصلبة بالتصوير.</strong> "
      f"{CHANGE} توحّد بروتوكولات السكانير والتصوير المقطعي بالإصدار البوزيتروني للكشف عن النقائل ومتابعتها.</li>"),
     ("<li><strong>ESTRO — Recommandations sur la radiothérapie stéréotaxique extracrânienne.</strong> Ce que ça change : "
      "référence européenne pour les techniques, contrôles qualité et suivi à long terme de la SBRT.</li>",

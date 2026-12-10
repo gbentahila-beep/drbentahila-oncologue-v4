@@ -76,10 +76,10 @@ T = [
      f"<summary>هل {NOM} سرطان؟</summary>"),
     faq_pec(feminin=False),
     # sources
-    ("<li><strong>EANO — European Association of Neuro-Oncology Guidelines on craniopharyngiomas.</strong> Ce que ça "
+    ("<li><strong>National UK guidelines for the management of paediatric craniopharyngioma (2023).</strong> Ce que ça "
      "change : encadre les indications chirurgicales, radiothérapeutiques et la place émergente de la thérapie "
      "ciblée.</li>",
-     "<li><strong>الجمعية الأوروبية لطب أورام الجهاز العصبي (EANO): إرشادات حول الأورام القحفية البلعومية.</strong> "
+     "<li><strong>الإرشادات الوطنية البريطانية للتكفّل بالورم القحفي البلعومي لدى الأطفال (2023).</strong> "
      f"{CHANGE} تؤطّر دواعي الجراحة والعلاج بالأشعة، والمكانة الناشئة للعلاج الموجّه.</li>"),
     ("<li><strong>NCCN — Central Nervous System Cancers Guidelines (craniopharyngiomes).</strong> Ce que ça change : "
      "actualise la stratégie multimodale et l'apport des thérapies ciblées pour les formes papillaires BRAF-mutées.</li>",
@@ -96,12 +96,11 @@ T = [
      "comme marqueur clé de la forme papillaire.</li>",
      "<li><strong>منظمة الصحة العالمية (WHO): تصنيف أورام الجهاز العصبي المركزي (الطبعة الخامسة، 2021).</strong> "
      f"{CHANGE} تميّز رسميًا بين الشكلين (المينائي والحليمي) وتُدمج طفرة {BRAF} واسمًا أساسيًا للشكل الحليمي.</li>"),
-    ("<li><strong>Endocrine Society / ESPE — Clinical practice guidelines on hypopituitarism and craniopharyngioma "
-     "follow-up.</strong> Ce que ça change : encadre la supplémentation hormonale, le suivi endocrinien et la prise en "
+    ("<li><strong>Endocrine Society — Hormonal Replacement in Hypopituitarism in Adults, Clinical Practice Guideline (2016).</strong>"
+     " Ce que ça change : encadre la supplémentation hormonale, le suivi endocrinien et la prise en "
      "charge du diabète insipide.</li>",
-     "<li><strong>جمعية الغدد الصماء الأمريكية (<span class=nw><bdi>Endocrine Society</bdi></span>) والجمعية الأوروبية "
-     "لطب الغدد الصماء لدى الأطفال (ESPE): إرشادات الممارسة السريرية حول قصور الغدة النخامية ومتابعة الورم القحفي "
-     f"البلعومي.</strong> {CHANGE} تؤطّر التعويض الهرموني، ومتابعة الغدد الصماء، والتكفّل بالسكري الكاذب.</li>"),
+     "<li><strong>جمعية الغدد الصماء (Endocrine Society): إرشادات التعويض الهرموني في قصور الغدة النخامية لدى البالغين (2016).</strong>"
+     f" {CHANGE} تؤطّر التعويض الهرموني، ومتابعة الغدد الصماء، والتكفّل بالسكري الكاذب.</li>"),
 ]
 
 D = {

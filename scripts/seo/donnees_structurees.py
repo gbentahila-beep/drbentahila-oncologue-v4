@@ -243,10 +243,13 @@ def construire(f, h):
         for li in src.find_parent("section").find_all("li"):
             st = li.find("strong")
             nom = texte(str(st if st else li)).rstrip(".")
-            a = li.find("a", href=True)
+            ref = li.find("span", class_="src-ref")  # référence vérifiable (p50_sources_verifiables)
+            a = (ref or li).find("a", href=True)
             cw = {"@type": "CreativeWork", "name": nom}
             if a and a["href"].startswith("http"):
                 cw["url"] = a["href"]
+            if ref and ref.get("data-an"):
+                cw["datePublished"] = ref["data-an"]
             cit.append(cw)
         if cit:
             page["citation"] = cit

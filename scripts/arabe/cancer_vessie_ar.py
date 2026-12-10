@@ -119,10 +119,10 @@ T = [
      "thérapeutique, y compris la place de la radio-chimiothérapie de préservation.</li>",
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات سرطان المثانة.</strong> "
      f"{CH} تؤطّر التسلسل التشخيصي والعلاجي، بما في ذلك مكانة العلاج الإشعاعي الكيميائي للحفاظ على المثانة.</li>"),
-    ("<li><strong>ESTRO — Recommendations on bladder preservation by chemoradiation.</strong> Ce qui change pour vous : "
+    ("<li><strong>AUA / ASCO / SUO — Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer (mise à jour 2024).</strong> Ce qui change pour vous : "
      "cadre les indications, les volumes et la chimiothérapie concomitante pour la préservation vésicale.</li>",
-     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): توصيات حول الحفاظ على المثانة بالعلاج الإشعاعي "
-     f"الكيميائي.</strong> {CH} تؤطّر الدواعي، والأحجام المستهدفة، والعلاج الكيميائي المتزامن للحفاظ على المثانة.</li>"),
+     "<li><strong>الجمعيات الأمريكية لجراحة المسالك البولية وطب الأورام وأورام المسالك البولية (AUA / ASCO / SUO): علاج سرطان المثانة الغازي للعضلة غير المنتشر (تحديث 2024).</strong>"
+     f" {CH} تؤطّر الدواعي، والأحجام المستهدفة، والعلاج الكيميائي المتزامن للحفاظ على المثانة.</li>"),
     ("<li><strong>WHO Classification of Tumours of the Urinary System (5e édition, 2022).</strong> Ce qui change pour vous : "
      "harmonise la classification anatomopathologique et les grades des carcinomes urothéliaux.</li>",
      "<li><strong>منظمة الصحة العالمية (WHO): تصنيف أورام الجهاز البولي (الطبعة الخامسة، 2022).</strong> "

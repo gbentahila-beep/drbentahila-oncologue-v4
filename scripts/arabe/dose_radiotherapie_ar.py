@@ -166,10 +166,10 @@ T = [
     ("<summary><span class=q>Moins de séances, <span class=nw>est-ce</span> moins efficace ?</span></summary>",
      "<summary>هل جلسات أقل تعني فعالية أقل؟</summary>"),
     # sources
-    ("<li><strong>SFRO — RECORAD, recommandations françaises de radiothérapie (2022).</strong> Ce qui change pour vous : "
+    ("<li><strong>SFRO — RecoRad, recommandations françaises de radiothérapie (4e édition, 2025).</strong> Ce qui change pour vous : "
      "fixent pour chaque cancer les doses, le nombre de séances et les limites pour les organes sains.</li>",
-     "<li><strong>الجمعية الفرنسية للعلاج بالأشعة في الأورام (SFRO): مرجع <bdi>RECORAD</bdi>، التوصيات الفرنسية للعلاج "
-     "بالأشعة (2022).</strong> ما الذي تغيّره بالنسبة لك: تحدّد لكل سرطان الجرعات وعدد الجلسات وحدود الأعضاء "
+     "<li><strong>الجمعية الفرنسية لعلاج الأورام بالأشعة (SFRO): RecoRad، التوصيات الفرنسية للعلاج بالأشعة (الطبعة الرابعة، 2025).</strong>"
+     " ما الذي تغيّره بالنسبة لك: تحدّد لكل سرطان الجرعات وعدد الجلسات وحدود الأعضاء "
      "السليمة.</li>"),
     ("<li><strong>Haviland JS et al. The UK Standardisation of Breast Radiotherapy (START) trials. Lancet Oncol "
      "2013.</strong> Ce qui change pour vous : ont validé le schéma en 15 séances pour le sein.</li>",

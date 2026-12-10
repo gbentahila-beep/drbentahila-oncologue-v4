@@ -110,10 +110,10 @@ T = [
      "profil de risque et les sous-types histologiques.</li>",
      "<li><strong>الشبكة الوطنية الشاملة للسرطان (NCCN): إرشادات سرطان الكلى.</strong> ما الذي تغيّره: تحدّد الخيارات "
      "العلاجية حسب درجة الخطر والأنواع النسيجية الفرعية.</li>"),
-    ("<li><strong>ESTRO — Recommendations on stereotactic radiotherapy for primary renal cell carcinoma.</strong> Ce que ça "
+    ("<li><strong>ISRS — Stereotactic body radiotherapy for primary renal cell carcinoma, practice guideline (2024).</strong> Ce que ça "
      "change : encadre les indications émergentes de la SBRT pour les tumeurs primitives non opérables.</li>",
-     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام (ESTRO): توصيات حول العلاج بالأشعة التجسيمي لسرطانة الخلايا "
-     "الكلوية الأولية.</strong> ما الذي تغيّره: تؤطّر الدواعي الناشئة للعلاج بالأشعة التجسيمي (SBRT) للأورام الأولية غير "
+     "<li><strong>الجمعية الدولية للجراحة الإشعاعية (ISRS): إرشادات العلاج بالأشعة التجسيمي لسرطان الخلايا الكلوية الأولي (2024).</strong>"
+     " ما الذي تغيّره: تؤطّر الدواعي الناشئة للعلاج بالأشعة التجسيمي (SBRT) للأورام الأولية غير "
      "القابلة للجراحة.</li>"),
     ("<li><strong>OMS / WHO Classification of Tumours of the Urinary System (5e édition).</strong> Ce que ça change : "
      "standardise la classification histologique des cancers du rein intégrée dans votre compte-rendu.</li>",

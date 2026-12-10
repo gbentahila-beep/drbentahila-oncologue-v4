@@ -86,9 +86,9 @@ T = [
      "harmonisent les protocoles et la surveillance.</li>",
      "<li><strong>الجمعية الأمريكية لطب الأورام السريري (ASCO) وجمعية العلاج المناعي للسرطان (SITC): "
      "الإرشادات.</strong> ما الذي تغيّره بالنسبة لك: توحّد البروتوكولات والمراقبة.</li>"),
-    ("<li><strong>WHO — Cadre de remboursement des traitements anticancéreux innovants dans les systèmes de santé "
-     "émergents.</strong> Ce qui change pour vous : éclaire le contexte de la prise en charge ANAM au Maroc.</li>",
-     "<li><strong>منظمة الصحة العالمية (WHO): إطار تعويض علاجات السرطان المبتكرة في الأنظمة الصحية الناشئة.</strong> "
+    ("<li><strong>OMS / WHO — Liste modèle des médicaments essentiels (24e liste, 2025).</strong>"
+     " Ce qui change pour vous : éclaire le contexte de la prise en charge ANAM au Maroc.</li>",
+     "<li><strong>منظمة الصحة العالمية (WHO): القائمة النموذجية للأدوية الأساسية (القائمة الرابعة والعشرون، 2025).</strong> "
      "ما الذي تغيّره بالنسبة لك: يوضّح سياق تكفّل الوكالة الوطنية للتأمين الصحي في المغرب.</li>"),
 ]
 

@@ -85,14 +85,14 @@ T = [
      "<summary>متى يُقترح العلاج بالأشعة؟</summary>"),
     faq_pec(feminin=False),
     # sources
-    ("<li><strong>Endocrine Society / European Society of Endocrinology — Guidelines on the management of pituitary "
-     "adenomas.</strong> Ce que ça change : encadre la place des médicaments, de la chirurgie et de la radiothérapie.</li>",
-     "<li><strong>جمعية الغدد الصماء الأمريكية (<span class=nw><bdi>Endocrine Society</bdi></span>) والجمعية الأوروبية "
-     f"لعلم الغدد الصماء (ESE): إرشادات التكفّل بالأورام الغدية النخامية.</strong> {CHANGE} تؤطّر مكانة الأدوية، والجراحة، "
+    ("<li><strong>European Society of Endocrinology — Clinical Practice Guidelines for aggressive pituitary tumours and carcinomas (2018).</strong>"
+     " Ce que ça change : encadre la place des médicaments, de la chirurgie et de la radiothérapie.</li>",
+     "<li><strong>الجمعية الأوروبية لطب الغدد الصماء (ESE): إرشادات الممارسة السريرية للأورام النخامية العدوانية وسرطانات الغدة النخامية (2018).</strong>"
+     f" {CHANGE} تؤطّر مكانة الأدوية، والجراحة، "
      "والعلاج بالأشعة.</li>"),
-    ("<li><strong>EANO — European Association of Neuro-Oncology Guidelines on pituitary tumors.</strong> Ce que ça "
+    ("<li><strong>Pituitary Society — International Consensus Statement on prolactin-secreting pituitary adenomas (2023).</strong> Ce que ça "
      "change : structure la démarche multidisciplinaire et les indications de la radiothérapie.</li>",
-     "<li><strong>الجمعية الأوروبية لطب أورام الجهاز العصبي (EANO): إرشادات حول أورام الغدة النخامية.</strong> "
+     "<li><strong>جمعية الغدة النخامية (Pituitary Society): بيان إجماع دولي حول الأورام الغدية النخامية المفرزة للبرولاكتين (2023).</strong> "
      f"{CHANGE} تنظّم المقاربة متعددة التخصصات ودواعي العلاج بالأشعة.</li>"),
     ("<li><strong>ESTRO — Recommendations on stereotactic radiotherapy and radiosurgery for pituitary adenomas.</strong> "
      "Ce que ça change : encadre les indications de la radiothérapie stéréotaxique et de la radiothérapie modulée selon la "

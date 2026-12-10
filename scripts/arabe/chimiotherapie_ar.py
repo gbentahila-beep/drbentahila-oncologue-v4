@@ -121,9 +121,9 @@ T = [
      "soins de support.</strong> Ce qui change pour vous : harmonisent la prise en charge soignante au quotidien.</li>",
      "<li><strong>الجمعية الأوروبية لتمريض الأورام (EONS): توصيات حول تدبير الحجرات القابلة للزرع والرعاية "
      "الداعمة.</strong> ما الذي تغيّره بالنسبة لك: توحّد الرعاية التمريضية اليومية.</li>"),
-    ("<li><strong>Société Française de Préservation de la Fertilité — recommandations.</strong> Ce qui change pour vous : "
+    ("<li><strong>ASCO — Fertility Preservation in People With Cancer, guideline update (2025).</strong> Ce qui change pour vous : "
      "cadrent l'organisation de la préservation de fertilité avant tout traitement gonadotoxique.</li>",
-     "<li><strong>الجمعية الفرنسية للحفاظ على الخصوبة: توصيات.</strong> ما الذي تغيّره بالنسبة لك: تؤطّر تنظيم الحفاظ "
+     "<li><strong>الجمعية الأمريكية لطب الأورام السريري (ASCO): الحفاظ على الخصوبة لدى المصابين بالسرطان، تحديث الإرشادات (2025).</strong> ما الذي تغيّره بالنسبة لك: تؤطّر تنظيم الحفاظ "
      "على الخصوبة قبل أي علاج يضرّ بالغدد التناسلية.</li>"),
 ]
 
