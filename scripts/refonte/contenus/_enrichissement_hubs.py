@@ -35,7 +35,7 @@ ENRICHI = {
                     "<li><strong>الرادون</strong>، وهو غاز مشعّ طبيعي يوجد في بعض أنواع التربة؛</li>"
                     "<li><strong>تلوّث الهواء</strong>؛</li>"
                     "<li>إصابة أحد الأقارب المقرّبين بسرطان الرئة، أو علاج سابق للصدر بالأشعة.</li></ul>"
-                    "<p>ويصيب سرطان الرئة أيضًا أشخاصًا لم يدخّنوا قط، وفي الغالب نساء. ولديهن يحمل الورم أكثر من غيره "
+                    "<p>ويصيب سرطان الرئة أيضًا أشخاصًا لم يدخّنوا قط، والنساء بينهم أكثر من الرجال. ولدى غير المدخّنين، يحمل الورم في كثير من الأحيان "
                     "خللًا جينيًا يمكن علاجه <a href=\"therapies-ciblees-casablanca\">بعلاج موجّه</a>.</p>"},
         {"id": "signes", "titre": "Les signes qui doivent faire consulter", "titre_ar": "العلامات التي تستدعي الاستشارة",
          "html": "<p>Au début, le cancer du poumon ne donne souvent aucun symptôme. Consultez votre médecin si l'un de ces "
@@ -96,7 +96,7 @@ ENRICHI = {
                     "والجرّاح وطبيب الأورام والطبيب المختص في العلاج بالأشعة، لاقتراح العلاج الأنسب لحالتك.</p>"},
         {"id": "radiotherapie", "titre": "La place de la radiothérapie", "titre_ar": "مكانة العلاج بالأشعة",
          "html": "<ul><li><strong>Petite tumeur qui ne peut pas être opérée</strong> : la radiothérapie stéréotaxique "
-                 "la traite en quelques séances (le plus souvent 3 à 8), avec un très bon contrôle de la tumeur.</li>"
+                 "la traite en quelques séances (en général 1 à 5), avec un très bon contrôle de la tumeur.</li>"
                  "<li><strong>Cancer étendu aux ganglions du thorax</strong> : une radiothérapie d'environ six semaines, "
                  "associée à une chimiothérapie, souvent suivie d'une immunothérapie d'entretien.</li>"
                  "<li><strong>Après une chirurgie</strong>, dans certaines situations seulement.</li>"
@@ -110,7 +110,7 @@ ENRICHI = {
                  "guidée par l'image</a>) et tiennent compte des mouvements de la respiration, pour viser la tumeur en "
                  "protégeant le poumon sain, le cœur et l'œsophage.</p>",
          "html_ar": "<ul><li><strong>ورم صغير لا يمكن استئصاله جراحيًا</strong>: يعالجه العلاج بالأشعة التجسيمي في بضع "
-                    "جلسات (في الغالب من 3 إلى 8)، مع تحكّم جيد جدًا في الورم.</li>"
+                    "جلسات (عادةً من 1 إلى 5)، مع تحكّم جيد جدًا في الورم.</li>"
                     "<li><strong>سرطان امتدّ إلى العقد اللمفاوية في الصدر</strong>: علاج بالأشعة لمدة ستة أسابيع "
                     "تقريبًا، مع علاج كيميائي، يليه في الغالب علاج مناعي للصيانة.</li>"
                     "<li><strong>بعد الجراحة</strong>، في بعض الحالات فقط.</li>"
