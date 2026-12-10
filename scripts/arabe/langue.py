@@ -48,6 +48,8 @@ PAGES_AR = [
     "fatigue-radiotherapie-conseils-casablanca",
     "travailler-pendant-radiotherapie-casablanca",
     "apres-radiotherapie-casablanca",
+    "ramadan-traitement-cancer-casablanca",
+    "lymphoedeme-bras-cancer-sein-casablanca",
     "dose-radiotherapie-gray-seances",
     "radiotherapie-apres-chirurgie-casablanca",
     "radiotherapie-palliative-casablanca",

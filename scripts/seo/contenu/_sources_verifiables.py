@@ -319,6 +319,15 @@ P["ESMO"] = ESMO_P  # guides pour les patients (autres pages)
 
 # Sources mal intitulées (document inexistant sous ce nom) : remplacées par le document vérifié
 # le plus proche. ancien nom affiché -> (nouveau nom FR, nouveau nom AR, référence)
+# Nouvelles pages de décembre 2026 (Ramadan et traitement, lymphœdème du bras) : références vérifiées sur PubMed
+P["Zeeneldin AA et al. — Fasting among Muslim cancer patients during the holy month of Ramadan (Annals of Saudi Medicine, 2012)."] = A("Zeeneldin AA et al. Ann Saudi Med 2012;32:243-249", "2012", "10.5144/0256-4947.2012.243")
+P["Zeeneldin AA et al. — Does fasting during Ramadan trigger non-adherence to oral hormonal therapy in breast cancer patients? (Journal of the Egyptian National Cancer Institute, 2012)."] = A("Zeeneldin AA et al. J Egypt Natl Canc Inst 2012;24:133-137", "2012", "10.1016/j.jnci.2012.06.003")
+P["ESPEN — Practical guideline: Clinical Nutrition in cancer (2021)."] = A("Muscaritoli M et al. Clin Nutr 2021;40:2898-2913", "2021", "10.1016/j.clnu.2021.02.005")
+P["DiSipio T et al. — Incidence of unilateral arm lymphoedema after breast cancer: a systematic review and meta-analysis (Lancet Oncology, 2013)."] = A("DiSipio T et al. Lancet Oncol 2013;14:500-515", "2013", "10.1016/S1470-2045(13)70076-7")
+P["ASBrS — Diagnosis, Prevention, and Treatment of Breast Cancer-Related Lymphedema, Part 1: Definitions, Assessments, Education (2017)."] = A("McLaughlin SA et al. Ann Surg Oncol 2017;24:2818-2826", "2017", "10.1245/s10434-017-5982-4")
+P["ASBrS — Diagnosis, Prevention, and Treatment of Breast Cancer-Related Lymphedema, Part 2: Preventive and Therapeutic Options (2017)."] = A("McLaughlin SA et al. Ann Surg Oncol 2017;24:2827-2835", "2017", "10.1245/s10434-017-5964-6")
+P["Schmitz KH et al. — Weight lifting in women with breast-cancer-related lymphedema (New England Journal of Medicine, 2009)."] = A("Schmitz KH et al. N Engl J Med 2009;361:664-673", "2009", "10.1056/NEJMoa0810118")
+
 RENOMMER = {
     "Endocrine Society / European Society of Endocrinology — Guidelines on the management of pituitary adenomas.": (
         "European Society of Endocrinology — Clinical Practice Guidelines for aggressive pituitary tumours and carcinomas (2018).",

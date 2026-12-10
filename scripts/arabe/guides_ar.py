@@ -11,7 +11,7 @@ from communs_pages import ATTRIBUTS, ETIQUETTES, GABARIT  # noqa: E402
 from moteur import page  # noqa: E402
 
 SLUG = "articles-cancer-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 TITRE = "أدلة المرضى في طب الأورام | د. غيثة بنتهيلة، الدار البيضاء"
 DESCRIPTION = ("أدلة المرضى في طب الأورام: الأعراض، والعلاجات، والآثار الجانبية، والتكفّل. شروح واضحة من الدكتورة "
                "غيثة بنتهيلة، الدار البيضاء.")
@@ -94,6 +94,12 @@ D = {
         "تخفيف ألم العظام أو النزيف أو الانضغاط، في بضع جلسات.",
     "Après une radiothérapie": "بعد العلاج بالأشعة",
     "Récupération, reprise des activités, suivi et signes d'alerte.": "التعافي، واستئناف الأنشطة، والمتابعة، وعلامات الإنذار.",
+    "Ramadan et traitement du cancer": "رمضان وعلاج السرطان",
+    "Jeûner ou non selon le traitement, horaires des médicaments, signes d'alerte.":
+        "الصيام أو عدمه حسب العلاج، ومواعيد الأدوية، وعلامات الإنذار.",
+    "Lymphœdème du bras": "الوذمة اللمفية في الذراع",
+    "Après un cancer du sein : premiers signes, traitement et gestes du quotidien.":
+        "بعد سرطان الثدي: العلامات الأولى، والعلاج، والعادات اليومية.",
     # prise en charge
     "Coût de la chimiothérapie au Maroc": "تكلفة العلاج الكيميائي بالمغرب",
     "Comment se passe la prise en charge : ALD, CNSS, CNOPS, mutuelles.":

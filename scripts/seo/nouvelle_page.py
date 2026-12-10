@@ -54,6 +54,8 @@ def construire(gabarit, p):
     meta("og:image:width", "property", str(larg))
     meta("og:image:height", "property", str(haut))
     meta("twitter:image", "name", image)
+    if re.search(r"property=og:image:alt>", h):
+        meta("og:image:alt", "property", p["image"]["alt"])
     for avant, apres in [(f'href="{ancien_url}"', f'href="{url}"')]:
         assert h.count(avant) == 3, h.count(avant)  # canonical + hreflang fr + x-default
         h = h.replace(avant, apres)
@@ -72,12 +74,18 @@ def construire(gabarit, p):
         f'<nav class="breadcrumb">{ariane}</nav><span class="eyebrow">{p["surtitre"]}</span>'
         f'<h1 class="pg-h1">{p["h1"].replace(" :", "\u00a0:").replace(" ?", "\u00a0?")}</h1><p class="pg-lead">{p["chapo"]}</p>'
         '<div class="article-meta"><img alt="" class="am-av" height="44" src="dr-rita-bentahila-avatar-88.jpg" width="44"/>'
-        '<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br/>Mis à jour en novembre 2026</span></div>'
+        '<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br/>Mis à jour en ' + p.get("mois", "novembre 2026") + '</span></div>'
     )
     m_btns = re.search(r'<div class="btns">.*?</div></div><figure class="pg-head-fig">', h, re.S)
     entete += m_btns.group(0)[: -len('</div><figure class="pg-head-fig">')] + "</div>"
     entete += (f'<figure class="pg-head-fig"><picture>{sources_img}<img alt="{_attr(img["alt"])}" class="pg-img" decoding="async" '
                f'fetchpriority="high" loading="eager" src="{img["base"]}.jpg"/></picture></figure></div></div>')
+    # Encadré « appel » : titre + hôpitaux + boutons Appeler / WhatsApp / demande en ligne (bloc du gabarit)
+    actions = re.search(r"<div class=cta-actions>.*?</p></div>", h, re.S).group(0)
+    for b in p["blocs"]:
+        if "cta" in b:
+            b["html"] += ('<div class="cta-medical"><div><div>' + b["cta"] + "</div><div>Hôpital Universitaire International "
+                          "Cheikh Khalifa &amp; Hôpital Général de Casablanca</div></div>" + actions + "</div>")
     m_aside_rdv = re.search(r'<div class="aside-rdv">.*?</div>', h, re.S).group(0)
     aside = ('<aside class="pg-aside"><details class="toc" id="toc"><summary>Sur cette page</summary>'
              f'<nav aria-label="Sur cette page">{toc}</nav></details>'
