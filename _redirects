@@ -10,12 +10,6 @@
 https://www.drbentahila-oncologue.ma/*            https://drbentahila-oncologue.ma/:splat          301!
 
 # -----------------------------------------------------------------------------
-# Domaines legacy
-# -----------------------------------------------------------------------------
-https://dr-rita-bentahila.ma/*                    https://drbentahila-oncologue.ma/:splat          301!
-https://www.dr-rita-bentahila.ma/*                https://drbentahila-oncologue.ma/:splat          301!
-
-# -----------------------------------------------------------------------------
 # Dossiers de travail du dépôt : jamais servis en ligne
 # -----------------------------------------------------------------------------
 /scripts/*                                        /404.html                                        404!
