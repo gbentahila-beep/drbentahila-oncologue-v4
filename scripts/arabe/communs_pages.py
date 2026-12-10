@@ -694,6 +694,9 @@ ETRANGER_D_F = {fr: _feminin(ar) for fr, ar in ETRANGER_D.items()}
 
 # Cartes « pages liées » ajoutées par scripts/seo/contenu/p43 (audit SEO, décembre 2026)
 GABARIT.update({
+    # cartes ajoutées par p52 (guides de décembre 2026)
+    'Ramadan et traitement du cancer': 'رمضان وعلاج السرطان',
+    'Lymphœdème du bras': 'الوذمة اللمفية في الذراع',
     'Chimiothérapie adjuvante, néoadjuvante ou palliative': 'العلاج الكيميائي المساعد والمُمهِّد والتلطيفي',
     'Après la radiothérapie': 'ما بعد العلاج بالأشعة',
     'Cancer du poumon à petites cellules': 'سرطان الرئة صغير الخلايا',

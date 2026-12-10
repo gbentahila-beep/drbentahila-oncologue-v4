@@ -142,7 +142,6 @@ D = {
     "Elle commence quand la cicatrice est consolidée. La peau de la zone peut rougir ; des soins simples suffisent le plus "
     "souvent.":
         "يبدأ حين تكون الندبة قد التأمت. وقد يحمرّ جلد المنطقة؛ وتكفي عناية بسيطة في أغلب الأحيان.",
-    "Déroulement d'une séance": "مراحل الجلسة",
 }
 
 
