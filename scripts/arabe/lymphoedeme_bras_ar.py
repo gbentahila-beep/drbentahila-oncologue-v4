@@ -251,7 +251,7 @@ D = {
     "opération qui retire plusieurs ganglions de l'aisselle": "عملية تستأصل عدة عقد لمفاوية من الإبط",
     "Ganglion sentinelle": "العقدة الحارسة",
     "premier ganglion qui draine la tumeur, retiré seul pour vérifier s'il est atteint":
-        "أول عقدة لمفية تصرّف الورم، تُستأصل وحدها للتحقق من إصابتها",
+        "أول عقدة لمفاوية تصرّف الورم، تُستأصل وحدها للتحقق من إصابتها",
     "Drainage lymphatique manuel": "التصريف اللمفي اليدوي",
     "massage doux qui aide la lymphe à s'évacuer": "تدليك لطيف يساعد على تصريف اللمف",
     "Manchon de compression": "الكُمّ الضاغط",

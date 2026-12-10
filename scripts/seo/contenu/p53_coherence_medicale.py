@@ -27,6 +27,10 @@ FR = {
          "calcule la dose. Cela demande en général quelques jours.", 1)],
     "immunotherapie-casablanca.html": [
         ("toutes les 3 à 6" + NB + "semaines", "toutes les 2 à 6" + NB + "semaines", 2)],
+    # Référence Basu : le DOI apparaissait deux fois (lien d'origine + ligne ajoutée par p50)
+    "depistage-cancer-sein-casablanca.html": [
+        ('Santé). <a href="https://doi.org/10.1002/ijc.31749" rel="noopener" target="_blank">doi:10.1002/ijc.31749</a>'
+         ' <span class="src-ref"', 'Santé). <span class="src-ref"', 1)],
 }
 AR_ANCIENNES = {
     "radiotherapie-prix-maroc-casablanca": ("ar_radiotherapie_prix", [
@@ -40,6 +44,9 @@ AR_ANCIENNES = {
         ("عدة أسابيع بحصص يومية", "عدة أسابيع بجلسات يومية"),
         ("قبل كل حصة، لدقة أكبر", "قبل كل جلسة، لدقة أكبر"),
         ("وفي حصص قليلة", "وفي جلسات قليلة"),
+        # carte « À propos du Dr Rita Bentahila » : « على » (sur) → « عن » (à propos de), comme ailleurs
+        ('<span class="rel-card-title">على د. غيثة بنتهيلة</span>',
+         '<span class="rel-card-title">عن الدكتورة غيثة بنتهيلة</span>'),
     ]),
 }
 

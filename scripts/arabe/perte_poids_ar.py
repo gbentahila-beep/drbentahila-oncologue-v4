@@ -51,7 +51,7 @@ T = [
      "<li><strong>تحليل دم</strong>: الكريات، والسكر، والغدة الدرقية، ومؤشرات الالتهاب، والكبد، والكلى.</li>"),
     ("<li><strong>Selon les signes</strong> : échographie ou scanner, fibroscopie de l'estomac, coloscopie, radiographie "
      "ou scanner du thorax.</li>",
-     "<li><strong>حسب العلامات</strong>: تصوير بالصدى أو سكانير، وتنظير ليفي للمعدة، وتنظير القولون، وصورة بالأشعة "
+     "<li><strong>حسب العلامات</strong>: فحص بالصدى أو سكانير، وتنظير ليفي للمعدة، وتنظير القولون، وصورة بالأشعة "
      "السينية أو سكانير للصدر.</li>"),
     ('<p>Voir aussi <a href="ganglion-gonfle-cancer-casablanca">ganglion gonflé</a> et '
      '<a href="essoufflement-fatigue-cancer-casablanca">fatigue inexpliquée</a>.</p>',

@@ -69,7 +69,7 @@ T = [
      "cancer (il en existe dans toutes les régions) : un médecin vous réexamine et demande si besoin une mammographie, une "
      "échographie ou une biopsie.</li>",
      "<li><strong>إذا أظهر الفحص شذوذًا</strong>، تُوجَّهين إلى مركز للكشف المبكر عن السرطان (توجد في جميع الجهات): "
-     "يعيد طبيب فحصك ويطلب عند الحاجة تصويرًا شعاعيًا للثدي، أو تصويرًا بالصدى، أو خزعة.</li>"),
+     "يعيد طبيب فحصك ويطلب عند الحاجة تصويرًا شعاعيًا للثدي، أو فحصًا بالصدى، أو خزعة.</li>"),
     ("<p><strong>Un symptôme n'attend pas le dépistage :</strong> une boule, un écoulement ou un changement de la peau du "
      "sein doivent faire consulter rapidement.</p>",
      "<p><strong>العرض لا ينتظر موعد الكشف:</strong> فالكتلة، أو الإفراز، أو تغيّر جلد الثدي، تستوجب استشارة سريعة.</p>"),
@@ -99,12 +99,10 @@ T = [
      "<li><strong>وزارة الصحة المغربية</strong>: المخطط الوطني للوقاية من السرطان ومكافحته.</li>"),
     ("<li><strong>Basu P. et al., <em>International Journal of Cancer</em>, 2018</strong> — Breast Cancer Screening "
      "Program in Morocco: status of implementation, organization and performance (évaluation du programme national par le "
-     'CIRC et le ministère de la Santé). <a href="https://doi.org/10.1002/ijc.31749" rel="noopener" target="_blank">'
-     "doi:10.1002/ijc.31749</a></li>",
+     "CIRC et le ministère de la Santé).</li>",
      "<li><strong><span class=nw><bdi>Basu P. et al., International Journal of Cancer</bdi></span>، 2018</strong>: "
      "برنامج الكشف عن سرطان الثدي في المغرب، وضعية التنفيذ والتنظيم والأداء (تقييم البرنامج الوطني من قِبل الوكالة "
-     'الدولية لأبحاث السرطان ووزارة الصحة). <a href="https://doi.org/10.1002/ijc.31749" rel="noopener" target="_blank">'
-     "<bdi>doi:10.1002/ijc.31749</bdi></a></li>"),
+     "الدولية لأبحاث السرطان ووزارة الصحة).</li>"),
     ("<li><strong>ACR</strong> — American College of Radiology, classification BI-RADS.</li>",
      "<li><strong>الكلية الأمريكية للأشعة (ACR)</strong>: تصنيف <span class=nw><bdi>BI-RADS</bdi></span>.</li>"),
 ]
@@ -118,7 +116,7 @@ D = {
         "سنة، كما توصي بذلك أغلب الجمعيات العلمية",
     "Antécédent familial (mère, sœur) ou lésion à risque": "سوابق عائلية (الأم، أو الأخت) أو آفة خطرة",
     "Mammographie plus tôt, souvent dès 40 ans, parfois chaque année, avec échographie si besoin":
-        "تصوير شعاعي للثدي في سن أبكر، غالبًا منذ 40 سنة، وأحيانًا كل سنة، مع تصوير بالصدى عند الحاجة",
+        "تصوير شعاعي للثدي في سن أبكر، غالبًا منذ 40 سنة، وأحيانًا كل سنة، مع فحص بالصدى عند الحاجة",
     "Anomalie génétique connue (BRCA par exemple)": "خلل جيني معروف (BRCA مثلًا)",
     "Surveillance renforcée dès 30 ans, avec IRM, et consultation de génétique":
         "مراقبة معزَّزة منذ سن 30، بالرنين المغناطيسي، واستشارة في علم الوراثة",
@@ -130,8 +128,8 @@ D = {
     "inconfortable mais bref. Évitez déodorant, crème et talc le jour de l'examen. Une échographie peut être faite dans "
     "la foulée.":
         "يدوم الفحص من 10 إلى 15 دقيقة. ويُضغط كل ثدي بضع ثوانٍ بين صفيحتين: وهو أمر مزعج أحيانًا لكنه قصير. وتجنّبي "
-        "مزيل العرق والكريم والبودرة يوم الفحص. ويمكن إجراء تصوير بالصدى مباشرة بعده.",
-    "Examen à compléter (autres clichés, échographie)": "فحص يجب استكماله (صور أخرى، أو تصوير بالصدى)",
+        "مزيل العرق والكريم والبودرة يوم الفحص. ويمكن إجراء فحص بالصدى مباشرة بعده.",
+    "Examen à compléter (autres clichés, échographie)": "فحص يجب استكماله (صور أخرى، أو فحص بالصدى)",
     "Normal ou anomalie bénigne : dépistage habituel": "سليم أو شذوذ حميد: كشف اعتيادي",
     "Image très probablement bénigne : contrôle à quelques mois": "صورة حميدة على الأرجح: مراقبة بعد بضعة أشهر",
     "Image suspecte : une biopsie est nécessaire pour savoir": "صورة مشبوهة: الخزعة ضرورية للتأكد",
@@ -162,7 +160,7 @@ D = {
     "détection précoce du cancer pour une mammographie, une échographie ou une biopsie, également gratuites dans le cadre "
     "du programme.":
         "في المركز الصحي لحيّك، من 40 إلى 69 سنة. وفي حال وجود شذوذ، تُوجَّهين إلى مركز للكشف المبكر عن السرطان لإجراء "
-        "تصوير شعاعي للثدي، أو تصوير بالصدى، أو خزعة، وهي أيضًا مجانية في إطار البرنامج.",
+        "تصوير شعاعي للثدي، أو فحص بالصدى، أو خزعة، وهي أيضًا مجانية في إطار البرنامج.",
     "Elle peut être inconfortable quelques secondes, le temps de la compression, mais elle est rapide.":
         "قد يكون مزعجًا لبضع ثوانٍ، وقت الضغط، لكنه سريع.",
     "Non. Elle aide à repérer un changement, mais ne remplace pas la mammographie, qui voit des lésions trop petites pour "
