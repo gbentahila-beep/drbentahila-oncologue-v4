@@ -96,6 +96,11 @@ GENERALES = ["radiotherapie-externe-casablanca", "effets-secondaires-radiotherap
 # Pages non modifiées : les 5 pages dont le titre vient de changer (mesure Search Console en cours)
 EXCLUES = {"radiotherapie-alimentation-casablanca", "radiotherapie-vs-chimiotherapie-casablanca",
            "toux-persistante-cancer-casablanca", "ganglion-gonfle-cancer-casablanca"}
+# Paires écartées à la relecture : sujets trop éloignés pour le patient
+#   (sarcomes des os ≠ sarcome de l'utérus ; métastases pulmonaires ≠ cancer primitif du poumon)
+EVITER = {("chondrosarcome-casablanca", "sarcome-uterin-casablanca"), ("osteosarcome-casablanca", "sarcome-uterin-casablanca"),
+          ("metastases-pulmonaires-casablanca", "cancer-poumon-sclc-casablanca"),
+          ("metastases-pulmonaires-casablanca", "cancer-poumon-nsclc-casablanca")}
 SEUIL = 9          # une cible n'est plus ajoutée quand elle reçoit au moins SEUIL liens
 PAR_PAGE = 2       # cartes remplacées au plus par page
 
@@ -147,7 +152,7 @@ for p in sorted(pages, key=lambda x: (min((len(FAMILLES[n]) for n in familles_de
     cartes = CARTE.findall(s[b[0]:b[1]])
     deja = liens_main(s)
     voulues = sorted({m for n in familles_de[p] for m in FAMILLES[n]
-                      if m in CIBLES and m != p and m not in deja and entrants[m] < SEUIL},
+                      if m in CIBLES and m != p and m not in deja and entrants[m] < SEUIL and (p, m) not in EVITER},
                      key=lambda m: (entrants[m], m))
     # carte remplaçable seulement si la page cite déjà cette page ailleurs dans son contenu (aucun lien perdu)
     main = s[s.find("<main"):s.find("</main>")]
