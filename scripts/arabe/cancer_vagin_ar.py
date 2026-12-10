@@ -73,11 +73,11 @@ T = [
      "وآخر تحاليل الدم.</li>"),
     faq_pec(feminin=True),
     # sources
-    ("<li><strong>ESGO / ESTRO / ESP — Guidelines for the management of patients with vaginal cancer (2023).</strong> Ce que "
+    ("<li><strong>ESTRO / ESGO / SIOPe — Guidelines for the management of patients with vaginal cancer (2023).</strong> Ce que "
      "ça change : encadre la place de la curiethérapie endovaginale exclusive en stade I et l'association "
      "radio-chimiothérapie + curiethérapie en stades II-III.</li>",
-     "<li><strong>الجمعيات الأوروبية لأورام النساء والعلاج بالأشعة وعلم الأمراض (<span class=nw><bdi>ESGO / ESTRO / ESP</bdi></span>): إرشادات "
-     "التكفّل بمريضات سرطان المهبل (2023).</strong> ما الذي تغيّره: تؤطّر مكانة العلاج الإشعاعي الموضعي المهبلي الحصري "
+     "<li><strong>الجمعية الأوروبية للعلاج بالأشعة والأورام والجمعية الأوروبية لأورام النساء والجمعية الأوروبية لأورام الأطفال (<span class=nw><bdi>ESTRO / ESGO / SIOPe</bdi></span>): إرشادات التكفّل بمريضات سرطان المهبل (2023).</strong>"
+     " ما الذي تغيّره: تؤطّر مكانة العلاج الإشعاعي الموضعي المهبلي الحصري "
      "في المرحلة الأولى، والجمع بين العلاج الإشعاعي الكيميائي والعلاج الإشعاعي الموضعي في المرحلتين الثانية "
      "والثالثة.</li>"),
     ("<li><strong>FIGO Cancer Report 2021 — Cancer of the vagina.</strong> Ce que ça change : encadre "

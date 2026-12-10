@@ -246,7 +246,7 @@ P["OMS / WHO — Cervical Cancer Elimination Initiative."] = S("https://www.who.
 # Sites officiels (organismes, guides pour les patients, référentiels mis à jour en continu)
 INCA = S("https://www.cancer.fr", "cancer.fr")
 ESMO_G = S("https://www.esmo.org/guidelines", "esmo.org/guidelines")
-ESMO_P = S("https://www.esmo.org/for-patients/patient-guides", "esmo.org")
+ESMO_P = S("https://www.esmo.org/Patients/Patient-Guides", "esmo.org")
 NCCN_G = S("https://www.nccn.org/guidelines/category_1", "nccn.org/guidelines")
 ASCO_S = S("https://www.asco.org", "asco.org")
 CANCERNET = S("https://www.cancer.net", "cancer.net (ASCO)")
@@ -271,7 +271,7 @@ for k in ["NCCN — National Comprehensive Cancer Network Guidelines.",
           "NCCN — Cancer Guidelines (sections SBRT par cancer).",
           "NCCN — Cancer Guidelines (sections thérapies ciblées)."]:
     P[k] = NCCN_G
-P["NCCN"] = S("https://www.nccn.org/patients", "nccn.org/patients")
+P["NCCN"] = S("https://www.nccn.org/patientresources/patient-resources/guidelines-for-patients", "nccn.org")
 P["ASCO (American Society of Clinical Oncology) — Recommendations."] = ASCO_S
 for k in ["ASCO — Educational Resources on Chondrosarcoma.", "ASCO — Educational Resources on Soft Tissue Sarcomas.",
           "ASCO — Recommendations and Educational Resources on Bone Sarcomas.", "ASCO — Educational Resources on Ewing Sarcoma.",
@@ -396,6 +396,11 @@ RENOMMER = {
         "ESGO / ESTRO / ESP — Guidelines for the management of patients with endometrial carcinoma, update 2025.",
         "الجمعية الأوروبية لأورام النساء والجمعية الأوروبية للعلاج بالأشعة والأورام والجمعية الأوروبية لعلم الأمراض (ESGO / ESTRO / ESP): إرشادات التكفّل بمريضات سرطان بطانة الرحم، تحديث 2025.",
         ENDO25),
+    "ESGO / ESTRO / ESP — Guidelines for the management of patients with vaginal cancer (2023).": (
+        "ESTRO / ESGO / SIOPe — Guidelines for the management of patients with vaginal cancer (2023).",
+        "الجمعية الأوروبية للعلاج بالأشعة والأورام والجمعية الأوروبية لأورام النساء والجمعية الأوروبية لأورام الأطفال "
+        "(<span class=nw><bdi>ESTRO / ESGO / SIOPe</bdi></span>): إرشادات التكفّل بمريضات سرطان المهبل (2023).",
+        VAGIN),
     "SFRO — RECORAD, recommandations françaises de radiothérapie (2022).": (
         "SFRO — RecoRad, recommandations françaises de radiothérapie (4e édition, 2025).",
         "الجمعية الفرنسية لعلاج الأورام بالأشعة (SFRO): RecoRad، التوصيات الفرنسية للعلاج بالأشعة (الطبعة الرابعة، 2025).",

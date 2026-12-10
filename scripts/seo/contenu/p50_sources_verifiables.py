@@ -28,6 +28,9 @@ SPAN = re.compile(r' <span class="src-ref"[^>]*>.*?</span>$', re.S)
 LDJSON = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 
 
+ALERTES = []
+
+
 def norm(s):
     return s.replace("&nbsp;", " ").replace("\xa0", " ").strip()
 
@@ -89,6 +92,15 @@ def traiter_jsonld(s, refs, noms):
     for n in d.get("@graph", []):
         cit = n.get("citation")
         if isinstance(cit, list) and len(cit) == len(refs):
+            # Garde-fou : une citation qui a déjà un autre lien que celui de la source affichée au même rang
+            # signale un ordre différent de la liste visible ; on n'y touche pas.
+            # Une citation porte le lien d'une AUTRE source de la liste : ordre JSON-LD ≠ ordre visible
+            liens = [lien(r) if r else None for r in refs]
+            decale = [i for i, (c, l) in enumerate(zip(cit, liens))
+                      if c.get("url") not in (None, l) and c.get("url") in liens]
+            if decale:
+                ALERTES.append(f"citations JSON-LD dans un autre ordre que la liste visible (rangs {decale}) : non modifiées")
+                continue
             for c, ref, nom in zip(cit, refs, noms):
                 if nom is not None:
                     c["name"] = re.sub(r"<[^>]+>", "", nom).rstrip(".").strip()
@@ -182,7 +194,7 @@ def main():
 
     for r in renommes:
         print("renommé", r)
-    for x in alertes:
+    for x in alertes + ALERTES:
         print("ALERTE", x)
     print(f"{ecrits} fichiers modifiés" if ecrits else "à jour")
 
