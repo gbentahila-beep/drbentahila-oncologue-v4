@@ -11,13 +11,13 @@ from communs_pages import CANCERS, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, 
 from moteur import mois, page  # noqa: E402
 
 SLUG = "cancers-urologiques-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "سرطانات المسالك البولية"
 TITRE = f"{NOM} بالدار البيضاء: البروستاتا، والمثانة، والكلية"
 DESCRIPTION = ("سرطانات المسالك البولية بالدار البيضاء: البروستاتا، والمثانة، والكلية، والخصية. علامات الإنذار، والعلاج بالأشعة والعلاج الإشعاعي الموضعي. د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_hub("Cancers urologiques", NOM),
     ('<h1 class="pg-h1">Cancers urologiques pris en charge à Casablanca</h1>',
      f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
@@ -70,6 +70,12 @@ T = [
     ("<summary><span class=q>Le cancer du testicule se <span class=nw>guérit-il</span> ?</span></summary>",
      "<summary>هل يُشفى سرطان الخصية؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit contenu, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("cancers-urologiques-casablanca.html")
 
 D = {
     "Le plus fréquent chez l'homme. Découvert tôt, il se traite très bien ; certaines formes sont seulement surveillées.":

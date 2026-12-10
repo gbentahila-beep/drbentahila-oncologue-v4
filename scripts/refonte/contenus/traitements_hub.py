@@ -166,3 +166,6 @@ from _enrichissement_hubs import sections_fr  # noqa: E402
 
 _i = next(i for i, s in enumerate(TRAITEMENTS["sections"]) if s["id"] == "role")
 TRAITEMENTS["sections"][_i:_i] = sections_fr(TRAITEMENTS["fichier"])
+
+_i = next(i for i, s in enumerate(MEDICAUX["sections"]) if s["id"] == "role")
+MEDICAUX["sections"][_i:_i] = sections_fr(MEDICAUX["fichier"])

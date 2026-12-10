@@ -11,13 +11,13 @@ from communs_pages import ATTRIBUTS, ETIQUETTES, GABARIT, redige  # noqa: E402
 from moteur import mois, page  # noqa: E402
 
 SLUG = "traitements-medicaux-cancer-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 TITRE = "العلاج الكيميائي والعلاج المناعي: العلاجات الدوائية للسرطان"
 DESCRIPTION = ("العلاجات الدوائية للسرطان بالدار البيضاء: العلاج الكيميائي، والعلاج المناعي، والعلاجات الموجّهة، والعلاج "
                "الهرموني. كيف تجري، وكيف يتم التكفّل بها.")
 
 T = ATTRIBUTS + [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="traitements-cancer-casablanca">Traitements</a> › '
      'Traitements médicaux</nav>',
      '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="traitements-cancer-casablanca">العلاجات</a> › '
@@ -65,6 +65,12 @@ T = ATTRIBUTS + [
     ("<summary><span class=q>Ces traitements <span class=nw>sont-ils</span> remboursés ?</span></summary>",
      "<summary>هل تُسترجع مصاريف هذه العلاجات؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit contenu, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("traitements-medicaux-cancer-casablanca.html")
 
 D = {
     "Traitements": "العلاجات",

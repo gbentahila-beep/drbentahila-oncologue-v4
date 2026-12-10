@@ -1,5 +1,5 @@
-"""Remet dans un ordre logique les sections des pages carrefour métastases et
-sarcome (FR + AR) : définition, puis signes, puis traitements.
+"""Remet dans un ordre logique les sections des pages carrefour (FR + AR) :
+définition, puis signes, examens, traitements et suivi.
 Les sections listées sont replacées, dans cet ordre, juste après « localisations ».
 Idempotent : python3 scripts/seo/contenu/p46_ordre_sections_hubs.py"""
 import re
@@ -8,6 +8,9 @@ import sys
 ORDRE = {
     "metastases-casablanca": ["comprendre", "signes", "traitements"],
     "sarcome-casablanca": ["comprendre", "signes"],
+    "traitements-medicaux-cancer-casablanca": ["choix", "associations", "deroulement", "surveiller"],
+    "tumeurs-cerebrales-casablanca": ["comprendre", "signes", "diagnostic", "traitements"],
+    "cancers-urologiques-casablanca": ["signes", "facteurs-risque", "diagnostic", "traitements", "suivi"],
 }
 
 

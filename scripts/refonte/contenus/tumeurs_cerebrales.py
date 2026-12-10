@@ -53,3 +53,10 @@ CONTENT = page_d(
     description="Tumeurs cérébrales à Casablanca : glioblastome, gliomes, méningiome, schwannome, adénome de "
                 "l'hypophyse, métastases. Guides patients, Dr Rita Bentahila.",
 )
+
+# Sections ajoutées avant « Le rôle du Dr Bentahila » (audit contenu, décembre 2026) ; l'ordre publié est
+# fixé par scripts/seo/contenu/p46_ordre_sections_hubs.py
+from _enrichissement_hubs import sections_fr  # noqa: E402
+
+_i = next(i for i, s in enumerate(CONTENT["sections"]) if s["id"] == "role")
+CONTENT["sections"][_i:_i] = sections_fr(CONTENT["fichier"])

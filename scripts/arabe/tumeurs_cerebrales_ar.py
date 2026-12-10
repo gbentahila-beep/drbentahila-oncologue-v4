@@ -11,14 +11,14 @@ from communs_pages import CANCERS, CERVEAU, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT
 from moteur import mois, page  # noqa: E402
 
 SLUG = "tumeurs-cerebrales-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = CERVEAU
 TITRE = f"{NOM} بالدار البيضاء: أدلة المرضى | د. بنتهيلة"
 DESCRIPTION = (f"{NOM} بالدار البيضاء: الورم الأرومي الدبقي، والأورام الدبقية، والورم السحائي، والورم الشفاني، والورم "
                "الغدي النخامي، والنقائل. أدلة المرضى لدى د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_hub("Tumeurs cérébrales", NOM),
     ('<h1 class="pg-h1">Tumeurs cérébrales prises en charge à Casablanca</h1>',
      f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
@@ -45,6 +45,12 @@ T = [
     ("<summary><span class=q>Ces traitements <span class=nw>sont-ils</span> pris en charge ?</span></summary>",
      "<summary>هل يُتكفَّل بهذه العلاجات؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit contenu, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("tumeurs-cerebrales-casablanca.html")
 
 D = {
     "La tumeur maligne du cerveau la plus fréquente chez l'adulte.": "الورم الخبيث الأكثر شيوعًا في الدماغ لدى البالغين.",

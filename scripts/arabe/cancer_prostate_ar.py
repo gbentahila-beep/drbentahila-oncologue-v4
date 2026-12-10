@@ -12,14 +12,14 @@ from communs_pages import (CANCERS_TRAITES, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT
 from moteur import mois, page  # noqa: E402
 
 SLUG = "cancer-prostate-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "سرطان البروستاتا"
 TITRE = f"{NOM} بالدار البيضاء: العلاجات"
 DESCRIPTION = ("سرطان البروستاتا بالدار البيضاء: PSA، والرنين المغناطيسي، والمراقبة، والجراحة، والعلاج بالأشعة، والعلاج الإشعاعي الموضعي. التكفّل عبر CNSS وCNOPS والتعاضديات.")
 AQ = "À quoi il sert"
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_cancer("Cancer de la prostate", NOM),
     ('<h1 class="pg-h1">Cancer de la prostate à Casablanca : examens, traitements et suivi</h1>',
      f'<h1 class="pg-h1">{NOM} بالدار البيضاء: الفحوصات والعلاجات والمتابعة</h1>'),
@@ -86,9 +86,9 @@ T = [
      'طويلة. ويمكن للعلاج بالأشعة علاج عدد قليل من <a href="metastases-osseuses-casablanca">النقائل</a> أو تخفيف ألم '
      "العظام.</p>"),
     ("<li><strong>Radiothérapie externe</strong> : le plus souvent une séance par jour, du lundi au vendredi, pendant environ "
-     "4 à 8 semaines selon le schéma retenu (<a href=\"radiotherapie-externe-casablanca\">la radiothérapie externe en détail</a>).</li>",
-     "<li><strong>العلاج بالأشعة الخارجية</strong>: في الغالب جلسة واحدة في اليوم، من الاثنين إلى الجمعة، لمدة 4 إلى 8 "
-     'أسابيع تقريبًا حسب الخطة المعتمدة (<a href="radiotherapie-externe-casablanca">تفاصيل العلاج بالأشعة الخارجية</a>).</li>'),
+     "4 à 6 semaines (20 à 28 séances) selon le schéma retenu (<a href=\"radiotherapie-externe-casablanca\">la radiothérapie externe en détail</a>).</li>",
+     "<li><strong>العلاج بالأشعة الخارجية</strong>: في الغالب جلسة واحدة في اليوم، من الاثنين إلى الجمعة، لمدة 4 إلى 6 "
+     'أسابيع (من 20 إلى 28 جلسة) تقريبًا حسب الخطة المعتمدة (<a href="radiotherapie-externe-casablanca">تفاصيل العلاج بالأشعة الخارجية</a>).</li>'),
     ("<li><strong>Radiothérapie stéréotaxique</strong> : 5 séances environ, pour certains cancers localisés (<a "
      'href="radiotherapie-stereotaxique-sbrt-casablanca">la radiothérapie stéréotaxique en détail</a>).</li>',
      "<li><strong>العلاج بالأشعة التجسيمي</strong>: نحو 5 جلسات، لبعض السرطانات الموضعية (<a "
@@ -228,9 +228,9 @@ D = {
         "بالنسبة للسرطانات الموضعية، للعلاجين نتائج متقاربة. ويتوقف الاختيار على سنّك وصحتك والآثار الجانبية المحتملة "
         "وتفضيلاتك، بعد إعلامك الكامل.",
     "Combien de séances de radiothérapie pour la prostate ?": "كم عدد جلسات العلاج بالأشعة للبروستاتا؟",
-    "Cela dépend de la technique : environ 4 à 8 semaines de séances quotidiennes en radiothérapie externe, environ 5 "
+    "Cela dépend de la technique : environ 4 à 6 semaines (20 à 28 séances) de séances quotidiennes en radiothérapie externe, environ 5 "
     "séances en radiothérapie stéréotaxique, une ou deux séances en curiethérapie à haut débit.":
-        "يتوقف ذلك على التقنية: نحو 4 إلى 8 أسابيع من الجلسات اليومية في العلاج بالأشعة الخارجية، ونحو 5 جلسات في "
+        "يتوقف ذلك على التقنية: نحو 4 إلى 6 أسابيع (من 20 إلى 28 جلسة) من الجلسات اليومية في العلاج بالأشعة الخارجية، ونحو 5 جلسات في "
         "العلاج بالأشعة التجسيمي، وجلسة أو جلستان في العلاج الإشعاعي الموضعي عالي الجرعة.",
     "Pourquoi une hormonothérapie avec la radiothérapie ?": "لماذا العلاج الهرموني مع العلاج بالأشعة؟",
     "Pour les cancers de risque intermédiaire ou élevé, elle renforce l'efficacité de la radiothérapie. Sa durée va de "

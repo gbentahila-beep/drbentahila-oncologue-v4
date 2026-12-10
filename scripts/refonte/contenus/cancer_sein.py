@@ -150,7 +150,7 @@ CONTENT = {
          "Non. Sa gravité dépend du stade et du profil de la tumeur. Découvert tôt, il se guérit dans la grande majorité "
          "des cas. À un stade avancé, il peut souvent être contrôlé pendant de longues années."),
         ("Comment se déroule la radiothérapie du sein ?",
-         "Les séances ont lieu du lundi au vendredi, pendant 3 à 5 semaines selon le protocole. Elles durent quelques "
+         "Les séances ont lieu du lundi au vendredi, pendant 3 semaines le plus souvent, parfois une seule. Elles durent quelques "
          "minutes et sont indolores. Une rougeur de la peau peut apparaître en fin de traitement ; elle est passagère."),
         ("La radiothérapie fait-elle tomber les cheveux ?",
          "Non. La radiothérapie n'agit que sur la zone traitée. La perte de cheveux est liée à certaines chimiothérapies."),

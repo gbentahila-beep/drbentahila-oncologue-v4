@@ -12,7 +12,7 @@ from communs_pages import (ETAPES_ETRANGER_T_F, ETIQUETTES, ETRANGER_D_F, FRAGME
 from moteur import mois, page  # noqa: E402
 
 SLUG = "traitement-cancer-sein-maroc-patientes-afrique"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "سرطان الثدي"
 TITRE = "سرطان الثدي: العلاج بالدار البيضاء للقادمات من الخارج"
 DESCRIPTION = ("سرطان الثدي: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالدار البيضاء. الملف الواجب إحضاره، ومدة الإقامة، "
@@ -73,7 +73,7 @@ D = {
         "العلاجات التي تلقيتِها (العلاج الكيميائي، والجراحة، والعلاج الهرموني)، مع التواريخ؛",
     "une prise de sang récente, vos autres maladies et médicaments.": "تحليل دم حديث، وأمراضك الأخرى وأدويتك.",
     "Radiothérapie après chirurgie": "العلاج بالأشعة بعد الجراحة",
-    "Le plus souvent trois à cinq semaines, parfois une seule": "في الغالب من ثلاثة إلى خمسة أسابيع، وأحيانًا أسبوع واحد",
+    "Le plus souvent trois semaines, parfois une seule": "في الغالب ثلاثة أسابيع، وأحيانًا أسبوع واحد",
     "Plusieurs mois : parfois une partie des cures peut se faire dans votre pays":
         "عدة أشهر: أحيانًا يمكن إجراء جزء من الدورات في بلدك",
     "Venir accompagnée est conseillé. Pendant la radiothérapie, les séances ont lieu en semaine : le week-end reste libre.":
@@ -85,8 +85,8 @@ D = {
     "Questions fréquentes": "أسئلة شائعة",
     "Oui. L'opération et la chimiothérapie peuvent être faites dans votre pays, et la radiothérapie à Casablanca.":
         "نعم. يمكن إجراء العملية الجراحية والعلاج الكيميائي في بلدك، والعلاج بالأشعة بالدار البيضاء.",
-    "Le plus souvent trois à cinq semaines, parfois une seule, selon le schéma proposé.":
-        "في الغالب من ثلاثة إلى خمسة أسابيع، وأحيانًا أسبوع واحد، حسب البروتوكول المقترح.",
+    "Le plus souvent trois semaines, parfois une seule, selon le schéma proposé.":
+        "في الغالب ثلاثة أسابيع، وأحيانًا أسبوع واحد، حسب البروتوكول المقترح.",
     "Les comptes rendus de biopsie et d'opération, l'imagerie avec les images, et les traitements déjà reçus.":
         "تقارير الخزعة والعملية الجراحية، والتصوير مع الصور، والعلاجات التي تلقيتِها.",
     "Oui. Elle se prend en comprimés ou en injections, avec un suivi par votre médecin.":

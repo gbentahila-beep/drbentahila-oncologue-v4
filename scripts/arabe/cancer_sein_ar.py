@@ -12,7 +12,7 @@ from communs_pages import (CANCERS_TRAITES, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT
 from moteur import mois, page  # noqa: E402
 
 SLUG = "cancer-sein-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "سرطان الثدي"
 TITRE = f"{NOM} بالدار البيضاء: دليل المريضات والعلاجات"
 DESCRIPTION = (f"{NOM} بالدار البيضاء: فهم التشخيص والفحوصات والعلاجات. التكفّل عبر CNSS والتأمين الإجباري عن المرض و"
@@ -20,7 +20,7 @@ DESCRIPTION = (f"{NOM} بالدار البيضاء: فهم التشخيص وال
 AQ = "À quoi il sert"
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_cancer("Cancer du sein", NOM),
     ('<h1 class="pg-h1">Cancer du sein à Casablanca : guide patient et options de traitement</h1>',
      f'<h1 class="pg-h1">{NOM} بالدار البيضاء: دليل المريضات وخيارات العلاج</h1>'),
@@ -227,9 +227,9 @@ D = {
         "لا. فخطورته تتوقف على المرحلة ونمط الورم. وإذا اكتُشف مبكرًا، يُشفى في الغالبية العظمى من الحالات. وفي مرحلة "
         "متقدمة، يمكن غالبًا السيطرة عليه لسنوات طويلة.",
     "Comment se déroule la radiothérapie du sein ?": "كيف يجري العلاج بالأشعة للثدي؟",
-    "Les séances ont lieu du lundi au vendredi, pendant 3 à 5 semaines selon le protocole. Elles durent quelques minutes et "
+    "Les séances ont lieu du lundi au vendredi, pendant 3 semaines le plus souvent, parfois une seule. Elles durent quelques minutes et "
     "sont indolores. Une rougeur de la peau peut apparaître en fin de traitement ; elle est passagère.":
-        "تُجرى الجلسات من الاثنين إلى الجمعة، لمدة 3 إلى 5 أسابيع حسب البروتوكول. وتدوم بضع دقائق وهي غير مؤلمة. وقد "
+        "تُجرى الجلسات من الاثنين إلى الجمعة، لمدة 3 أسابيع في الغالب، وأحيانًا أسبوع واحد فقط. وتدوم بضع دقائق وهي غير مؤلمة. وقد "
         "يظهر احمرار في الجلد في نهاية العلاج؛ وهو عابر.",
     "Non. La radiothérapie n'agit que sur la zone traitée. La perte de cheveux est liée à certaines chimiothérapies.":
         "لا. فالعلاج بالأشعة لا يؤثر إلا في المنطقة المعالَجة. وتساقط الشعر مرتبط ببعض أنواع العلاج الكيميائي.",

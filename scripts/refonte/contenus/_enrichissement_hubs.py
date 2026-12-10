@@ -412,6 +412,314 @@ ENRICHI = {
                     "href=\"fatigue-radiotherapie-conseils-casablanca\">التعب</a>، والتغذية، و<a "
                     "href=\"travailler-pendant-radiotherapie-casablanca\">العمل أثناء العلاج</a>.</p>"},
     ],
+    # ------------------------------------------------------------------ traitements médicaux
+    "traitements-medicaux-cancer-casablanca.html": [
+        {"id": "choix", "titre": "Comment le traitement est choisi", "titre_ar": "كيف يُختار العلاج",
+         "html": "<p>Il n'existe pas un traitement médical valable pour tous les cancers. Le choix dépend :</p>"
+                 "<ul><li>du <strong>type de cancer</strong> et de l'organe d'origine ;</li>"
+                 "<li>du <strong>stade</strong>, c'est-à-dire de l'étendue de la maladie ;</li>"
+                 "<li>des <strong>analyses de la tumeur</strong> : récepteurs hormonaux, anomalies génétiques ou "
+                 "marqueurs qui permettent de proposer une <a href=\"therapies-ciblees-casablanca\">thérapie "
+                 "ciblée</a> ou une <a href=\"immunotherapie-casablanca\">immunothérapie</a> ;</li>"
+                 "<li>de votre <strong>état général</strong>, de vos autres maladies et de vos traitements en "
+                 "cours.</li></ul>"
+                 "<p>Votre dossier est discuté en réunion de concertation pluridisciplinaire, où les spécialistes "
+                 "concernés décident ensemble du traitement le plus adapté. La décision vous est ensuite expliquée en "
+                 "consultation, avec ses objectifs et son calendrier.</p>",
+         "html_ar": "<p>لا يوجد علاج دوائي واحد يصلح لكل السرطانات. ويتوقّف الاختيار على:</p>"
+                    "<ul><li><strong>نوع السرطان</strong> والعضو الذي نشأ فيه؛</li>"
+                    "<li><strong>المرحلة</strong>، أي مدى انتشار المرض؛</li>"
+                    "<li><strong>تحاليل الورم</strong>: المستقبلات الهرمونية، أو الاختلالات الجينية، أو الواسمات "
+                    "التي تتيح اقتراح <a href=\"therapies-ciblees-casablanca\">علاج موجّه</a> أو <a "
+                    "href=\"immunotherapie-casablanca\">علاج مناعي</a>؛</li>"
+                    "<li><strong>حالتك العامة</strong>، وأمراضك الأخرى، والأدوية التي تتناولها.</li></ul>"
+                    "<p>يُناقَش ملفك في الاجتماع التشاوري متعدد التخصصات، حيث يقرّر الأطباء المختصون المعنيون معًا "
+                    "العلاج الأنسب. ثم يُشرح لك القرار في الاستشارة، مع أهدافه وجدوله الزمني.</p>"},
+        {"id": "associations", "titre": "Avant, après ou avec les autres traitements",
+         "titre_ar": "قبل العلاجات الأخرى أو بعدها أو معها",
+         "html": "<p>Les traitements médicaux sont rarement donnés seuls. Ils peuvent être proposés :</p>"
+                 "<ul><li><strong>avant une opération</strong>, pour réduire la tumeur et faciliter son retrait "
+                 "(traitement néoadjuvant) ;</li>"
+                 "<li><strong>après une opération</strong>, pour réduire le risque de récidive (traitement "
+                 "adjuvant) ;</li>"
+                 "<li><strong>en même temps que la radiothérapie</strong>, pour la rendre plus efficace : c'est la "
+                 "radio-chimiothérapie, utilisée par exemple dans les cancers ORL, du col de l'utérus ou du "
+                 "rectum ;</li>"
+                 "<li><strong>seuls</strong>, lorsque la maladie s'est étendue, pour la contrôler le plus longtemps "
+                 "possible et soulager les symptômes.</li></ul>"
+                 "<p>Ces situations sont détaillées dans <a "
+                 "href=\"chimiotherapie-adjuvante-neoadjuvante-palliative\">chimiothérapie adjuvante, néoadjuvante ou "
+                 "palliative</a>. La chimiothérapie est le plus souvent donnée par cycles : une séance, puis quelques "
+                 "jours à quelques semaines de repos. L'hormonothérapie, elle, se prend souvent pendant plusieurs "
+                 "années, par exemple 5 à 10 ans pour certains cancers du sein.</p>",
+         "html_ar": "<p>نادرًا ما تُعطى العلاجات الدوائية وحدها. ويمكن اقتراحها:</p>"
+                    "<ul><li><strong>قبل العملية</strong>، لتصغير الورم وتسهيل استئصاله (علاج مُمهِّد)؛</li>"
+                    "<li><strong>بعد العملية</strong>، لتقليل خطر الانتكاس (علاج مساعد)؛</li>"
+                    "<li><strong>في الوقت نفسه مع العلاج بالأشعة</strong>، لزيادة فعاليته: وهو العلاج الإشعاعي "
+                    "الكيميائي، المستعمل مثلًا في سرطانات الأنف والأذن والحنجرة، أو عنق الرحم، أو المستقيم؛</li>"
+                    "<li><strong>وحدها</strong>، عندما يكون المرض قد انتشر، للتحكّم فيه لأطول مدة ممكنة والتخفيف من "
+                    "الأعراض.</li></ul>"
+                    "<p>هذه الحالات مفصّلة في <a href=\"chimiotherapie-adjuvante-neoadjuvante-palliative\">العلاج "
+                    "الكيميائي المساعد والمُمهِّد والتلطيفي</a>. ويُعطى العلاج الكيميائي في الغالب على شكل دورات: جلسة، "
+                    "ثم فترة راحة من بضعة أيام إلى بضعة أسابيع. أما العلاج الهرموني فيُتناول غالبًا لعدة سنوات، مثلًا "
+                    "من 5 إلى 10 سنوات لبعض سرطانات الثدي.</p>"},
+        {"id": "surveiller", "titre": "Effets secondaires : ce qu'il faut surveiller",
+         "titre_ar": "الآثار الجانبية: ما يجب مراقبته",
+         "html": "<p>Les effets secondaires dépendent du médicament. Les plus fréquents :</p>"
+                 "<ul><li><strong>chimiothérapie</strong> : fatigue, nausées, baisse des globules blancs, chute des "
+                 "cheveux avec certains produits ;</li>"
+                 "<li><strong>immunothérapie</strong> : inflammations de différents organes, à signaler rapidement "
+                 "(diarrhée qui dure, toux ou essoufflement nouveaux, fatigue inhabituelle, jaunisse, éruption sur la "
+                 "peau) ;</li>"
+                 "<li><strong>thérapies ciblées</strong> : effets variables selon le produit, souvent sur la peau, le "
+                 "tube digestif ou la tension ;</li>"
+                 "<li><strong>hormonothérapie</strong> : bouffées de chaleur, douleurs articulaires, fatigue, effets "
+                 "proches de ceux de la ménopause.</li></ul>"
+                 "<p><strong>Une fièvre de 38 °C ou plus pendant une chimiothérapie est une urgence</strong> : "
+                 "contactez l'équipe ou rendez-vous aux urgences sans attendre. Signalez aussi tout nouveau "
+                 "médicament, plante ou complément alimentaire avant de le prendre : certains interfèrent avec le "
+                 "traitement. Voir les <a href=\"effets-secondaires-chimiotherapie-casablanca\">effets secondaires de "
+                 "la chimiothérapie</a> et nos conseils pour les limiter.</p>",
+         "html_ar": "<p>تختلف الآثار الجانبية حسب الدواء. وأكثرها شيوعًا:</p>"
+                    "<ul><li><strong>العلاج الكيميائي</strong>: التعب، والغثيان، وانخفاض الكريات البيضاء، وتساقط "
+                    "الشعر مع بعض الأدوية؛</li>"
+                    "<li><strong>العلاج المناعي</strong>: التهابات في أعضاء مختلفة، يجب الإبلاغ عنها بسرعة (إسهال "
+                    "يستمر، أو سعال أو ضيق تنفّس جديدان، أو تعب غير معتاد، أو اصفرار، أو طفح جلدي)؛</li>"
+                    "<li><strong>العلاجات الموجّهة</strong>: آثار تختلف حسب الدواء، تمسّ غالبًا الجلد أو الجهاز "
+                    "الهضمي أو ضغط الدم؛</li>"
+                    "<li><strong>العلاج الهرموني</strong>: الهبّات الساخنة، وآلام المفاصل، والتعب، وآثار قريبة من "
+                    "آثار انقطاع الطمث.</li></ul>"
+                    "<p><strong>الحمّى بدرجة 38 مئوية أو أكثر أثناء العلاج الكيميائي حالة مستعجلة</strong>: اتصل "
+                    "بالفريق المعالج أو توجّه إلى المستعجلات دون انتظار. وأخبر الفريق أيضًا بأي دواء أو عشبة أو مكمّل "
+                    "غذائي جديد قبل تناوله: فبعضها يتداخل مع العلاج. اطّلع على <a "
+                    "href=\"effets-secondaires-chimiotherapie-casablanca\">الآثار الجانبية للعلاج الكيميائي</a> "
+                    "ونصائحنا للتخفيف منها.</p>"},
+    ],
+    # ------------------------------------------------------------------ tumeurs cérébrales
+    "tumeurs-cerebrales-casablanca.html": [
+        {"id": "comprendre", "titre": "Comprendre les tumeurs du cerveau", "titre_ar": "فهم أورام الدماغ",
+         "html": "<p>On distingue deux grandes situations :</p>"
+                 "<ul><li>les <strong>tumeurs primitives</strong>, qui naissent dans le cerveau ou ses enveloppes : "
+                 "<a href=\"glioblastome-casablanca\">glioblastome</a>, <a "
+                 "href=\"gliomes-bas-grade-casablanca\">gliomes de bas grade</a>, <a "
+                 "href=\"meningiome-casablanca\">méningiome</a>… ;</li>"
+                 "<li>les <strong><a href=\"metastases-cerebrales-casablanca\">métastases cérébrales</a></strong>, "
+                 "qui viennent d'un cancer situé ailleurs (poumon, sein, rein, mélanome…). Chez l'adulte, elles sont "
+                 "plus fréquentes que les tumeurs primitives.</li></ul>"
+                 "<p>Une tumeur <strong>bénigne</strong>, comme la plupart des méningiomes, des schwannomes ou des "
+                 "adénomes de l'hypophyse, ne se propage pas mais peut gêner en comprimant le cerveau ou un nerf. Une "
+                 "tumeur <strong>maligne</strong> s'étend dans le cerveau voisin. Pour les gliomes, l'analyse de la "
+                 "tumeur précise son <strong>grade</strong> et des <strong>marqueurs</strong> moléculaires, qui "
+                 "guident le traitement et le pronostic.</p>",
+         "html_ar": "<p>نميّز بين حالتين رئيسيتين:</p>"
+                    "<ul><li><strong>الأورام الأولية</strong>، التي تنشأ في الدماغ أو في أغشيته: <a "
+                    "href=\"glioblastome-casablanca\">الورم الأرومي الدبقي</a>، و<a "
+                    "href=\"gliomes-bas-grade-casablanca\">الأورام الدبقية منخفضة الدرجة</a>، و<a "
+                    "href=\"meningiome-casablanca\">الورم السحائي</a>…؛</li>"
+                    "<li><strong><a href=\"metastases-cerebrales-casablanca\">النقائل الدماغية</a></strong>، الناتجة "
+                    "عن سرطان موجود في مكان آخر (الرئة، أو الثدي، أو الكلية، أو الورم الميلانيني…). وهي لدى البالغين "
+                    "أكثر شيوعًا من الأورام الأولية.</li></ul>"
+                    "<p>الورم <strong>الحميد</strong>، مثل أغلب الأورام السحائية والأورام الشفانية والأورام الغدية "
+                    "النخامية، لا ينتشر لكنه قد يسبّب إزعاجًا بالضغط على الدماغ أو على عصب. أما الورم "
+                    "<strong>الخبيث</strong> فيمتدّ في الدماغ المجاور. وبالنسبة للأورام الدبقية، يحدّد تحليل الورم "
+                    "<strong>درجته</strong> و<strong>واسمات</strong> جزيئية توجّه العلاج والمآل.</p>"},
+        {"id": "diagnostic", "titre": "Comment le diagnostic est posé", "titre_ar": "كيف يُوضع التشخيص",
+         "html": "<ul><li><strong>L'IRM du cerveau</strong> est l'examen clé : elle montre la tumeur, sa taille, sa "
+                 "position et son effet sur le cerveau voisin. Un scanner est souvent réalisé en premier, en "
+                 "urgence.</li>"
+                 "<li><strong>L'analyse de la tumeur</strong>, après une biopsie ou une opération, confirme le "
+                 "diagnostic : l'IRM fait suspecter un type de tumeur, mais seule l'analyse le confirme. Certaines "
+                 "tumeurs bénignes typiques (méningiome, schwannome) peuvent toutefois être traitées ou surveillées "
+                 "sur la seule IRM.</li>"
+                 "<li><strong>Des examens complémentaires</strong> selon la situation : examen de la vision, "
+                 "audiogramme, bilan hormonal pour l'hypophyse, scanner du corps à la recherche d'un cancer d'origine "
+                 "en cas de métastases.</li></ul>"
+                 "<p>Le dossier est ensuite discuté en réunion de concertation, avec le neurochirurgien, le "
+                 "radiothérapeute, l'oncologue et le radiologue.</p>",
+         "html_ar": "<ul><li><strong>الرنين المغناطيسي للدماغ</strong> هو الفحص الأساسي: يُظهر الورم وحجمه "
+                    "وموقعه وتأثيره على الدماغ المجاور. وغالبًا ما يُجرى السكانير أولًا، في المستعجلات.</li>"
+                    "<li><strong>تحليل الورم</strong>، بعد خزعة أو عملية، يؤكّد التشخيص: فالرنين المغناطيسي يجعلنا "
+                    "نشكّ في نوع من الأورام، لكن التحليل وحده يؤكّده. غير أن بعض الأورام الحميدة النموذجية (الورم "
+                    "السحائي، والورم الشفاني) يمكن علاجها أو مراقبتها اعتمادًا على الرنين المغناطيسي وحده.</li>"
+                    "<li><strong>فحوصات تكميلية</strong> حسب الحالة: فحص البصر، وتخطيط السمع، وتقييم هرموني بالنسبة "
+                    "للغدة النخامية، وسكانير للجسم بحثًا عن السرطان الأصلي في حالة النقائل.</li></ul>"
+                    "<p>ثم يُناقَش الملف في الاجتماع التشاوري، مع جرّاح الأعصاب، وطبيب العلاج بالأشعة، وطبيب "
+                    "الأورام، وطبيب الأشعة.</p>"},
+        {"id": "traitements", "titre": "Les traitements", "titre_ar": "العلاجات",
+         "html": "<ul><li><strong>La chirurgie</strong> retire tout ou partie de la tumeur lorsque c'est possible "
+                 "sans risque pour les fonctions du cerveau.</li>"
+                 "<li><strong>La <a href=\"radiotherapie-externe-casablanca\">radiothérapie externe</a></strong> "
+                 "traite une zone plus large. Pour le glioblastome, le traitement de référence associe une "
+                 "radiothérapie d'environ 6 semaines et une chimiothérapie en comprimés.</li>"
+                 "<li><strong>La <a href=\"radiotherapie-stereotaxique-sbrt-casablanca\">radiothérapie "
+                 "stéréotaxique</a></strong> concentre une dose élevée sur une petite cible, en une ou quelques "
+                 "séances. Elle est utilisée pour les métastases cérébrales, certains méningiomes et schwannomes, ou "
+                 "un adénome de l'hypophyse qui persiste après la chirurgie.</li>"
+                 "<li><strong>Les médicaments</strong> : chimiothérapie pour certains gliomes, traitement en comprimés "
+                 "pour l'adénome à prolactine.</li>"
+                 "<li><strong>La surveillance par IRM</strong> : un petit méningiome ou schwannome qui ne gêne pas "
+                 "peut simplement être surveillé.</li></ul>"
+                 "<p>Pendant la radiothérapie, la tête est maintenue par un masque sur mesure, sans douleur, pour "
+                 "garantir la précision de chaque séance.</p>",
+         "html_ar": "<ul><li><strong>الجراحة</strong> تستأصل الورم كله أو جزءًا منه عندما يكون ذلك ممكنًا دون "
+                    "خطر على وظائف الدماغ.</li>"
+                    "<li><strong><a href=\"radiotherapie-externe-casablanca\">العلاج بالأشعة الخارجية</a></strong> "
+                    "يعالج منطقة أوسع. وبالنسبة للورم الأرومي الدبقي، يجمع العلاج المرجعي بين علاج بالأشعة لمدة 6 "
+                    "أسابيع تقريبًا وعلاج كيميائي بالأقراص.</li>"
+                    "<li><strong><a href=\"radiotherapie-stereotaxique-sbrt-casablanca\">العلاج بالأشعة "
+                    "التجسيمي</a></strong> يركّز جرعة عالية على هدف صغير، في جلسة واحدة أو بضع جلسات. ويُستعمل "
+                    "للنقائل الدماغية، وبعض الأورام السحائية والشفانية، أو لورم غدي نخامي يستمر بعد الجراحة.</li>"
+                    "<li><strong>الأدوية</strong>: العلاج الكيميائي لبعض الأورام الدبقية، وعلاج بالأقراص للورم الغدي "
+                    "المفرز للبرولاكتين.</li>"
+                    "<li><strong>المراقبة بالرنين المغناطيسي</strong>: يمكن الاكتفاء بمراقبة ورم سحائي أو شفاني صغير "
+                    "لا يسبّب إزعاجًا.</li></ul>"
+                    "<p>أثناء العلاج بالأشعة، يُثبَّت الرأس بقناع مصنوع على المقاس، دون ألم، لضمان دقة كل "
+                    "جلسة.</p>"},
+    ],
+    # ------------------------------------------------------------------ cancers ORL
+    "cancers-orl-casablanca.html": [
+        {"id": "facteurs-risque", "titre": "Les facteurs de risque", "titre_ar": "عوامل الخطر",
+         "html": "<ul><li><strong>Le tabac et l'alcool</strong>, surtout associés, sont la première cause des "
+                 "cancers de la bouche, de l'oropharynx et du larynx. Le tabac chiqué compte aussi.</li>"
+                 "<li><strong>Le virus HPV</strong> est de plus en plus souvent en cause dans les <a "
+                 "href=\"cancer-oropharynx-casablanca\">cancers de l'oropharynx</a> (amygdale, base de la langue), "
+                 "y compris chez des personnes qui n'ont jamais fumé. Ces cancers ont en général un meilleur "
+                 "pronostic.</li>"
+                 "<li><strong>Le virus EBV</strong> est lié au <a href=\"cancer-nasopharynx-casablanca\">cancer du "
+                 "cavum</a>, particulièrement fréquent au Maghreb, y compris chez l'adulte jeune.</li>"
+                 "<li><strong>Une mauvaise hygiène dentaire</strong> et certaines lésions blanches de la bouche "
+                 "favorisent les <a href=\"cancer-cavite-buccale-casablanca\">cancers de la bouche</a>.</li></ul>"
+                 "<p>Arrêter de fumer, à tout moment, réduit le risque et améliore la tolérance des traitements.</p>",
+         "html_ar": "<ul><li><strong>التدخين والكحول</strong>، خاصة حين يجتمعان، هما السبب الأول لسرطانات الفم "
+                    "والبلعوم الفموي والحنجرة. والتبغ الممضوغ أيضًا من عوامل الخطر.</li>"
+                    "<li><strong>فيروس HPV</strong> مسؤول بشكل متزايد عن <a "
+                    "href=\"cancer-oropharynx-casablanca\">سرطانات البلعوم الفموي</a> (اللوزة، وقاعدة اللسان)، حتى لدى "
+                    "أشخاص لم يدخّنوا قط. ومآل هذه السرطانات أفضل عمومًا.</li>"
+                    "<li><strong>فيروس EBV</strong> مرتبط <a href=\"cancer-nasopharynx-casablanca\">بسرطان البلعوم "
+                    "الأنفي</a>، الشائع بشكل خاص في بلدان المغرب العربي، حتى لدى البالغين الشباب.</li>"
+                    "<li><strong>سوء نظافة الأسنان</strong> وبعض البقع البيضاء في الفم تساعد على ظهور <a "
+                    "href=\"cancer-cavite-buccale-casablanca\">سرطانات الفم</a>.</li></ul>"
+                    "<p>الإقلاع عن التدخين، في أي وقت، يقلّل الخطر ويحسّن تحمّل العلاجات.</p>"},
+        {"id": "diagnostic", "titre": "Le bilan", "titre_ar": "الفحوصات",
+         "html": "<ul><li><strong>L'examen ORL</strong> en consultation, avec une fine caméra souple passée par le "
+                 "nez (nasofibroscopie) pour voir le fond de la gorge et le larynx.</li>"
+                 "<li><strong>La biopsie</strong>, qui confirme le cancer. Elle est parfois faite sous anesthésie, "
+                 "lors d'un examen complet de la gorge.</li>"
+                 "<li><strong>L'imagerie</strong> : scanner et IRM de la tête et du cou pour mesurer la tumeur et "
+                 "rechercher des ganglions ; TEP-scan dans certaines situations.</li>"
+                 "<li><strong>Le bilan dentaire</strong>, indispensable avant une radiothérapie : les dents abîmées "
+                 "sont soignées ou retirées pour éviter des complications.</li>"
+                 "<li><strong>Un bilan nutritionnel</strong>, car manger peut devenir difficile.</li></ul>"
+                 "<p>Une <a href=\"ganglion-gonfle-cancer-casablanca\">boule dans le cou</a> qui persiste est parfois "
+                 "le premier signe : elle justifie un examen ORL complet.</p>",
+         "html_ar": "<ul><li><strong>فحص الأنف والأذن والحنجرة</strong> في الاستشارة، بكاميرا رفيعة ومرنة تمرّ "
+                    "عبر الأنف (التنظير الأنفي الليفي) لرؤية عمق الحلق والحنجرة.</li>"
+                    "<li><strong>الخزعة</strong>، التي تؤكّد السرطان. وتُجرى أحيانًا تحت التخدير، خلال فحص كامل "
+                    "للحلق.</li>"
+                    "<li><strong>التصوير</strong>: سكانير ورنين مغناطيسي للرأس والعنق لقياس الورم والبحث عن العقد "
+                    "اللمفاوية؛ والتصوير المقطعي بالإصدار البوزيتروني في بعض الحالات.</li>"
+                    "<li><strong>فحص الأسنان</strong>، الضروري قبل العلاج بالأشعة: تُعالَج الأسنان المتضررة أو تُقلع "
+                    "لتجنّب المضاعفات.</li>"
+                    "<li><strong>تقييم غذائي</strong>، لأن الأكل قد يصبح صعبًا.</li></ul>"
+                    "<p>قد تكون <a href=\"ganglion-gonfle-cancer-casablanca\">الكتلة في العنق</a> التي تستمر أول "
+                    "علامة: وهي تستدعي فحصًا كاملًا لدى طبيب الأنف والأذن والحنجرة.</p>"},
+        {"id": "traitements", "titre": "Les traitements et leurs effets", "titre_ar": "العلاجات وآثارها",
+         "html": "<ul><li><strong>La chirurgie</strong> est souvent le premier traitement des cancers de la bouche. "
+                 "Pour un cancer débutant du larynx, une chirurgie au laser par la bouche ou une radiothérapie seule "
+                 "ont une efficacité comparable.</li>"
+                 "<li><strong>La <a href=\"radiotherapie-externe-casablanca\">radiothérapie</a></strong> dure en "
+                 "général 6 à 7 semaines, à raison d'une séance par jour du lundi au vendredi, avec un masque sur "
+                 "mesure. Elle est souvent associée à une chimiothérapie (radio-chimiothérapie), qui permet notamment "
+                 "de préserver la voix dans de nombreux cancers du larynx.</li>"
+                 "<li><strong>Après une chirurgie</strong>, une radiothérapie réduit le risque de récidive.</li></ul>"
+                 "<p>Les effets les plus fréquents sont une irritation de la bouche et de la gorge, une gêne pour "
+                 "avaler, une perte du goût et une bouche sèche. Des soins de bouche, un traitement au fluor pour les "
+                 "dents et un suivi par une diététicienne aident à les traverser ; une sonde d'alimentation temporaire "
+                 "est parfois proposée. Le goût revient le plus souvent dans les mois qui suivent.</p>",
+         "html_ar": "<ul><li><strong>الجراحة</strong> هي في الغالب العلاج الأول لسرطانات الفم. وبالنسبة لسرطان "
+                    "الحنجرة في بدايته، تكون للجراحة بالليزر عبر الفم وللعلاج بالأشعة وحده فعالية متقاربة.</li>"
+                    "<li><strong><a href=\"radiotherapie-externe-casablanca\">العلاج بالأشعة</a></strong> يدوم عمومًا "
+                    "من 6 إلى 7 أسابيع، بجلسة يوميًا من الاثنين إلى الجمعة، مع قناع مصنوع على المقاس. وغالبًا ما يُقرن "
+                    "بعلاج كيميائي (العلاج الإشعاعي الكيميائي)، الذي يتيح خاصة الحفاظ على الصوت في كثير من سرطانات "
+                    "الحنجرة.</li>"
+                    "<li><strong>بعد الجراحة</strong>، يقلّل العلاج بالأشعة من خطر الانتكاس.</li></ul>"
+                    "<p>أكثر الآثار شيوعًا تهيّج الفم والحلق، وصعوبة البلع، وفقدان الذوق، وجفاف الفم. وتساعد العناية "
+                    "بالفم، والعلاج بالفلور للأسنان، ومتابعة أخصائية التغذية على تجاوزها؛ ويُقترح أحيانًا أنبوب تغذية "
+                    "مؤقت. ويعود الذوق في الغالب خلال الأشهر التالية.</p>"},
+    ],
+    # ------------------------------------------------------------------ cancers urologiques
+    "cancers-urologiques-casablanca.html": [
+        {"id": "facteurs-risque", "titre": "Les facteurs de risque", "titre_ar": "عوامل الخطر",
+         "html": "<ul><li><strong><a href=\"cancer-prostate-casablanca\">Prostate</a></strong> : l'âge, les "
+                 "antécédents familiaux et l'origine africaine subsaharienne. Le dépistage par dosage du PSA se "
+                 "discute avec votre médecin à partir de 50 ans, ou dès 45 ans en cas d'antécédents familiaux ou "
+                 "d'origine africaine subsaharienne.</li>"
+                 "<li><strong><a href=\"cancer-vessie-casablanca\">Vessie</a></strong> : le tabac est la première "
+                 "cause ; certaines expositions professionnelles à des produits chimiques jouent aussi un rôle.</li>"
+                 "<li><strong><a href=\"cancer-rein-casablanca\">Rein</a></strong> : le tabac, le surpoids, "
+                 "l'hypertension et, plus rarement, une prédisposition familiale.</li>"
+                 "<li><strong><a href=\"cancer-testicule-casablanca\">Testicule</a></strong> : il touche surtout les "
+                 "hommes de 20 à 40 ans. Palper régulièrement ses testicules permet de repérer tôt une "
+                 "anomalie.</li></ul>"
+                 "<p>Arrêter de fumer est la mesure la plus efficace pour réduire le risque de cancer de la vessie et "
+                 "du rein.</p>",
+         "html_ar": "<ul><li><strong><a href=\"cancer-prostate-casablanca\">البروستاتا</a></strong>: السنّ، والسوابق "
+                    "العائلية، والأصل الإفريقي من جنوب الصحراء. ويُناقَش الكشف المبكر بتحليل PSA مع طبيبك ابتداءً من "
+                    "50 سنة، أو من 45 سنة في حالة وجود سوابق عائلية أو أصل إفريقي من جنوب الصحراء.</li>"
+                    "<li><strong><a href=\"cancer-vessie-casablanca\">المثانة</a></strong>: التدخين هو السبب الأول؛ "
+                    "ولبعض حالات التعرّض المهني لمواد كيميائية دور أيضًا.</li>"
+                    "<li><strong><a href=\"cancer-rein-casablanca\">الكلية</a></strong>: التدخين، والوزن الزائد، وارتفاع "
+                    "ضغط الدم، وبشكل أندر استعداد عائلي.</li>"
+                    "<li><strong><a href=\"cancer-testicule-casablanca\">الخصية</a></strong>: يصيب خاصة الرجال بين 20 "
+                    "و40 سنة. والجسّ المنتظم للخصيتين يتيح اكتشاف أي تغيّر مبكرًا.</li></ul>"
+                    "<p>الإقلاع عن التدخين هو أنجع إجراء لتقليل خطر سرطان المثانة وسرطان الكلية.</p>"},
+        {"id": "diagnostic", "titre": "Les examens selon l'organe", "titre_ar": "الفحوصات حسب العضو",
+         "html": "<ul><li><strong>Prostate</strong> : dosage du PSA, IRM de la prostate puis biopsies. L'analyse "
+                 "donne un score (Gleason ou ISUP) qui mesure l'agressivité du cancer.</li>"
+                 "<li><strong>Vessie</strong> : cystoscopie (examen de l'intérieur de la vessie avec une petite "
+                 "caméra), puis résection de la tumeur par les voies naturelles, qui permet de savoir si elle est "
+                 "superficielle ou si elle touche le muscle de la vessie.</li>"
+                 "<li><strong>Rein</strong> : scanner ou IRM ; la tumeur est souvent découverte par hasard lors d'un "
+                 "examen fait pour une autre raison.</li>"
+                 "<li><strong>Testicule</strong> : échographie et marqueurs sanguins (AFP, hCG, LDH). Une "
+                 "conservation de sperme est proposée avant tout traitement.</li></ul>"
+                 "<p>Un scanner du thorax, de l'abdomen et du bassin complète souvent le bilan pour vérifier que la "
+                 "maladie est localisée.</p>",
+         "html_ar": "<ul><li><strong>البروستاتا</strong>: تحليل PSA، ثم الرنين المغناطيسي للبروستاتا، ثم الخزعات. "
+                    "ويعطي التحليل درجة (غليسون أو ISUP) تقيس مدى عدوانية السرطان.</li>"
+                    "<li><strong>المثانة</strong>: تنظير المثانة (فحص داخل المثانة بكاميرا صغيرة)، ثم استئصال الورم "
+                    "عبر المسالك الطبيعية، الذي يتيح معرفة ما إذا كان سطحيًا أو يمسّ عضلة المثانة.</li>"
+                    "<li><strong>الكلية</strong>: السكانير أو الرنين المغناطيسي؛ وغالبًا ما يُكتشف الورم بالصدفة خلال "
+                    "فحص أُجري لسبب آخر.</li>"
+                    "<li><strong>الخصية</strong>: الفحص بالصدى والواسمات الدموية (AFP، وhCG، وLDH). ويُقترح حفظ "
+                    "الحيوانات المنوية قبل أي علاج.</li></ul>"
+                    "<p>وغالبًا ما يُستكمل التقييم بسكانير للصدر والبطن والحوض للتأكّد من أن المرض موضعي.</p>"},
+        {"id": "suivi", "titre": "Surveillance et suivi", "titre_ar": "المراقبة والمتابعة",
+         "html": "<ul><li><strong>Surveillance active</strong> : pour un cancer de la prostate peu agressif, un "
+                 "suivi régulier par PSA, IRM et biopsies, sans traitement immédiat, évite des effets secondaires "
+                 "inutiles. Un traitement est proposé si la maladie évolue.</li>"
+                 "<li><strong>Vessie</strong> : après le retrait d'une tumeur superficielle, des cystoscopies "
+                 "régulières sont indispensables, car les récidives sont fréquentes ; des instillations dans la "
+                 "vessie réduisent ce risque.</li>"
+                 "<li><strong>Rein</strong> : une très petite tumeur peut être simplement surveillée par imagerie, "
+                 "notamment chez les personnes âgées ou fragiles.</li>"
+                 "<li><strong>Testicule</strong> : après l'ablation, une surveillance par marqueurs et scanners est "
+                 "souvent suffisante lorsque la maladie est limitée au testicule. Plus de 9 hommes sur 10 guérissent, "
+                 "même à un stade avancé.</li></ul>"
+                 "<p>Après une radiothérapie de la prostate, le suivi repose sur des dosages réguliers du PSA et des "
+                 "consultations avec votre urologue et le Dr Bentahila.</p>",
+         "html_ar": "<ul><li><strong>المراقبة النشطة</strong>: بالنسبة لسرطان بروستاتا قليل العدوانية، تتيح "
+                    "المتابعة المنتظمة بتحليل PSA والرنين المغناطيسي والخزعات، دون علاج فوري، تجنّب آثار جانبية لا "
+                    "داعي لها. ويُقترح العلاج إذا تطوّر المرض.</li>"
+                    "<li><strong>المثانة</strong>: بعد استئصال ورم سطحي، تُعدّ تنظيرات المثانة المنتظمة ضرورية، لأن "
+                    "الانتكاسات متكررة؛ وتقلّل الحقن داخل المثانة من هذا الخطر.</li>"
+                    "<li><strong>الكلية</strong>: يمكن الاكتفاء بمراقبة ورم صغير جدًا بالتصوير، خاصة لدى المسنّين أو "
+                    "الأشخاص الضعفاء.</li>"
+                    "<li><strong>الخصية</strong>: بعد الاستئصال، تكفي غالبًا المراقبة بالواسمات والسكانير عندما يكون "
+                    "المرض محصورًا في الخصية. ويُشفى أكثر من 9 رجال من كل 10، حتى في مرحلة متقدمة.</li></ul>"
+                    "<p>بعد العلاج بالأشعة للبروستاتا، تعتمد المتابعة على تحاليل PSA منتظمة واستشارات مع طبيب المسالك "
+                    "البولية والدكتورة بنتهيلة.</p>"},
+    ],
 }
 
 
@@ -427,6 +735,10 @@ def section_html(s, ar=False):
 
 
 def paires_ar(fichier):
-    """Paires (FR → AR) pour les scripts arabes (liste T), titre et corps de chaque section."""
-    return [(f'<h2 id="{s["id"]}">{s["titre"]}</h2>{s["html"]}', f'<h2 id="{s["id"]}">{s["titre_ar"]}</h2>{s["html_ar"]}')
-            for s in ENRICHI.get(fichier, [])]
+    """Paires (FR → AR) pour les scripts arabes (liste T) : titre et corps de chaque section, puis son entrée
+    dans le sommaire « Sur cette page » (scripts/seo/contenu/p49_sommaire_hubs.py)."""
+    sections = ENRICHI.get(fichier, [])
+    return ([(f'<h2 id="{s["id"]}">{s["titre"]}</h2>{s["html"]}', f'<h2 id="{s["id"]}">{s["titre_ar"]}</h2>{s["html_ar"]}')
+             for s in sections]
+            + [(f'<a href="#{s["id"]}">{s["titre"]}</a>', f'<a href="#{s["id"]}">{s["titre_ar"]}</a>')
+               for s in sections])

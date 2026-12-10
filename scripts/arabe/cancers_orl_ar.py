@@ -11,13 +11,13 @@ from communs_pages import CANCERS, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, 
 from moteur import mois, page  # noqa: E402
 
 SLUG = "cancers-orl-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "سرطانات الأنف والأذن والحنجرة"
 TITRE = "سرطانات الأنف والأذن والحنجرة (الرأس والعنق) بالدار البيضاء"
 DESCRIPTION = ("سرطانات الأنف والأذن والحنجرة بالدار البيضاء: الفم، والبلعوم الفموي، والحنجرة، والبلعوم الأنفي، والغدة الدرقية. علامات الإنذار والتكفّل لدى د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_hub("Cancers ORL", NOM),
     ('<h1 class="pg-h1">Cancers ORL (tête et cou) pris en charge à Casablanca</h1>',
      f'<h1 class="pg-h1">التكفّل ب{NOM} (الرأس والعنق) بالدار البيضاء</h1>'),
@@ -46,6 +46,12 @@ T = [
     ("<summary><span class=q>Le cancer de la thyroïde <span class=nw>est-il</span> grave ?</span></summary>",
      "<summary>هل سرطان الغدة الدرقية خطير؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit contenu, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("cancers-orl-casablanca.html")
 
 D = {
     "Cancer de la bouche": "سرطان الفم",
