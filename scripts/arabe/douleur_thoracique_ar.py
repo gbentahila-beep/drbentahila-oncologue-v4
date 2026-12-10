@@ -2,6 +2,7 @@
 """Page arabe « Douleur thoracique » (ar/douleur-thoracique-oncologue-casablanca.html).
 
 Usage : python3 scripts/arabe/douleur_thoracique_ar.py && python3 scripts/arabe/langue.py
+         && python3 scripts/seo/contenu/p44_liens_texte_pages_isolees.py
 """
 import os
 import sys
@@ -69,6 +70,13 @@ T = [
     ("<li><strong>NICE</strong> — Suspected cancer: recognition and referral.</li>",
      "<li><strong>المعهد الوطني البريطاني للصحة والرعاية (NICE)</strong>: السرطان المشتبه فيه، التعرّف والإحالة.</li>"),
 ]
+
+# Liens posés dans le texte français par p44 (audit SEO, déc. 2026) : retirés avant la traduction,
+# puis reposés dans la page arabe en relançant scripts/seo/contenu/p44_liens_texte_pages_isolees.py
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seo", "contenu"))
+from p44_liens_texte_pages_isolees import delier  # noqa: E402
+
+T[:0] = delier(SLUG)
 
 D = {
     "D'abord : reconnaître une urgence": "أولًا: التعرّف على الحالة المستعجلة",

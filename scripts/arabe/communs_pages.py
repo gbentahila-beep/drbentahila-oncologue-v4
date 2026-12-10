@@ -691,3 +691,17 @@ def _feminin(t):
 
 ETAPES_ETRANGER_T_F = [(fr, _feminin(ar)) for fr, ar in ETAPES_ETRANGER_T]
 ETRANGER_D_F = {fr: _feminin(ar) for fr, ar in ETRANGER_D.items()}
+
+# Cartes « pages liées » ajoutées par scripts/seo/contenu/p43 (audit SEO, décembre 2026)
+GABARIT.update({
+    'Chimiothérapie adjuvante, néoadjuvante ou palliative': 'العلاج الكيميائي المساعد والمُمهِّد والتلطيفي',
+    'Après la radiothérapie': 'ما بعد العلاج بالأشعة',
+    'Cancer du poumon à petites cellules': 'سرطان الرئة صغير الخلايا',
+    'Cancer du poumon non à petites cellules': 'سرطان الرئة غير صغير الخلايا',
+    'Les cancers les plus fréquents au Maroc': 'السرطانات الأكثر شيوعًا في المغرب',
+    'Métastases pulmonaires': 'النقائل الرئوية',
+    'Cancer du cavum (nasopharynx)': 'سرطان البلعوم الأنفي (الكافوم)',
+    'Dose de radiothérapie : le Gray et les séances': 'جرعة العلاج بالأشعة وعدد الجلسات',
+    'Où se faire traiter à Casablanca': 'فين تعالج بالدار البيضاء',
+})
+ETIQUETTES.update({'Cancer': 'السرطان'})

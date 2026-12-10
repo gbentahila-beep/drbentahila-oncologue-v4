@@ -11,14 +11,14 @@ from communs_pages import CANCERS, SARCOMES, ETIQUETTES, FRAGMENTS_GUIDE, GABARI
 from moteur import mois, page  # noqa: E402
 
 SLUG = "sarcome-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = SARCOMES
 TITRE = "الساركومات بالدار البيضاء: الأنسجة الرخوة، والعظام، والرحم"
 DESCRIPTION = (f"{NOM} بالدار البيضاء: الساركوما الشحمية، والعظمية، والغضروفية، وساركوما يوينغ، وساركوما الرحم. "
                "العلامات وأدلة المرضى لدى د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_hub("Sarcomes", NOM),
     ('<h1 class="pg-h1">Sarcomes pris en charge à Casablanca</h1>',
      f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
@@ -47,6 +47,12 @@ T = [
     ("<summary><span class=q>Les sarcomes se <span class=nw>soignent-ils</span> ?</span></summary>",
      "<summary>هل تُعالَج الساركومات؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit SEO technique, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("sarcome-casablanca.html")
 
 D = {
     "Le sarcome des tissus mous le plus fréquent, né de la graisse, souvent dans la cuisse ou le ventre.":

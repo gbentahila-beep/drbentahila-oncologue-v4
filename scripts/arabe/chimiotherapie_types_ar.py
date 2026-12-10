@@ -2,6 +2,7 @@
 """Page arabe « Les types de chimiothérapie » (ar/chimiotherapie-adjuvante-neoadjuvante-palliative.html).
 
 Usage : python3 scripts/arabe/chimiotherapie_types_ar.py && python3 scripts/arabe/langue.py
+         && python3 scripts/seo/contenu/p44_liens_texte_pages_isolees.py
 """
 import os
 import sys
@@ -171,6 +172,13 @@ T = [
      "السريري (ASCO)، 2017: <bdi>Ferrell BR et al., J Clin Oncol 2017</bdi>.</strong> ما الذي تغيّره بالنسبة لك: "
      "توصي بالجمع المبكر بين الرعاية الداعمة وعلاج السرطان المتقدم.</li>"),
 ]
+
+# Liens posés dans le texte français par p44 (audit SEO, déc. 2026) : retirés avant la traduction,
+# puis reposés dans la page arabe en relançant scripts/seo/contenu/p44_liens_texte_pages_isolees.py
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seo", "contenu"))
+from p44_liens_texte_pages_isolees import delier  # noqa: E402
+
+T[:0] = delier(SLUG)
 
 D = {
     "Les cinq types en un coup d'œil": "الأنواع الخمسة في لمحة",

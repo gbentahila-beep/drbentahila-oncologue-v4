@@ -2,6 +2,7 @@
 """Page arabe « Curiethérapie » (ar/curietherapie-casablanca.html).
 
 Usage : python3 scripts/arabe/curietherapie_ar.py && python3 scripts/arabe/langue.py
+         && python3 scripts/seo/contenu/p44_liens_texte_pages_isolees.py
 """
 import os
 import sys
@@ -119,6 +120,13 @@ T = [
     # précédent / suivant
     ('<span class="pnl">Précédent</span>IGRT</div>', '<span class="pnl">السابق</span>العلاج الموجَّه بالصور (IGRT)</div>'),
 ]
+
+# Liens posés dans le texte français par p44 (audit SEO, déc. 2026) : retirés avant la traduction,
+# puis reposés dans la page arabe en relançant scripts/seo/contenu/p44_liens_texte_pages_isolees.py
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "seo", "contenu"))
+from p44_liens_texte_pages_isolees import delier  # noqa: E402
+
+T[:0] = delier(SLUG)
 
 D = {
     # l'essentiel

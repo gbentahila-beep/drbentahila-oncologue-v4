@@ -51,3 +51,10 @@ CONTENT = page_d(
     description="Cancer du poumon à Casablanca : non à petites cellules et à petites cellules, symptômes, traitements. "
                 "Guides patients, Dr Rita Bentahila.",
 )
+
+
+# Sections ajoutées avant « Le rôle du Dr Bentahila » (audit SEO technique, décembre 2026)
+from _enrichissement_hubs import sections_fr  # noqa: E402
+
+_i = next(i for i, s in enumerate(CONTENT["sections"]) if s["id"] == "role")
+CONTENT["sections"][_i:_i] = sections_fr(CONTENT["fichier"])

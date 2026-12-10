@@ -166,7 +166,6 @@ D = {
     "Radiothérapie vs chimiothérapie": "العلاج بالأشعة أم العلاج الكيميائي",
     "Coût de la chimiothérapie au Maroc": "تكلفة العلاج الكيميائي بالمغرب",
     "Radiothérapie — guide général": "العلاج بالأشعة: دليل عام",
-    "Tous les articles santé": "جميع المقالات الصحية",
 }
 
 

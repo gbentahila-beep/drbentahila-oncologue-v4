@@ -258,7 +258,6 @@ D = {
     "Physicien médical": "الفيزيائي الطبي",
     "spécialiste qui calcule et vérifie le plan de dose avec le médecin": "مختص يحسب خطة الجرعة ويتحقق منها مع الطبيب",
     # navigation
-    "Effets secondaires": "الآثار الجانبية",
     "Prise en charge": "التكفّل",
 }
 

@@ -11,14 +11,14 @@ from communs_pages import CANCERS, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, 
 from moteur import mois, page  # noqa: E402
 
 SLUG = "metastases-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "النقائل"
 TITRE = f"{NOM} بالدار البيضاء: العلاجات والأدلة | د. بنتهيلة"
 DESCRIPTION = (f"{NOM} بالدار البيضاء: النقائل القليلة، والنقائل الدماغية، والعظمية، ونقائل العمود الفقري، والرئوية. "
                "العلاجات والتكفّل لدى د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › Métastases</nav>',
      f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › {NOM}</nav>'),
     ('<h1 class="pg-h1">Métastases prises en charge à Casablanca</h1>',
@@ -63,6 +63,12 @@ T = [
      '<div class="acc-body">في جزء كبير منها: حسب تغطيتك (CNSS، أو CNOPS، أو FAR، أو التعاضدية، أو التأمين الخاص)، بعد '
      "الموافقة المسبقة لصندوقك. والاعتراف بالمرض المزمن طويل الأمد، الذي يجب طلبه، يقلّص المبلغ الباقي على عاتقك.</div>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit SEO technique, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("metastases-casablanca.html")
 
 D = {
     "Choisissez votre situation": "اختر الحالة التي تخصّك",

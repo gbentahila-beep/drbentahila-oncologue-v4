@@ -159,3 +159,10 @@ RADIOTHERAPIE = page_d(
 
 CONTENTS = [TRAITEMENTS, MEDICAUX, RADIOTHERAPIE]
 CONTENT = TRAITEMENTS
+
+
+# Sections ajoutées avant « Le rôle du Dr Bentahila » (audit SEO technique, décembre 2026)
+from _enrichissement_hubs import sections_fr  # noqa: E402
+
+_i = next(i for i, s in enumerate(TRAITEMENTS["sections"]) if s["id"] == "role")
+TRAITEMENTS["sections"][_i:_i] = sections_fr(TRAITEMENTS["fichier"])

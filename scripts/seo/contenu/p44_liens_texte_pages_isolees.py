@@ -6,6 +6,9 @@ de contenu sont concernés (jamais la FAQ, les titres, le menu ni un lien exista
 choisi pour son sens : par exemple « thyroïde » n'est pas lié quand le texte parle du fonctionnement de la glande.
 
 Usage : python3 scripts/seo/contenu/p44_liens_texte_pages_isolees.py
+Relançable sans risque (un lien déjà posé n'est pas reposé). Après une régénération d'une page arabe source
+(scripts/arabe/*_ar.py puis langue.py), relancer ce script : il repose le lien arabe au même endroit. Les scripts
+arabes retirent d'abord ces liens de la page française lue (delier), pour que leurs traductions s'appliquent.
 """
 import re
 from html.parser import HTMLParser
@@ -109,6 +112,15 @@ def inserer(f, cible, terme, ar):
     raise SystemExit(f"terme introuvable : {f} {terme}")
 
 
-for source, cible, fr, ar in LIENS:
-    print(f"{source:50s} → {cible:40s} FR {inserer(source + '.html', cible, fr, False)}"
-          + f"   AR {inserer('ar/' + source + '.html', cible, ar, True)}")
+def delier(source):
+    """Paires (avec lien → sans lien) à placer en tête de la liste T du script arabe de la page source."""
+    return [(f"<a href={cible}>{m.group(1)}</a>", m.group(1))
+            for s, cible, _, _ in LIENS if s == source
+            for m in [re.search(r"<a href=" + re.escape(cible) + r">([^<]+)</a>",
+                                open(source + ".html", encoding="utf-8").read())] if m]
+
+
+if __name__ == "__main__":
+    for source, cible, fr, ar in LIENS:
+        print(f"{source:50s} → {cible:40s} FR {inserer(source + '.html', cible, fr, False)}"
+              + f"   AR {inserer('ar/' + source + '.html', cible, ar, True)}")

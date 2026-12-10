@@ -11,7 +11,7 @@ from communs_pages import ATTRIBUTS, ETIQUETTES, GABARIT  # noqa: E402
 from moteur import mois, page  # noqa: E402
 
 SLUG = "traitements-cancer-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 TITRE = "علاج السرطان بالدار البيضاء | د. غيثة بنتهيلة"
 DESCRIPTION = ("علاج السرطان بالدار البيضاء: الجراحة، والعلاج بالأشعة، والعلاج الكيميائي، والعلاج المناعي، والعلاجات "
                "الموجّهة. كيف يتم اختيارها؟ د. غيثة بنتهيلة.")
@@ -26,7 +26,7 @@ T = ATTRIBUTS + [
      "<p class=\"pg-lead\">يعتمد علاج السرطان على ثلاث عائلات كبرى: <strong>الجراحة</strong> و<strong>العلاج بالأشعة</strong>"
      "، اللذان يؤثران في منطقة محددة، و<strong>العلاجات الدوائية</strong> التي تؤثر في الجسم كله. وغالبًا ما يُجمع "
      "بينها. اختر أسفله العائلة التي تهمّك.</p>"),
-    ("<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br/>Mis à jour en novembre 2026</span>",
+    ("<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br/>Mis à jour en décembre 2026</span>",
      f"<span>بقلم <strong>الدكتورة غيثة بنتهيلة</strong> (طبيبة الأورام والعلاج بالأشعة)<br/>آخر تحديث: {mois(DATE)}</span>"),
     ('alt="Traitements du cancer à Casablanca — chimiothérapie, radiothérapie, immunothérapie — Dr Rita Bentahila"',
      'alt="علاج السرطان بالدار البيضاء: العلاج الكيميائي، والعلاج بالأشعة، والعلاج المناعي، د. غيثة بنتهيلة"'),
@@ -50,6 +50,12 @@ T = ATTRIBUTS + [
      "href=\"radiotherapie-prix-maroc-casablanca\">تكلفة العلاج بالأشعة</a> و<a "
      "href=\"prix-chimiotherapie-casablanca-maroc\">تكلفة العلاج الكيميائي</a>.</p>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit SEO technique, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("traitements-cancer-casablanca.html")
 
 D = {
     # sommaire

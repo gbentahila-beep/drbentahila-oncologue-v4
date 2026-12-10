@@ -11,7 +11,7 @@ from communs_pages import ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, redige  #
 from moteur import mois, page  # noqa: E402
 
 SLUG = "cancer-poumon-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "سرطان الرئة"
 CANCERS = "السرطانات"
 TITRE = f"{NOM} بالدار البيضاء: الأنواع والعلاجات"
@@ -21,7 +21,7 @@ NSCLC = "Cancer du poumon non à petites cellules"
 SCLC = "Cancer du poumon à petites cellules"
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="cancers-casablanca">Cancers</a> › Cancer du '
      "poumon</nav>",
      f'<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="cancers-casablanca">{CANCERS}</a> › {NOM}'
@@ -63,6 +63,12 @@ T = [
     ("<summary><span class=q>Le traitement <span class=nw>est-il</span> pris en charge ?</span></summary>",
      "<summary>هل يُتكفَّل بالعلاج؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit SEO technique, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("cancer-poumon-casablanca.html")
 
 D = {
     "Choisissez votre type de cancer du poumon": "اختر نوع سرطان الرئة الذي يخصّك",

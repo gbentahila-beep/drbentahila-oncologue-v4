@@ -11,14 +11,14 @@ from communs_pages import CANCERS, ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, 
 from moteur import mois, page  # noqa: E402
 
 SLUG = "cancers-digestifs-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-10"
 NOM = "السرطانات الهضمية"
 TITRE = f"{NOM} بالدار البيضاء: أدلة المرضى | د. بنتهيلة"
 DESCRIPTION = (f"{NOM} بالدار البيضاء: القولون، والمستقيم، والمعدة، والمريء، والكبد، والبنكرياس. أدلة المرضى والتكفّل لدى "
                "د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     fil_hub("Cancers digestifs", NOM),
     ('<h1 class="pg-h1">Cancers digestifs pris en charge à Casablanca</h1>',
      f'<h1 class="pg-h1">التكفّل ب{NOM} بالدار البيضاء</h1>'),
@@ -42,6 +42,12 @@ T = [
     ("<summary><span class=q><span class=nw>Vais-je</span> avoir une poche (stomie) ?</span></summary>",
      "<summary>هل سأحمل كيسًا (فغرة)؟</summary>"),
 ]
+
+# Sections ajoutées aux pages carrefour (audit SEO technique, décembre 2026)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refonte", "contenus"))
+from _enrichissement_hubs import paires_ar  # noqa: E402
+
+T += paires_ar("cancers-digestifs-casablanca.html")
 
 D = {
     "Le plus fréquent des cancers digestifs. Il se soigne d'autant mieux qu'il est découvert tôt.":

@@ -77,3 +77,10 @@ CONTENT = {
          "sanguins. Le traitement vous est ensuite expliqué et organisé avec vous."),
     ],
 }
+
+
+# Sections ajoutées avant « Le rôle du Dr Bentahila » (audit SEO technique, décembre 2026)
+from _enrichissement_hubs import sections_fr  # noqa: E402
+
+_i = next(i for i, s in enumerate(CONTENT["sections"]) if s["id"] == "role")
+CONTENT["sections"][_i:_i] = sections_fr(CONTENT["fichier"])
