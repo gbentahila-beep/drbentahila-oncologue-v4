@@ -22,6 +22,10 @@ LIENS = [
      "اقرأ المزيد", "تفاصيل العلاج الإشعاعي الموضعي للبروستاتا", 1),
     ("articles-cancer-casablanca", QC, "En savoir plus", "Tout savoir sur la consultation d'oncologie",
      "اقرأ المزيد", "كل ما يجب معرفته عن استشارة طب الأورام", 1),
+    ("articles-cancer-casablanca", "effets-secondaires-radiotherapie-casablanca", "Détails",
+     "Les effets secondaires de la radiothérapie", "التفاصيل", "الآثار الجانبية للعلاج بالأشعة", 1),
+    ("articles-cancer-casablanca", "radiotherapie-prix-maroc-casablanca", "Voir le détail",
+     "Le coût de la radiothérapie au Maroc", "اطّلع على التفاصيل", "تكلفة العلاج بالأشعة في المغرب", 1),
 ]
 
 
@@ -41,6 +45,13 @@ JSONLD = [
     ("articles-cancer-casablanca.html", 'second avis. En savoir plus."',
      'second avis. Tout savoir sur la consultation d\'oncologie."'),
     ("ar/articles-cancer-casablanca.html", 'ثانٍ. اقرأ المزيد."', 'ثانٍ. كل ما يجب معرفته عن استشارة طب الأورام."'),
+    ("articles-cancer-casablanca.html", 'peuvent survenir. Détails."',
+     'peuvent survenir. Les effets secondaires de la radiothérapie."'),
+    ("ar/articles-cancer-casablanca.html", 'تأثر الجلد). التفاصيل."', 'تأثر الجلد). الآثار الجانبية للعلاج بالأشعة."'),
+    ("articles-cancer-casablanca.html", 'reste à charge. Voir le détail."',
+     'reste à charge. Le coût de la radiothérapie au Maroc."'),
+    ("ar/articles-cancer-casablanca.html", 'على عاتقك. اطّلع على التفاصيل."',
+     'على عاتقك. تكلفة العلاج بالأشعة في المغرب."'),
 ]
 
 

@@ -26,30 +26,30 @@
 
 ## Pages principales
 
-- [Accueil](https://drbentahila-oncologue.ma/)
-- [Parcours du Dr Bentahila](https://drbentahila-oncologue.ma/a-propos-casablanca)
-- [Contact et lieux de consultation](https://drbentahila-oncologue.ma/contact)
-- [Deuxième avis en cancérologie](https://drbentahila-oncologue.ma/second-avis-cancer-maroc)
-- [Patients internationaux (MRE et patients d'autres pays)](https://drbentahila-oncologue.ma/patients-internationaux)
-- [Marocains du monde (MRE) : se faire soigner à Casablanca](https://drbentahila-oncologue.ma/marocains-du-monde-cancer-casablanca)
-- [Patients d'Afrique francophone](https://drbentahila-oncologue.ma/patients-africains-cancer-maroc)
-- [Consultation d'oncologie à Casablanca](https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca)
-- [Radiothérapie](https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca)
-- [Radiothérapie palliative (soulager la douleur, un saignement, une compression)](https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca)
-- [Dose de radiothérapie : le Gray, le nombre de séances, le boost](https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances)
-- [Après une radiothérapie : récupération et suivi](https://drbentahila-oncologue.ma/apres-radiotherapie-casablanca)
-- [Chimiothérapie adjuvante, néoadjuvante, palliative : les différences](https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative)
-- [Curiethérapie](https://drbentahila-oncologue.ma/curietherapie-casablanca)
-- [Curiethérapie gynécologique (col de l'utérus, endomètre)](https://drbentahila-oncologue.ma/curietherapie-gynecologique-casablanca)
-- [Curiethérapie de la prostate (haut débit)](https://drbentahila-oncologue.ma/curietherapie-prostate-casablanca)
-- [Cancers pris en charge](https://drbentahila-oncologue.ma/cancers-casablanca)
-- [Cancers gynécologiques](https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca)
-- [Cancer de la prostate](https://drbentahila-oncologue.ma/cancer-prostate-casablanca)
-- [Les cancers les plus fréquents au Maroc (chiffres 2024 du CIRC, GLOBOCAN)](https://drbentahila-oncologue.ma/cancers-plus-frequents-maroc)
-- [Coût de la radiothérapie au Maroc](https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca)
-- [Coût de la chimiothérapie au Maroc](https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc)
-- [Questions fréquentes](https://drbentahila-oncologue.ma/faq-casablanca)
-- [Guides patients](https://drbentahila-oncologue.ma/articles-cancer-casablanca)
+- [Accueil](https://drbentahila-oncologue.ma/) : Oncologue à Casablanca : le Dr Rita Bentahila, oncologue radiothérapeute, traite les cancers par radiothérapie, curiethérapie et traitements médicaux.
+- [Parcours du Dr Bentahila](https://drbentahila-oncologue.ma/a-propos-casablanca) : Dr Rita Bentahila, oncologue-radiothérapeute à Casablanca, formée à Paris (Sorbonne, Institut Curie, Gustave Roussy), Bordeaux et Lausanne.
+- [Contact et lieux de consultation](https://drbentahila-oncologue.ma/contact) : Prendre rendez-vous en oncologie à Casablanca. Dr Rita Bentahila vous accompagne avec un suivi personnalisé. WhatsApp, téléphone, formulaire — réponse rapide.
+- [Deuxième avis en cancérologie](https://drbentahila-oncologue.ma/second-avis-cancer-maroc) : Deuxième avis (second avis) sur un cancer à Casablanca : relecture du dossier par une oncologue radiothérapeute formée à Gustave Roussy et à Curie.
+- [Patients internationaux (MRE et patients d'autres pays)](https://drbentahila-oncologue.ma/patients-internationaux) : Vous vivez en France, en Belgique, au Canada ou en Afrique ? Consultation à Casablanca, durée du séjour, documents, prise en charge et suivi au retour.
+- [Marocains du monde (MRE) : se faire soigner à Casablanca](https://drbentahila-oncologue.ma/marocains-du-monde-cancer-casablanca) : Vous vivez en France, en Belgique, en Espagne ou au Canada ? Deuxième avis, traitement ou soins d'un parent à Casablanca : étapes, assurance, suivi.
+- [Patients d'Afrique francophone](https://drbentahila-oncologue.ma/patients-africains-cancer-maroc) : Patients d'Afrique : se faire soigner du cancer à Casablanca. Dossier à apporter, durée du séjour, visa, logement et suivi au retour. Dr Rita Bentahila.
+- [Consultation d'oncologie à Casablanca](https://drbentahila-oncologue.ma/quand-consulter-oncologue-casablanca) : Consultation d'oncologie à Casablanca : quand consulter un oncologue, déroulement de la première consultation, documents à apporter, rendez-vous. Dr Bentahila.
+- [Radiothérapie](https://drbentahila-oncologue.ma/radiotherapie-cancer-casablanca) : Radiothérapie à Casablanca : techniques (externe, stéréotaxique, curiethérapie), pour quels cancers, déroulement, prise en charge. Dr Rita Bentahila.
+- [Radiothérapie palliative (soulager la douleur, un saignement, une compression)](https://drbentahila-oncologue.ma/radiotherapie-palliative-casablanca) : Radiothérapie palliative à Casablanca : soulager une douleur osseuse, un saignement ou une compression, en quelques séances. Pour qui, résultats, effets.
+- [Dose de radiothérapie : le Gray, le nombre de séances, le boost](https://drbentahila-oncologue.ma/dose-radiotherapie-gray-seances) : Dose de radiothérapie expliquée : le Gray (Gy), pourquoi des séances chaque jour, combien de séances selon le cancer, hypofractionnement et boost.
+- [Après une radiothérapie : récupération et suivi](https://drbentahila-oncologue.ma/apres-radiotherapie-casablanca) : Après une radiothérapie : durée des effets, reprise des activités, suivi du sein et de la prostate, signes qui doivent faire appeler.
+- [Chimiothérapie adjuvante, néoadjuvante, palliative : les différences](https://drbentahila-oncologue.ma/chimiotherapie-adjuvante-neoadjuvante-palliative) : Chimiothérapie adjuvante, néoadjuvante, concomitante, palliative, d'entretien : à quel moment, dans quel but, et ce que cela change pour vous.
+- [Curiethérapie](https://drbentahila-oncologue.ma/curietherapie-casablanca) : Curiethérapie à haut débit à Casablanca : col de l'utérus, endomètre, prostate. Déroulement, effets, prise en charge. Dr Rita Bentahila.
+- [Curiethérapie gynécologique (col de l'utérus, endomètre)](https://drbentahila-oncologue.ma/curietherapie-gynecologique-casablanca) : Curiethérapie à haut débit du col de l'utérus et de l'endomètre à Casablanca : pour qui, déroulement des séances, effets, vie intime. Dr Bentahila.
+- [Curiethérapie de la prostate (haut débit)](https://drbentahila-oncologue.ma/curietherapie-prostate-casablanca) : Curiethérapie de la prostate à haut débit à Casablanca : pour qui, déroulement, effets urinaires et sexuels, suivi du PSA. Dr Rita Bentahila.
+- [Cancers pris en charge](https://drbentahila-oncologue.ma/cancers-casablanca) : Cancers pris en charge à Casablanca : sein, gynécologiques, ORL, digestifs, poumon, urologiques, cerveau, sarcomes, métastases. Dr Rita Bentahila.
+- [Cancers gynécologiques](https://drbentahila-oncologue.ma/cancers-gynecologiques-casablanca) : Cancers gynécologiques à Casablanca (col de l'utérus, endomètre, ovaire, vagin, vulve) : signes, traitements, radiothérapie, curiethérapie. Dr Bentahila.
+- [Cancer de la prostate](https://drbentahila-oncologue.ma/cancer-prostate-casablanca) : Cancer de la prostate à Casablanca : PSA, IRM, surveillance, chirurgie, radiothérapie, curiethérapie à haut débit. Prise en charge CNSS, AMO, CNOPS et mutuelles.
+- [Les cancers les plus fréquents au Maroc (chiffres 2024 du CIRC, GLOBOCAN)](https://drbentahila-oncologue.ma/cancers-plus-frequents-maroc) : Cancers les plus fréquents et les plus mortels au Maroc selon le CIRC (GLOBOCAN 2024) : sein, poumon, côlon-rectum, prostate. Chiffres et prévention.
+- [Coût de la radiothérapie au Maroc](https://drbentahila-oncologue.ma/radiotherapie-prix-maroc-casablanca) : Coût de la radiothérapie au Maroc : prise en charge CNSS, AMO, CNOPS, mutuelles (FAR, MGPAP, CMIM, MUPRAS…) et assurances privées, ALD, accord préalable.
+- [Coût de la chimiothérapie au Maroc](https://drbentahila-oncologue.ma/prix-chimiotherapie-casablanca-maroc) : Coût de la chimiothérapie au Maroc : prise en charge CNSS, AMO, CNOPS, mutuelles (FAR, MGPAP, CMIM, MUPRAS…), assurances privées, ALD, demande ANAM.
+- [Questions fréquentes](https://drbentahila-oncologue.ma/faq-casablanca) : Questions fréquentes en oncologie à Casablanca : consultation, radiothérapie, chimiothérapie, vie quotidienne, prise en charge et ALD, urgences.
+- [Guides patients](https://drbentahila-oncologue.ma/articles-cancer-casablanca) : Guides patients en cancérologie : symptômes, traitements, effets secondaires, prise en charge. Des explications claires du Dr Rita Bentahila, Casablanca.
 
 ## Cancers : guides par localisation
 
@@ -136,10 +136,10 @@
 
 ## Patients venant d'autres villes ou d'autres pays
 
-- [Cancer du sein](https://drbentahila-oncologue.ma/traitement-cancer-sein-maroc-patientes-afrique) : Cancer du sein : venir de l'étranger (Europe, Afrique) pour un traitement à Casablanca. Dossier à apporter, durée du séjour, suivi au retour.
-- [Cancer de la prostate](https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique) : Cancer de la prostate : venir de l'étranger (Europe, Afrique) pour une radiothérapie à Casablanca. Dossier à apporter, durée du séjour, suivi.
-- [Cancers gynécologiques](https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique) : Cancers gynécologiques : venir de l'étranger (Europe, Afrique) pour une radiothérapie ou une curiethérapie à Casablanca. Dossier, séjour, suivi.
-- [Cancers digestifs](https://drbentahila-oncologue.ma/cancers-digestifs-traitement-maroc-afrique) : Cancers digestifs : venir de l'étranger (Europe, Afrique) pour un traitement à Casablanca : rectum, œsophage, estomac, côlon, foie. Dossier, séjour, suivi.
+- [Cancer du sein — Patients internationaux](https://drbentahila-oncologue.ma/traitement-cancer-sein-maroc-patientes-afrique) : Cancer du sein : venir de l'étranger (Europe, Afrique) pour un traitement à Casablanca. Dossier à apporter, durée du séjour, suivi au retour.
+- [Cancer de la prostate — Patients internationaux](https://drbentahila-oncologue.ma/cancer-prostate-radiotherapie-maroc-afrique) : Cancer de la prostate : venir de l'étranger (Europe, Afrique) pour une radiothérapie à Casablanca. Dossier à apporter, durée du séjour, suivi.
+- [Cancers gynécologiques — Patients internationaux](https://drbentahila-oncologue.ma/cancers-gynecologiques-traitement-maroc-afrique) : Cancers gynécologiques : venir de l'étranger (Europe, Afrique) pour une radiothérapie ou une curiethérapie à Casablanca. Dossier, séjour, suivi.
+- [Cancers digestifs — Patients internationaux](https://drbentahila-oncologue.ma/cancers-digestifs-traitement-maroc-afrique) : Cancers digestifs : venir de l'étranger (Europe, Afrique) pour un traitement à Casablanca : rectum, œsophage, estomac, côlon, foie. Dossier, séjour, suivi.
 - [Guide pratique du voyage](https://drbentahila-oncologue.ma/traitement-cancer-maroc) : Guide pratique pour venir se faire soigner d'un cancer à Casablanca : documents, visa, vols, logement, durée du séjour, coût et retour. Dr Rita Bentahila.
 
 ## Autres pages
@@ -250,10 +250,10 @@ Chaque page française existe aussi en arabe, à la même adresse précédée de
 - [الدليل العملي للسفر](https://drbentahila-oncologue.ma/ar/traitement-cancer-maroc) : دليل عملي للقدوم إلى الدار البيضاء للعلاج من السرطان: الوثائق، والتأشيرة، والرحلات، والسكن، ومدة الإقامة، والتكلفة، والعودة. الدكتورة غيثة بنتهيلة.
 - [المرضى القادمون من إفريقيا الفرنكوفونية](https://drbentahila-oncologue.ma/ar/patients-africains-cancer-maroc) : المرضى القادمون من إفريقيا: العلاج من السرطان بالدار البيضاء. الملف الواجب إحضاره، ومدة الإقامة، والتأشيرة، والسكن، والمتابعة بعد العودة. الدكتورة غيثة بنتهيلة.
 - [المرضى الدوليون](https://drbentahila-oncologue.ma/ar/patients-internationaux) : تعيش في فرنسا أو بلجيكا أو كندا أو في إفريقيا؟ الاستشارة بالدار البيضاء، ومدة الإقامة، والوثائق، والتكفّل، والمتابعة بعد العودة.
-- [السرطانات النسائية](https://drbentahila-oncologue.ma/ar/cancers-gynecologiques-traitement-maroc-afrique) : السرطانات النسائية: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالأشعة أو العلاج الإشعاعي الموضعي بالدار البيضاء. الملف، والإقامة، والمتابعة.
-- [سرطان الثدي](https://drbentahila-oncologue.ma/ar/traitement-cancer-sein-maroc-patientes-afrique) : سرطان الثدي: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالدار البيضاء. الملف الواجب إحضاره، ومدة الإقامة، والمتابعة بعد العودة.
-- [سرطان البروستاتا](https://drbentahila-oncologue.ma/ar/cancer-prostate-radiotherapie-maroc-afrique) : سرطان البروستاتا: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالأشعة بالدار البيضاء. الملف الواجب إحضاره، ومدة الإقامة، والمتابعة.
-- [السرطانات الهضمية](https://drbentahila-oncologue.ma/ar/cancers-digestifs-traitement-maroc-afrique) : السرطانات الهضمية: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالدار البيضاء: المستقيم، والمريء، والمعدة، والقولون، والكبد. الملف، والإقامة، والمتابعة.
+- [السرطانات النسائية — المرضى الدوليون](https://drbentahila-oncologue.ma/ar/cancers-gynecologiques-traitement-maroc-afrique) : السرطانات النسائية: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالأشعة أو العلاج الإشعاعي الموضعي بالدار البيضاء. الملف، والإقامة، والمتابعة.
+- [سرطان الثدي — المرضى الدوليون](https://drbentahila-oncologue.ma/ar/traitement-cancer-sein-maroc-patientes-afrique) : سرطان الثدي: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالدار البيضاء. الملف الواجب إحضاره، ومدة الإقامة، والمتابعة بعد العودة.
+- [سرطان البروستاتا — المرضى الدوليون](https://drbentahila-oncologue.ma/ar/cancer-prostate-radiotherapie-maroc-afrique) : سرطان البروستاتا: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالأشعة بالدار البيضاء. الملف الواجب إحضاره، ومدة الإقامة، والمتابعة.
+- [السرطانات الهضمية — المرضى الدوليون](https://drbentahila-oncologue.ma/ar/cancers-digestifs-traitement-maroc-afrique) : السرطانات الهضمية: القدوم من الخارج (أوروبا، إفريقيا) للعلاج بالدار البيضاء: المستقيم، والمريء، والمعدة، والقولون، والكبد. الملف، والإقامة، والمتابعة.
 - [مغاربة العالم](https://drbentahila-oncologue.ma/ar/marocains-du-monde-cancer-casablanca) : تعيش في فرنسا أو بلجيكا أو إسبانيا أو كندا؟ رأي طبي ثانٍ، أو علاج، أو رعاية أحد الوالدين بالدار البيضاء: المراحل، والتأمين، والمتابعة.
 - [الإشعارات القانونية](https://drbentahila-oncologue.ma/ar/mentions-legales) : الإشعارات القانونية لموقع drbentahila-oncologue.ma: الناشر، والمستضيف، والمسؤولية، والقانون المغربي 09-08، واختصاص محاكم الدار البيضاء.
 - [سياسة الخصوصية](https://drbentahila-oncologue.ma/ar/politique-confidentialite) : سياسة الخصوصية طبقًا للقانون المغربي 09-08: المسؤول عن المعالجة، والمعطيات الصحية، والحقوق، ومدد الحفظ.

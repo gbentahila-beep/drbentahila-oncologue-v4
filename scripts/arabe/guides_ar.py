@@ -126,12 +126,12 @@ D = {
     "Tout savoir sur la consultation d'oncologie": "كل ما يجب معرفته عن استشارة طب الأورام",
     "Non, les séances sont totalement indolores. Des effets secondaires progressifs (fatigue, peau) peuvent survenir.":
         "لا، الجلسات غير مؤلمة تمامًا. وقد تظهر آثار جانبية تدريجية (التعب، تأثر الجلد).",
-    "Détails": "التفاصيل",
+    "Les effets secondaires de la radiothérapie": "الآثار الجانبية للعلاج بالأشعة",
     "Oui, selon votre couverture (CNSS, CNOPS, FAR, mutuelle ou assurance privée), après accord préalable de votre "
     "caisse ; la demande d'ALD réduit le reste à charge.":
         "نعم، حسب تغطيتك (CNSS أو CNOPS أو FAR أو التعاضدية أو التأمين الخاص)، بعد الموافقة المسبقة من صندوقك؛ "
         "ويقلّص طلب الاعتراف بالمرض المزمن طويل الأمد المبلغ الباقي على عاتقك.",
-    "Voir le détail": "اطّلع على التفاصيل",
+    "Le coût de la radiothérapie au Maroc": "تكلفة العلاج بالأشعة في المغرب",
 }
 
 

@@ -55,35 +55,61 @@ def ligne(slug, nom, desc):
     return f"- [{nom}]({SITE}/{slug})" + (f" : {desc}" if desc else "")
 
 
+def nom_unique(nom, rubrique, vus):
+    """Deux pages au même nom (page cancer et sa version « patients internationaux ») :
+    la seconde reçoit le nom de sa rubrique."""
+    if nom in vus:
+        nom = f"{nom} — {rubrique}"
+    vus.add(nom)
+    return nom
+
+
 def main():
     texte = open("llms.txt", encoding="utf-8").read()
     debut = texte[:texte.index(MARQUE)]
     reste = texte[texte.index(MARQUE):]
-    principales = re.match(rf"{MARQUE}\n\n((?:- .*\n)+)", reste).group(1)
-    deja = set(re.findall(rf"\]\({re.escape(SITE)}/([^)]*)\)", principales))
+    principales = re.findall(rf"^- \[([^\]]*)\]\({re.escape(SITE)}/([^)]*)\)", re.match(
+        rf"{MARQUE}\n\n((?:- .*\n)+)", reste).group(1), re.M)
+    deja = {slug for _, slug in principales}
+    vus = {nom for nom, _ in principales}
+    lignes_principales = [ligne(slug, nom, infos(slug)[1]) for nom, slug in principales]
 
     locs = re.findall(r"<loc>([^<]*)</loc>", open("sitemap.xml", encoding="utf-8").read())
     slugs = [u[len(SITE) + 1:] for u in locs]
     fr = [s for s in slugs if not s.startswith("ar/")]
     ar = [s for s in slugs if s.startswith("ar/")]
 
-    par_section = {titre: [] for titre, _ in SECTIONS}
-    for slug in fr:
-        if slug in deja:
-            continue
+    # pages carrefour d'abord, pour que ce soit leur version qui garde le nom court
+    fr_tries = sorted((s for s in fr if s not in deja), key=lambda s: infos(s)[2] == "Patients internationaux")
+    par_slug = {}
+    for slug in fr_tries:
         nom, desc, rubrique = infos(slug)
         rubrique = RUBRIQUE_FORCEE.get(slug, rubrique)
+        par_slug[slug] = (ligne(slug, nom_unique(nom, rubrique, vus), desc), rubrique)
+
+    par_section = {titre: [] for titre, _ in SECTIONS}
+    for slug in fr:
+        if slug not in par_slug:
+            continue
+        lig, rubrique = par_slug[slug]
         titre = next((t for t, rub in SECTIONS if rubrique in rub), "Autres pages")
         position = 0 if slug in RUBRIQUE_FORCEE else len(par_section[titre])
-        par_section[titre].insert(position, ligne(slug, nom, desc))
+        par_section[titre].insert(position, lig)
 
-    sortie = [debut, MARQUE, "\n\n", principales]
+    vus_ar = set()
+    ar_tries = sorted(ar, key=lambda s: infos(s[3:])[2] == "Patients internationaux")
+    lignes_ar = {}
+    for slug in ar_tries:
+        nom, desc, rubrique = infos(slug)
+        lignes_ar[slug] = ligne(slug, nom_unique(nom, rubrique, vus_ar), desc)
+
+    sortie = [debut, MARQUE, "\n\n", "\n".join(lignes_principales), "\n"]
     for titre, _ in SECTIONS:
         if par_section[titre]:
             sortie += ["\n## ", titre, "\n\n", "\n".join(par_section[titre]), "\n"]
     sortie += ["\n## Pages en arabe\n\n",
                "Chaque page française existe aussi en arabe, à la même adresse précédée de /ar/.\n\n"]
-    sortie += ["\n".join(ligne(s, *infos(s)[:2]) for s in ar), "\n"]
+    sortie += ["\n".join(lignes_ar[s] for s in ar), "\n"]
     open("llms.txt", "w", encoding="utf-8").write("".join(sortie))
     print(f"llms.txt : {len(fr)} pages FR, {len(ar)} pages AR")
 
