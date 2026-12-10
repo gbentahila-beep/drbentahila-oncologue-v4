@@ -123,6 +123,7 @@ D = {
     "Oui, c'est un droit. Le Dr Bentahila propose une consultation dédiée à la relecture de dossier.":
         "نعم، هذا حق من حقوقك. وتقترح الدكتورة بنتهيلة استشارة مخصّصة لمراجعة الملف.",
     "Demander un second avis": "اطلب رأيًا طبيًا ثانيًا",
+    "Tout savoir sur la consultation d'oncologie": "كل ما يجب معرفته عن استشارة طب الأورام",
     "Non, les séances sont totalement indolores. Des effets secondaires progressifs (fatigue, peau) peuvent survenir.":
         "لا، الجلسات غير مؤلمة تمامًا. وقد تظهر آثار جانبية تدريجية (التعب، تأثر الجلد).",
     "Détails": "التفاصيل",

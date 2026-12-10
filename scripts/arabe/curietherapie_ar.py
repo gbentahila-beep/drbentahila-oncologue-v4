@@ -52,13 +52,13 @@ T = [
     ('<td data-label="Cancer"><a href="cancer-prostate-casablanca">Prostate</a></td>',
      '<td data-label="السرطان"><a href="cancer-prostate-casablanca">البروستاتا</a></td>'),
     ("Essentielle en fin de traitement, après la radiothérapie et la chimiothérapie. <a "
-     f'href="{CG}">En savoir plus</a>',
-     f'أساسي في نهاية العلاج، بعد العلاج بالأشعة والعلاج الكيميائي. <a href="{CG}">اقرأ المزيد</a>'),
+     f'href="{CG}">La curiethérapie gynécologique en détail</a>',
+     f'أساسي في نهاية العلاج، بعد العلاج بالأشعة والعلاج الكيميائي. <a href="{CG}">تفاصيل العلاج الإشعاعي الموضعي النسائي</a>'),
     ("Après la chirurgie, pour réduire le risque de récidive au fond du vagin. <a "
-     f'href="{CG}">En savoir plus</a>',
-     f'بعد الجراحة، لتقليل خطر عودة المرض في عمق المهبل. <a href="{CG}">اقرأ المزيد</a>'),
-    (f'Seule ou associée à la radiothérapie externe. <a href="{CP}">En savoir plus</a>',
-     f'وحده أو مع العلاج بالأشعة الخارجية. <a href="{CP}">اقرأ المزيد</a>'),
+     f'href="{CG}">La curiethérapie gynécologique en détail</a>',
+     f'بعد الجراحة، لتقليل خطر عودة المرض في عمق المهبل. <a href="{CG}">تفاصيل العلاج الإشعاعي الموضعي النسائي</a>'),
+    (f'Seule ou associée à la radiothérapie externe. <a href="{CP}">La curiethérapie de la prostate en détail</a>',
+     f'وحده أو مع العلاج بالأشعة الخارجية. <a href="{CP}">تفاصيل العلاج الإشعاعي الموضعي للبروستاتا</a>'),
     (f'<p>Pour le détail, voir la <a href="{CG}">curiethérapie gynécologique (col de l\'utérus, endomètre)</a> et la <a '
      f'href="{CP}">curiethérapie de la prostate</a>.</p>',
      f'<p>للتفاصيل، اطّلع على <a href="{CG}">العلاج الإشعاعي الموضعي النسائي (عنق الرحم، وبطانة الرحم)</a> و<a '

@@ -17,7 +17,6 @@ NOM = "سرطان البروستاتا"
 TITRE = f"{NOM} بالدار البيضاء: العلاجات"
 DESCRIPTION = ("سرطان البروستاتا بالدار البيضاء: PSA، والرنين المغناطيسي، والمراقبة، والجراحة، والعلاج بالأشعة، والعلاج الإشعاعي الموضعي. التكفّل عبر CNSS وCNOPS والتعاضديات.")
 AQ = "À quoi il sert"
-EN_SAVOIR = "en savoir plus"
 
 T = [
     redige(mois(DATE)),
@@ -87,17 +86,17 @@ T = [
      'طويلة. ويمكن للعلاج بالأشعة علاج عدد قليل من <a href="metastases-osseuses-casablanca">النقائل</a> أو تخفيف ألم '
      "العظام.</p>"),
     ("<li><strong>Radiothérapie externe</strong> : le plus souvent une séance par jour, du lundi au vendredi, pendant environ "
-     "4 à 8 semaines selon le schéma retenu (<a href=\"radiotherapie-externe-casablanca\">en savoir plus</a>).</li>",
+     "4 à 8 semaines selon le schéma retenu (<a href=\"radiotherapie-externe-casablanca\">la radiothérapie externe en détail</a>).</li>",
      "<li><strong>العلاج بالأشعة الخارجية</strong>: في الغالب جلسة واحدة في اليوم، من الاثنين إلى الجمعة، لمدة 4 إلى 8 "
-     'أسابيع تقريبًا حسب الخطة المعتمدة (<a href="radiotherapie-externe-casablanca">اقرأ المزيد</a>).</li>'),
+     'أسابيع تقريبًا حسب الخطة المعتمدة (<a href="radiotherapie-externe-casablanca">تفاصيل العلاج بالأشعة الخارجية</a>).</li>'),
     ("<li><strong>Radiothérapie stéréotaxique</strong> : 5 séances environ, pour certains cancers localisés (<a "
-     'href="radiotherapie-stereotaxique-sbrt-casablanca">en savoir plus</a>).</li>',
+     'href="radiotherapie-stereotaxique-sbrt-casablanca">la radiothérapie stéréotaxique en détail</a>).</li>',
      "<li><strong>العلاج بالأشعة التجسيمي</strong>: نحو 5 جلسات، لبعض السرطانات الموضعية (<a "
-     'href="radiotherapie-stereotaxique-sbrt-casablanca">اقرأ المزيد</a>).</li>'),
+     'href="radiotherapie-stereotaxique-sbrt-casablanca">تفاصيل العلاج بالأشعة التجسيمي</a>).</li>'),
     ("<li><strong>Curiethérapie à haut débit</strong> : une ou deux séances, seule ou en complément de la radiothérapie "
-     'externe (<a href="curietherapie-prostate-casablanca">en savoir plus</a>).</li>',
+     'externe (<a href="curietherapie-prostate-casablanca">la curiethérapie de la prostate en détail</a>).</li>',
      "<li><strong>العلاج الإشعاعي الموضعي عالي الجرعة</strong>: جلسة أو جلستان، وحده أو مكمّلًا للعلاج بالأشعة الخارجية "
-     '(<a href="curietherapie-prostate-casablanca">اقرأ المزيد</a>).</li>'),
+     '(<a href="curietherapie-prostate-casablanca">تفاصيل العلاج الإشعاعي الموضعي للبروستاتا</a>).</li>'),
     ("<p>Si le PSA remonte après la chirurgie, une radiothérapie dite « de rattrapage » permet souvent de contrôler la "
      "maladie ; elle est guidée par l'imagerie (IRM, TEP-scanner). Le Dr Bentahila a consacré sa thèse de médecine, à "
      "l'Institut Curie, à ce sujet. Voir aussi <a href=\"radiotherapie-apres-chirurgie-casablanca\">la radiothérapie après "
