@@ -206,20 +206,6 @@ T = [
     # traitements
     ("<span class=eyebrow>Traitements</span><h2>Quel traitement pour votre situation ?</h2>",
      "<span class=eyebrow>العلاجات</span><h2>أي علاج يناسب حالتك؟</h2>"),
-    ("<p class=trt-intro>Deux grandes familles de traitements, souvent associées. Le choix est fait <strong>avec vous</strong>, "
-     "selon votre cas.</p>",
-     "<p class=trt-intro>عائلتان كبيرتان من العلاجات، وغالبًا ما يُجمع بينهما. ويُتَّخذ الاختيار <strong>معك</strong> حسب "
-     "حالتك.</p>"),
-    ("<p class=trt-intro>Le Dr Bentahila réalise notamment la <a href=curietherapie-casablanca>curiethérapie</a> à haut débit "
-     "des cancers du <a href=cancer-col-uterus-casablanca>col de l'utérus</a>, de l'<a href=cancer-endometre-casablanca>"
-     "endomètre</a> et de la <a href=cancer-prostate-casablanca>prostate</a> : à l'Hôpital Cheikh Khalifa, et dans une "
-     "clinique partenaire pour les patients suivis à l'Hôpital Général. Voir aussi les <a href=cancers-gynecologiques-casablanca>"
-     "cancers gynécologiques</a>.</p>",
-     "<p class=trt-intro>تُجري الدكتورة بنتهيلة على الخصوص <a href=/curietherapie-casablanca>العلاج الإشعاعي الموضعي</a> "
-     "عالي الجرعة لسرطانات <a href=/cancer-col-uterus-casablanca>عنق الرحم</a> و<a href=/cancer-endometre-casablanca>"
-     "بطانة الرحم</a> و<a href=/cancer-prostate-casablanca>البروستاتا</a>: في مستشفى الشيخ خليفة، وفي مصحة شريكة "
-     "للمرضى الذين يُتابَعون في المستشفى العام. انظر أيضًا <a href=/cancers-gynecologiques-casablanca>السرطانات "
-     "النسائية</a>.</p>"),
     ("<b>Radiothérapie</b><p>Radiothérapie externe, stéréotaxique, guidée par l'image, curiethérapie : un traitement local "
      "précis et indolore.</p>",
      "<b>العلاج بالأشعة</b><p>العلاج بالأشعة الخارجية، والتجسيمي، والموجَّه بالصور، والعلاج الإشعاعي الموضعي: علاج "
@@ -228,8 +214,6 @@ T = [
      "tout le corps.</p>",
      "<b>العلاجات الدوائية</b><p>العلاج الكيميائي، العلاج المناعي، العلاجات الموجّهة، العلاج الهرموني: تعمل في الجسم "
      "كله.</p>"),
-    ("<b>Second avis oncologique</b><p>Confirmation ou ajustement de votre plan de traitement par un oncologue-radiothérapeute.</p>",
-     "<b>رأي طبي ثانٍ في الأورام</b><p>تأكيد خطة علاجك أو تعديلها من طرف طبيبة الأورام والعلاج بالأشعة.</p>"),
     ("<p class=pq-lien><a class=btn-lien href=traitements-cancer-casablanca>Voir tous les traitements en détail</a></p>",
      "<p class=pq-lien><a class=btn-lien href=/traitements-cancer-casablanca>جميع العلاجات بالتفصيل</a></p>"),
     ("alt=\"Le Dr Rita Bentahila réalise une curiethérapie au bloc opératoire, à Casablanca\"",

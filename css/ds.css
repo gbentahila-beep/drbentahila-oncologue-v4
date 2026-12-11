@@ -613,6 +613,7 @@ footer strong{color:#fff;font-weight:600}
 .trt-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:center}
 .trt-in h2{margin-top:.8rem}
 .trt-intro{color:var(--doux);font-size:1.08rem;margin:.9rem 0 1.4rem}
+.trt-in h2+.trt-liste{margin-top:1.4rem}
 .trt-liste{display:grid;gap:.7rem}
 .trt{display:flex;gap:1rem;align-items:center;justify-content:space-between;background:var(--fond);border:1px solid var(--trait);border-radius:16px;padding:1.1rem 1.25rem;text-decoration:none;color:var(--texte);transition:border-color .2s,background .2s}
 .trt:hover{border-color:var(--bleu);background:#fff}
