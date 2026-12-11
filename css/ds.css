@@ -915,3 +915,33 @@ ul.formations li::before{width:20px;height:20px;background-size:12px}
 .k-grid .k.k-photo .k-fl{display:none}
 .k.k-photo{padding-bottom:1.1rem}
 .k.k-photo:hover b{color:var(--bleu)}
+/* Avis Google : carrousel sur une seule ligne, à toutes les tailles d'écran.
+   Flèches et points ajoutés par js/drawer.js ; sur mobile, glissement au doigt (règles max-width:640px plus haut). */
+.avis-grid:focus-visible{outline:2px solid var(--bleu);outline-offset:4px;border-radius:14px}
+.avis-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.1rem}
+.avis-nav[hidden]{display:none}
+.avis-points{display:flex;align-items:center;gap:.45rem}
+.avis-points button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#c9d6e5;cursor:pointer;transition:width .25s ease,background-color .25s ease}
+.avis-points button[aria-current=true]{width:26px;background:var(--bleu)}
+.avis-fl{display:flex;gap:.55rem}
+.avis-fl button{width:46px;height:46px;border-radius:50%;border:1px solid var(--trait);background:#fff;color:var(--nuit);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 2px rgba(11,47,87,.06);transition:border-color .2s,color .2s,opacity .2s}
+.avis-fl button:hover:not(:disabled){border-color:var(--bleu);color:var(--bleu)}
+.avis-fl button:disabled{opacity:.35;cursor:default}
+.avis-fl svg{width:20px;height:20px}
+.avis-fl .avis-prec svg{transform:scaleX(-1)}
+[dir=rtl] .avis-fl .avis-prec svg{transform:none}
+[dir=rtl] .avis-fl .avis-suiv svg{transform:scaleX(-1)}
+@media (min-width:641px){
+  .avis-grid{display:flex;columns:auto;align-items:stretch;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:.3rem 0 .4rem}
+  .avis-grid::-webkit-scrollbar{display:none}
+  .avis-grid>.avis{flex:0 0 calc((100% - 2rem) / 3);width:auto;margin:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:.7rem}
+  .ap-avis>.avis{flex-basis:calc((100% - 1rem) / 2)}
+  .avis blockquote{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;line-clamp:7;overflow:hidden}
+  .avis.ouvert blockquote{display:block;-webkit-line-clamp:unset;line-clamp:none;overflow:visible}
+  .avis figcaption{margin-top:auto}
+  .avis-grid:has(.ouvert){align-items:flex-start}
+}
+/* Page À propos : la règle générale des légendes (.blk figure figcaption) ne s'applique pas à la signature des avis */
+.blk .avis figcaption{margin-top:auto;font:700 .88rem/1.2 var(--f-titre);color:var(--nuit)}
+@media (min-width:641px) and (max-width:960px){.avis-grid>.avis{flex-basis:calc((100% - 1rem) / 2)}}
+@media (max-width:640px){.avis-fl{display:none}.avis-nav{justify-content:center}}
