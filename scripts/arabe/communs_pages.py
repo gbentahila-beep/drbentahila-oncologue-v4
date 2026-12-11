@@ -673,7 +673,7 @@ ETRANGER_D = {
     "Consultations et traitements à l'Hôpital Universitaire International Cheikh Khalifa (Casablanca, Hay Hassani) et à "
     "l'Hôpital Général de Casablanca (Sidi Bernoussi). Les échanges se font en français.":
         "الاستشارات والعلاجات في المستشفى الجامعي الدولي الشيخ خليفة (الدار البيضاء، الحي الحسني) وفي المستشفى العام بالدار "
-        "البيضاء (سيدي البرنوصي). ويجري التواصل بالفرنسية.",
+        "البيضاء (سيدي البرنوصي). وتجري الاستشارات بالفرنسية، كما يُتحدَّث بالعربية والإنجليزية.",
     "Quels documents apporter ?": "ما الوثائق التي يجب إحضارها؟",
     "Oui, le plus souvent, avec un compte rendu pour votre médecin.": "نعم، في أغلب الأحيان، مع تقرير لطبيبك.",
     "Avis et examens complémentaires": "الرأي والفحوصات التكميلية",

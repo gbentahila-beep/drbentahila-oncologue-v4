@@ -31,6 +31,15 @@ FR = {
     "depistage-cancer-sein-casablanca.html": [
         ('Santé). <a href="https://doi.org/10.1002/ijc.31749" rel="noopener" target="_blank">doi:10.1002/ijc.31749</a>'
          ' <span class="src-ref"', 'Santé). <span class="src-ref"', 1)],
+    # Source OligoCare : renvoyait au même article que la source 1 ; remplacée par Kroeze 2023 (p50, RENOMMER)
+    "oligometastases-casablanca.html": [
+        ("harmonise les définitions et les critères de sélection des patients.",
+         "précise comment associer la stéréotaxie aux traitements médicaux en cours, et quand les suspendre.", 1),
+        ('{"@type":"CreativeWork","name":"EORTC / OligoCare — Cadre de référence européen pour l\'évaluation des '
+         'stratégies oligométastatiques","url":"https://doi.org/10.1016/S1470-2045(19)30718-1","datePublished":"2020"}',
+         '{"@type":"CreativeWork","name":"EORTC / ESTRO (consortium OligoCare) — Recommandations de consensus sur la '
+         'radiothérapie stéréotaxique des métastases associée à une thérapie ciblée ou une immunothérapie (2023)",'
+         '"url":"https://doi.org/10.1016/S1470-2045(22)00752-5","datePublished":"2023"}', 1)],
 }
 AR_ANCIENNES = {
     "radiotherapie-prix-maroc-casablanca": ("ar_radiotherapie_prix", [

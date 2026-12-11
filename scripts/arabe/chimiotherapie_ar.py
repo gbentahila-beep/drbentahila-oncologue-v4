@@ -54,7 +54,7 @@ T = [
      '<p>ويمكن الجمع بينه وبين علاجات دوائية أخرى: <a href="immunotherapie-casablanca">العلاج المناعي</a>، أو <a '
      'href="therapies-ciblees-casablanca">العلاج الموجّه</a>، أو <a href="hormonotherapie-casablanca">العلاج الهرموني</a>. '
      "ويتوقف الاختيار على نوع السرطان ومرحلته وحالتك الصحية، ويُشرح لك خلال الاستشارة. اطّلع أيضًا على <a "
-     'href="chimiotherapie-adjuvante-neoadjuvante-palliative">العلاج الكيميائي المساعد والتمهيدي والتلطيفي: ما '
+     'href="chimiotherapie-adjuvante-neoadjuvante-palliative">العلاج الكيميائي المساعد والمُمهِّد والتلطيفي: ما '
      "الفرق؟</a></p>"),
     ("<li><strong>Avant de commencer</strong> : prise de sang, parfois examen du cœur, contrôle dentaire. Si vous êtes jeune, "
      "une <strong>préservation de la fertilité</strong> peut être proposée : il faut en parler dès le début, avant le "

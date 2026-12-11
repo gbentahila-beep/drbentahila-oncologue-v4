@@ -61,8 +61,8 @@ T = [
      'href="metastases-cerebrales-casablanca">métastases cérébrales</a> et les <a '
      'href="metastases-vertebrales-casablanca">métastases de la colonne</a>, en protégeant le cerveau et la moelle '
      "épinière. Elle peut être répétée si une nouvelle métastase apparaît.</p>",
-     "<p>عندما ينتشر السرطان إلى عدد قليل من المواضع (نتحدث عن <a href=\"oligometastases-casablanca\">النقائل المحدودة "
-     "العدد</a>)، يمكن أن تسمح معالجة كل نقيلة بالعلاج التجسيمي بالسيطرة على المرض لمدة طويلة، إلى جانب العلاجات "
+     "<p>عندما ينتشر السرطان إلى عدد قليل من المواضع (نتحدث عن <a href=\"oligometastases-casablanca\">النقائل القليلة</a>)، "
+     "يمكن أن تسمح معالجة كل نقيلة بالعلاج التجسيمي بالسيطرة على المرض لمدة طويلة، إلى جانب العلاجات "
      "الدوائية. ويُستعمل أيضًا لعلاج <a href=\"metastases-cerebrales-casablanca\">النقائل الدماغية</a> و<a "
      "href=\"metastases-vertebrales-casablanca\">نقائل العمود الفقري</a>، مع حماية الدماغ والنخاع الشوكي. ويمكن تكراره "
      "إذا ظهرت نقيلة جديدة.</p>"),

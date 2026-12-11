@@ -161,7 +161,7 @@ D = {
         "إذا أظهر الفحص الجيني خللًا وراثيًا، يمكن اقتراح استشارة في علم الوراثة على أقاربك لتنظيم مراقبة ملائمة.",
     "Après la convalescence de la chirurgie, c'est souvent possible en adaptant le rythme, surtout entre les séances de "
     "chimiothérapie.":
-        "بعد فترة النقاهة من الجراحة، يكون ذلك ممكنًا غالبًا مع تكييف الوتيرة، خاصة بين جلسات العلاج الكيميائي.",
+        "بعد فترة النقاهة من الجراحة، يكون ذلك ممكنًا غالبًا مع تكييف الوتيرة، خاصة بين دورات العلاج الكيميائي.",
     "Quels sont les premiers signes du cancer de l'ovaire ?": "ما العلامات الأولى لسرطان المبيض؟",
     "Un ventre gonflé qui persiste, une sensation d'être vite rassasiée, des douleurs du bas-ventre ou des envies "
     "fréquentes d'uriner. Ces signes sont souvent banals, mais s'ils durent plusieurs semaines, il faut consulter.":
@@ -179,7 +179,7 @@ D = {
     "Combien de temps dure le traitement ?": "كم يدوم العلاج؟",
     "En général plusieurs mois : la chirurgie, environ 6 séances de chimiothérapie espacées de 3 semaines, puis "
     "éventuellement un traitement d'entretien.":
-        "عادة عدة أشهر: الجراحة، ونحو 6 جلسات من العلاج الكيميائي بفاصل 3 أسابيع بين كل جلسة وأخرى، ثم علاج صيانة عند الاقتضاء.",
+        "عادة عدة أشهر: الجراحة، ونحو 6 دورات من العلاج الكيميائي بفاصل 3 أسابيع بين كل دورة وأخرى، ثم علاج صيانة عند الاقتضاء.",
 }
 
 

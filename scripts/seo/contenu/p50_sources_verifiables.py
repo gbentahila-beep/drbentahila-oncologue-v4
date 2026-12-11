@@ -96,8 +96,9 @@ def traiter_jsonld(s, refs, noms):
             # signale un ordre différent de la liste visible ; on n'y touche pas.
             # Une citation porte le lien d'une AUTRE source de la liste : ordre JSON-LD ≠ ordre visible
             liens = [lien(r) if r else None for r in refs]
+            # (une source renommée change de référence par construction : elle n'est pas comptée)
             decale = [i for i, (c, l) in enumerate(zip(cit, liens))
-                      if c.get("url") not in (None, l) and c.get("url") in liens]
+                      if noms[i] is None and c.get("url") not in (None, l) and c.get("url") in liens]
             if decale:
                 ALERTES.append(f"citations JSON-LD dans un autre ordre que la liste visible (rangs {decale}) : non modifiées")
                 continue

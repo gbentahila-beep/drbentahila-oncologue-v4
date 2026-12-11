@@ -85,7 +85,7 @@ D = {
     "Quand et pourquoi compléter par la radiothérapie.": "متى ولماذا يُستكمل العلاج بالأشعة.",
     "Radiothérapie ou chimiothérapie ?": "العلاج بالأشعة أم العلاج الكيميائي؟",
     "Comprendre la différence entre ces deux traitements.": "فهم الفرق بين هذين العلاجين.",
-    "Chimiothérapie adjuvante, néoadjuvante, palliative": "العلاج الكيميائي المساعد، والتمهيدي، والتلطيفي",
+    "Chimiothérapie adjuvante, néoadjuvante, palliative": "العلاج الكيميائي المساعد، والمُمهِّد، والتلطيفي",
     "Le moment et le but de votre chimiothérapie, expliqués simplement.": "توقيت علاجك الكيميائي والهدف منه، بشرح بسيط.",
     "Dose de radiothérapie et nombre de séances": "جرعة العلاج بالأشعة وعدد الجلسات",
     "Le Gray, pourquoi des séances chaque jour, le boost.": "وحدة الغراي، ولماذا تكون الجلسات يومية، والجرعة الإضافية.",

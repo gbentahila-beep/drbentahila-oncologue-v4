@@ -104,11 +104,13 @@ T = [
      "<li><strong>الجمعية الأمريكية للعلاج بالأشعة (ASTRO): العلاج بالأشعة التجسيمي للجسم في السرطان قليل النقائل "
      f"(إرشادات الممارسة السريرية).</strong> {CH} تؤطّر استعمال العلاج بالأشعة التجسيمي أداةً محورية في استراتيجية "
      "الإتلاف الموضعي.</li>"),
-    ("<li><strong>EORTC / OligoCare — Cadre de référence européen pour l'évaluation des stratégies oligométastatiques."
-     "</strong> Ce qui change pour vous : harmonise les définitions et les critères de sélection des patients.</li>",
-     "<li><strong>المنظمة الأوروبية لأبحاث وعلاج السرطان (EORTC) ومشروع <span class=nw><bdi>OligoCare</bdi></span>: "
-     f"الإطار المرجعي الأوروبي لتقييم استراتيجيات علاج النقائل القليلة.</strong> {CH} يوحّد التعاريف ومعايير اختيار "
-     "المرضى.</li>"),
+    ("<li><strong>EORTC / ESTRO (consortium OligoCare) — Recommandations de consensus sur la radiothérapie stéréotaxique "
+     "des métastases associée à une thérapie ciblée ou une immunothérapie (2023).</strong> Ce qui change pour vous : "
+     "précise comment associer la stéréotaxie aux traitements médicaux en cours, et quand les suspendre.</li>",
+     "<li><strong>المنظمة الأوروبية لأبحاث وعلاج السرطان والجمعية الأوروبية للعلاج بالأشعة والأورام (EORTC / ESTRO، "
+     "اتحاد <span class=nw><bdi>OligoCare</bdi></span>): توصيات إجماع حول العلاج بالأشعة التجسيمي للنقائل المقرون "
+     f"بعلاج موجّه أو علاج مناعي (2023).</strong> {CH} تحدّد كيفية الجمع بين العلاج بالأشعة التجسيمي والعلاجات "
+     "الدوائية الجارية، ومتى يمكن إيقافها مؤقتًا.</li>"),
 ]
 
 D = {

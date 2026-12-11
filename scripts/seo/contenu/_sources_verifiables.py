@@ -414,6 +414,18 @@ RENOMMER = {
         "SFRO — RecoRad, recommandations françaises de radiothérapie (4e édition, 2025).",
         "الجمعية الفرنسية لعلاج الأورام بالأشعة (SFRO): RecoRad، التوصيات الفرنسية للعلاج بالأشعة (الطبعة الرابعة، 2025).",
         A("Latorzeff I et al. Cancer Radiother 2025;29:104762", "2025", "10.1016/j.canrad.2025.104762")),
+    "Sung H, Filho AM, Laversanne M et al. (2026). Global cancer statistics 2024 : GLOBOCAN estimates of incidence and mortality worldwide for 34 cancers in 186 countries. CA Cancer J Clin. doi:10.3322/caac.70090.": (
+        "Sung H, Filho AM, Laversanne M et al. (2026). Global cancer statistics 2024 : GLOBOCAN estimates of incidence and mortality worldwide for 34 cancers in 186 countries.",
+        "<span class=nw><bdi>Sung H, Filho AM, Laversanne M et al.</bdi></span> (2026). إحصاءات السرطان العالمية 2024: تقديرات GLOBOCAN للإصابة والوفيات عبر العالم لـ34 سرطانًا في 186 بلدًا.",
+        GLOBO24),
+    "Filho AM, Laversanne M, Ferlay J et al. (2025). The GLOBOCAN 2022 cancer estimates : data sources, methods, and a snapshot of the cancer burden worldwide. Int J Cancer 156(7):1336-46. doi:10.1002/ijc.35278.": (
+        "Filho AM, Laversanne M, Ferlay J et al. (2025). The GLOBOCAN 2022 cancer estimates : data sources, methods, and a snapshot of the cancer burden worldwide.",
+        "<span class=nw><bdi>Filho AM, Laversanne M, Ferlay J et al.</bdi></span> (2025). تقديرات GLOBOCAN 2022 للسرطان: مصادر البيانات، والمناهج، ولمحة عن عبء السرطان عبر العالم.",
+        GLOBO22),
+    "EORTC / OligoCare — Cadre de référence européen pour l'évaluation des stratégies oligométastatiques.": (
+        "EORTC / ESTRO (consortium OligoCare) — Recommandations de consensus sur la radiothérapie stéréotaxique des métastases associée à une thérapie ciblée ou une immunothérapie (2023).",
+        "المنظمة الأوروبية لأبحاث وعلاج السرطان والجمعية الأوروبية للعلاج بالأشعة والأورام (EORTC / ESTRO، اتحاد <span class=nw><bdi>OligoCare</bdi></span>): توصيات إجماع حول العلاج بالأشعة التجسيمي للنقائل المقرون بعلاج موجّه أو علاج مناعي (2023).",
+        A("Kroeze SGC et al. Lancet Oncol 2023;24:e121-e132", "2023", "10.1016/S1470-2045(22)00752-5")),
 }
 
 # Pages laissées telles quelles : titres revus le 9 décembre et page internationale (point 5 de l'audit)

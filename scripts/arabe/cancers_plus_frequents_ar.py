@@ -167,18 +167,16 @@ T = [
      f"المغرب. الوكالة الدولية لأبحاث السرطان، ليون.</strong> {CHANGE} جميع أرقام هذه الصفحة مأخوذة منه، دون تقريب "
      "ولا إعادة حساب.</li>"),
     ("<li><strong>Sung H, Filho AM, Laversanne M et al. (2026). Global cancer statistics 2024 : GLOBOCAN estimates of "
-     "incidence and mortality worldwide for 34 cancers in 186 countries. CA Cancer J Clin. doi:10.3322/caac.70090."
+     "incidence and mortality worldwide for 34 cancers in 186 countries."
      "</strong> Ce qui change pour vous : situe le Maroc parmi les autres pays.</li>",
      "<li><strong><span class=nw><bdi>Sung H, Filho AM, Laversanne M et al.</bdi></span> (2026). إحصاءات السرطان العالمية "
-     "2024: تقديرات GLOBOCAN للإصابة والوفيات عبر العالم لـ34 سرطانًا في 186 بلدًا. "
-     "<span class=nw><bdi>CA Cancer J Clin. doi:10.3322/caac.70090</bdi></span>.</strong> "
+     "2024: تقديرات GLOBOCAN للإصابة والوفيات عبر العالم لـ34 سرطانًا في 186 بلدًا.</strong> "
      f"{CHANGE} تحدّد موقع المغرب بين البلدان الأخرى.</li>"),
     ("<li><strong>Filho AM, Laversanne M, Ferlay J et al. (2025). The GLOBOCAN 2022 cancer estimates : data sources, "
-     "methods, and a snapshot of the cancer burden worldwide. Int J Cancer 156(7):1336-46. doi:10.1002/ijc.35278."
+     "methods, and a snapshot of the cancer burden worldwide."
      "</strong> Ce qui change pour vous : explique comment les estimations sont construites, et leurs limites.</li>",
      "<li><strong><span class=nw><bdi>Filho AM, Laversanne M, Ferlay J et al.</bdi></span> (2025). تقديرات GLOBOCAN "
-     "2022 للسرطان: مصادر البيانات، والمناهج، ولمحة عن عبء السرطان عبر العالم. "
-     "<span class=nw><bdi>Int J Cancer 156(7):1336-46. doi:10.1002/ijc.35278</bdi></span>.</strong> "
+     "2022 للسرطان: مصادر البيانات، والمناهج، ولمحة عن عبء السرطان عبر العالم.</strong> "
      f"{CHANGE} تشرح كيف تُبنى التقديرات، وحدودها.</li>"),
 ]
 
