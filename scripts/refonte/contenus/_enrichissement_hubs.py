@@ -80,9 +80,7 @@ ENRICHI = {
                  "immunothérapie ;</li>"
                  "<li><strong>des examens du cœur et de la respiration</strong>, pour savoir si une chirurgie est "
                  "possible.</li></ul>"
-                 "<p>Le dossier est ensuite discuté en <strong>réunion de concertation pluridisciplinaire</strong>, "
-                 "avec pneumologue, chirurgien, oncologue et radiothérapeute, pour proposer le traitement le plus "
-                 "adapté à votre situation.</p>",
+                 "<p>Le traitement le plus adapté à votre situation est ensuite décidé avec votre oncologue, en lien avec votre pneumologue et votre chirurgien.</p>",
          "html_ar": "<p>يمرّ التشخيص بعدة مراحل، تستغرق عادةً بضعة أسابيع:</p>"
                     "<ul><li><strong>سكانير الصدر</strong>، الذي يُظهر الورم والعقد اللمفاوية؛</li>"
                     "<li><strong>الخزعة</strong>، وهي ضرورية لتأكيد السرطان ونوعه: بتنظير القصبات، أو بوخزة موجَّهة "
@@ -92,8 +90,7 @@ ENRICHI = {
                     "<li><strong>تحاليل الورم</strong> بالنسبة للسرطانات غير صغيرة الخلايا (خلل مثل EGFR أو ALK، "
                     "ومؤشر PD-L1): توجّه نحو علاج موجّه أو علاج مناعي؛</li>"
                     "<li><strong>فحوصات القلب والتنفس</strong>، لمعرفة ما إذا كانت الجراحة ممكنة.</li></ul>"
-                    "<p>ثم يُناقَش الملف في <strong>اجتماع تشاوري متعدد التخصصات</strong>، يضم طبيب الأمراض الصدرية "
-                    "والجرّاح وطبيب الأورام والطبيب المختص في العلاج بالأشعة، لاقتراح العلاج الأنسب لحالتك.</p>"},
+                    "<p>ثم يُقرَّر العلاج الأنسب لحالتك مع طبيب الأورام الذي يتابعك، بتنسيق مع طبيب الأمراض الصدرية والجرّاح.</p>"},
         {"id": "radiotherapie", "titre": "La place de la radiothérapie", "titre_ar": "مكانة العلاج بالأشعة",
          "html": "<ul><li><strong>Petite tumeur qui ne peut pas être opérée</strong> : la radiothérapie stéréotaxique "
                  "la traite en quelques séances (en général 1 à 5), avec un très bon contrôle de la tumeur.</li>"
@@ -178,9 +175,7 @@ ENRICHI = {
          "titre_ar": "التشخيص والعلاجات",
          "html": "<p>Le diagnostic repose sur une <strong>endoscopie</strong> (gastroscopie ou coloscopie) avec des "
                  "biopsies, ou sur une biopsie guidée par l'imagerie pour le foie et le pancréas. Le bilan d'extension "
-                 "comprend un scanner et, selon l'organe, une IRM (rectum, foie) ou un TEP-scanner. Le dossier est "
-                 "discuté en réunion de concertation pluridisciplinaire.</p>"
-                 "<p>La <strong>chirurgie</strong> reste le traitement principal de la plupart des cancers digestifs "
+                 "comprend un scanner et, selon l'organe, une IRM (rectum, foie) ou un TEP-scanner. Le traitement est ensuite décidé avec votre oncologue, en lien avec votre gastro-entérologue et votre chirurgien.</p><p>La <strong>chirurgie</strong> reste le traitement principal de la plupart des cancers digestifs "
                  "découverts à temps. Elle est souvent associée à :</p>"
                  "<ul><li>une <strong>chimiothérapie</strong> avant ou après l'opération "
                  "(<a href=\"chimiotherapie-adjuvante-neoadjuvante-palliative\">chimiothérapie adjuvante ou "
@@ -194,9 +189,7 @@ ENRICHI = {
                  "faire traiter à Casablanca</a> explique l'organisation pratique.</p>",
          "html_ar": "<p>يعتمد التشخيص على <strong>التنظير</strong> (تنظير المعدة أو القولون) مع أخذ خزعات، أو على خزعة "
                     "موجَّهة بالتصوير بالنسبة للكبد والبنكرياس. ويشمل تقييم الانتشار سكانير، وحسب العضو، رنينًا "
-                    "مغناطيسيًا (المستقيم، والكبد) أو تصويرًا مقطعيًا بالإصدار البوزيتروني. ثم يُناقَش الملف في اجتماع "
-                    "تشاوري متعدد التخصصات.</p>"
-                    "<p>تبقى <strong>الجراحة</strong> العلاج الرئيسي لأغلب السرطانات الهضمية المكتشفة في الوقت "
+                    "مغناطيسيًا (المستقيم، والكبد) أو تصويرًا مقطعيًا بالإصدار البوزيتروني. ثم يُقرَّر العلاج مع طبيب الأورام الذي يتابعك، بتنسيق مع طبيب الجهاز الهضمي والجرّاح.</p><p>تبقى <strong>الجراحة</strong> العلاج الرئيسي لأغلب السرطانات الهضمية المكتشفة في الوقت "
                     "المناسب. وغالبًا ما تُقرَن بـ:</p>"
                     "<ul><li><strong>علاج كيميائي</strong> قبل العملية أو بعدها (<a "
                     "href=\"chimiotherapie-adjuvante-neoadjuvante-palliative\">العلاج الكيميائي المساعد أو "
@@ -387,9 +380,7 @@ ENRICHI = {
                  "questions.</li>"
                  "<li><strong>Le bilan</strong> : examens complémentaires si nécessaire, pour préciser le type et le "
                  "stade du cancer.</li>"
-                 "<li><strong>La réunion de concertation pluridisciplinaire</strong> : les spécialistes concernés "
-                 "discutent ensemble de votre dossier.</li>"
-                 "<li><strong>Le plan de traitement</strong> : il vous est expliqué, avec son calendrier, ses effets "
+                 "<li><strong>La décision du traitement</strong> : elle est prise avec votre oncologue, en lien avec votre chirurgien et les autres médecins qui vous suivent.</li><li><strong>Le plan de traitement</strong> : il vous est expliqué, avec son calendrier, ses effets "
                  "secondaires possibles et les démarches de prise en charge.</li>"
                  "<li><strong>Le traitement et le suivi</strong> : consultations régulières pendant et après les soins, "
                  "puis surveillance adaptée.</li></ol>"
@@ -400,9 +391,7 @@ ENRICHI = {
                  "href=\"travailler-pendant-radiotherapie-casablanca\">travail pendant les traitements</a>.</p>",
          "html_ar": "<ol><li><strong>الاستشارة</strong>: قراءة ملفك، والفحص، والإجابة عن أسئلتك.</li>"
                     "<li><strong>التقييم</strong>: فحوصات تكميلية عند الحاجة، لتحديد نوع السرطان ومرحلته.</li>"
-                    "<li><strong>الاجتماع التشاوري متعدد التخصصات</strong>: يناقش الأطباء المختصون المعنيون ملفك "
-                    "معًا.</li>"
-                    "<li><strong>خطة العلاج</strong>: تُشرح لك مع جدولها الزمني، وآثارها الجانبية المحتملة، وإجراءات "
+                    "<li><strong>قرار العلاج</strong>: يُتَّخذ مع طبيب الأورام الذي يتابعك، بتنسيق مع الجرّاح والأطباء الآخرين الذين يتابعونك.</li><li><strong>خطة العلاج</strong>: تُشرح لك مع جدولها الزمني، وآثارها الجانبية المحتملة، وإجراءات "
                     "التكفّل.</li>"
                     "<li><strong>العلاج والمتابعة</strong>: استشارات منتظمة أثناء العلاج وبعده، ثم مراقبة "
                     "ملائمة.</li></ol>"
@@ -423,8 +412,7 @@ ENRICHI = {
                  "ciblée</a> ou une <a href=\"immunotherapie-casablanca\">immunothérapie</a> ;</li>"
                  "<li>de votre <strong>état général</strong>, de vos autres maladies et de vos traitements en "
                  "cours.</li></ul>"
-                 "<p>Votre dossier est discuté en réunion de concertation pluridisciplinaire, où les spécialistes "
-                 "concernés décident ensemble du traitement le plus adapté. La décision vous est ensuite expliquée en "
+                 "<p>Le traitement le plus adapté est décidé avec votre oncologue, en lien avec votre chirurgien et les autres médecins qui vous suivent. La décision vous est ensuite expliquée en "
                  "consultation, avec ses objectifs et son calendrier.</p>",
          "html_ar": "<p>لا يوجد علاج دوائي واحد يصلح لكل السرطانات. ويتوقّف الاختيار على:</p>"
                     "<ul><li><strong>نوع السرطان</strong> والعضو الذي نشأ فيه؛</li>"
@@ -433,8 +421,7 @@ ENRICHI = {
                     "التي تتيح اقتراح <a href=\"therapies-ciblees-casablanca\">علاج موجّه</a> أو <a "
                     "href=\"immunotherapie-casablanca\">علاج مناعي</a>؛</li>"
                     "<li><strong>حالتك العامة</strong>، وأمراضك الأخرى، والأدوية التي تتناولها.</li></ul>"
-                    "<p>يُناقَش ملفك في الاجتماع التشاوري متعدد التخصصات، حيث يقرّر الأطباء المختصون المعنيون معًا "
-                    "العلاج الأنسب. ثم يُشرح لك القرار في الاستشارة، مع أهدافه وجدوله الزمني.</p>"},
+                    "<p>يُقرَّر العلاج الأنسب مع طبيب الأورام الذي يتابعك، بتنسيق مع الجرّاح والأطباء الآخرين الذين يتابعونك. ثم يُشرح لك القرار في الاستشارة، مع أهدافه وجدوله الزمني.</p>"},
         {"id": "associations", "titre": "Avant, après ou avec les autres traitements",
          "titre_ar": "قبل العلاجات الأخرى أو بعدها أو معها",
          "html": "<p>Les traitements médicaux sont rarement donnés seuls. Ils peuvent être proposés :</p>"
@@ -534,8 +521,7 @@ ENRICHI = {
                  "<li><strong>Des examens complémentaires</strong> selon la situation : examen de la vision, "
                  "audiogramme, bilan hormonal pour l'hypophyse, scanner du corps à la recherche d'un cancer d'origine "
                  "en cas de métastases.</li></ul>"
-                 "<p>Le dossier est ensuite discuté en réunion de concertation, avec le neurochirurgien, le "
-                 "radiothérapeute, l'oncologue et le radiologue.</p>",
+                 "<p>Le traitement est ensuite décidé avec votre oncologue, en lien avec votre neurochirurgien et les autres médecins qui vous suivent.</p>",
          "html_ar": "<ul><li><strong>الرنين المغناطيسي للدماغ</strong> هو الفحص الأساسي: يُظهر الورم وحجمه "
                     "وموقعه وتأثيره على الدماغ المجاور. وغالبًا ما يُجرى السكانير أولًا، في المستعجلات.</li>"
                     "<li><strong>تحليل الورم</strong>، بعد خزعة أو عملية، يؤكّد التشخيص: فالرنين المغناطيسي يجعلنا "
@@ -543,8 +529,7 @@ ENRICHI = {
                     "السحائي، والورم الشفاني) يمكن علاجها أو مراقبتها اعتمادًا على الرنين المغناطيسي وحده.</li>"
                     "<li><strong>فحوصات تكميلية</strong> حسب الحالة: فحص البصر، وتخطيط السمع، وتقييم هرموني بالنسبة "
                     "للغدة النخامية، وسكانير للجسم بحثًا عن السرطان الأصلي في حالة النقائل.</li></ul>"
-                    "<p>ثم يُناقَش الملف في الاجتماع التشاوري، مع جرّاح الأعصاب، وطبيب العلاج بالأشعة، وطبيب "
-                    "الأورام، وطبيب الأشعة.</p>"},
+                    "<p>ثم يُقرَّر العلاج مع طبيب الأورام الذي يتابعك، بتنسيق مع جرّاح الأعصاب والأطباء الآخرين الذين يتابعونك.</p>"},
         {"id": "traitements", "titre": "Les traitements", "titre_ar": "العلاجات",
          "html": "<ul><li><strong>La chirurgie</strong> retire tout ou partie de la tumeur lorsque c'est possible "
                  "sans risque pour les fonctions du cerveau.</li>"
