@@ -240,10 +240,10 @@ D = {
         "علاج إشعاعي كيميائي في الوقت نفسه، يليه غالبًا علاج مناعي",
     "Après la chirurgie, radiothérapie avec une chimiothérapie en comprimés, puis chimiothérapie seule (schéma dit de Stupp)":
         "بعد الجراحة، علاج بالأشعة مع علاج كيميائي على شكل أقراص، ثم علاج كيميائي وحده (المخطط المعروف باسم «ستاب»)",
-    "Ce sont des schémas habituels, pas une règle. Votre plan de traitement est décidé en réunion de concertation "
-    "pluridisciplinaire, avec les autres spécialistes, puis expliqué en consultation.":
-        "هذه مسارات معتادة وليست قاعدة ثابتة. يُقرَّر مخطط علاجك في اجتماع تشاوري متعدد التخصصات مع باقي الاختصاصيين، "
-        "ثم يُشرح لك خلال الاستشارة.",
+    "Ce sont des schémas habituels, pas une règle. Votre plan de traitement est décidé avec votre oncologue, en lien "
+    "avec votre chirurgien et les autres médecins qui vous suivent, puis expliqué en consultation.":
+        "هذه مسارات معتادة وليست قاعدة ثابتة. يُقرَّر مخطط علاجك مع طبيب الأورام الذي يتابعك، بتنسيق مع الجرّاح والأطباء "
+        "الآخرين الذين يتابعونك، ثم يُشرح لك خلال الاستشارة.",
 }
 
 
