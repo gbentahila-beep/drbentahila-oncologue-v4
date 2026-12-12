@@ -435,14 +435,20 @@ def redirections():
     r = open("_redirects", encoding="utf-8").read()
     # 1. bloc des pages arabes publiées (avant la redirection générale /ar/* → page FR)
     bloc = DEBUT_BLOC
+    a = r.index("# Pages arabes ")
+    # fin du bloc : première règle de l'accueil arabe (« /ar/ … 200 », ou l'ancienne « /ar … 301! »)
+    b = re.search(r"^/ar/? +/", r, flags=re.M).start()
+    # anciennes adresses /ar-<page>.html déjà redirigées ailleurs dans le fichier (hors de ce bloc)
+    deja = set(re.findall(r"^(/ar-\S+\.html)\s", r[:a] + r[b:], flags=re.M))
     for slug in PAGES_AR:
         if slug == "index":
             continue
         bloc += f"/ar/{slug:<46} /ar/{slug}.html{' ' * max(1, 42 - len(slug))}200\n"
         bloc += f"/ar/{slug + '.html':<46} /ar/{slug}{' ' * max(1, 47 - len(slug))}301!\n"
-    a = r.index("# Pages arabes ")
-    # fin du bloc : première règle de l'accueil arabe (« /ar/ … 200 », ou l'ancienne « /ar … 301! »)
-    b = re.search(r"^/ar/? +/", r, flags=re.M).start()
+        # Netlify ne gère pas « /ar-*.html » (joker suivi d'un suffixe) : sans cette ligne,
+        # /ar-<page>.html passait par /ar/<page>.html avant /ar/<page> (deux redirections).
+        if f"/ar-{slug}.html" not in deja:
+            bloc += f"/ar-{slug + '.html':<45} /ar/{slug}{' ' * max(1, 47 - len(slug))}301!\n"
     r = r[:a] + bloc + r[b:]
     # 2. accueil arabe
     if "index" in PAGES_AR:
