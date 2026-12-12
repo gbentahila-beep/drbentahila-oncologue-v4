@@ -230,8 +230,8 @@ D = {
         "حين يكون العلاجان ضروريين، يتوقف ترتيبهما على نوع السرطان. وهذه أكثر المسارات شيوعًا:",
     "Cancer": "السرطان",
     "Déroulement habituel": "المسار المعتاد",
-    "Chimiothérapie avant ou après la chirurgie, puis radiothérapie quelques semaines après la dernière cure":
-        "علاج كيميائي قبل الجراحة أو بعدها، ثم علاج بالأشعة بعد بضعة أسابيع من آخر دورة",
+    "Chirurgie et chimiothérapie (avant ou après l'opération), puis radiothérapie en dernier, quelques semaines plus tard":
+        "جراحة وعلاج كيميائي (قبل العملية أو بعدها)، ثم علاج بالأشعة في الأخير، بعد بضعة أسابيع",
     "Radio-chimiothérapie ou radiothérapie courte, souvent associée à une chimiothérapie, avant la chirurgie":
         "علاج إشعاعي كيميائي أو علاج بالأشعة قصير المدة، يُقرن غالبًا بعلاج كيميائي، قبل الجراحة",
     "Radio-chimiothérapie seule, ou chirurgie suivie de radiothérapie, avec ou sans chimiothérapie":
@@ -239,7 +239,7 @@ D = {
     "Radio-chimiothérapie en même temps, souvent suivie d'une immunothérapie":
         "علاج إشعاعي كيميائي في الوقت نفسه، يليه غالبًا علاج مناعي",
     "Après la chirurgie, radiothérapie avec une chimiothérapie en comprimés, puis chimiothérapie seule (schéma dit de Stupp)":
-        "بعد الجراحة، علاج بالأشعة مع علاج كيميائي على شكل أقراص، ثم علاج كيميائي وحده (المخطط المعروف باسم «ستاب»)",
+        "بعد الجراحة، علاج بالأشعة مع علاج كيميائي على شكل أقراص، ثم علاج كيميائي وحده (المخطط المعروف باسم «ستوب»)",
     "Ce sont des schémas habituels, pas une règle. Votre plan de traitement est décidé avec votre oncologue, en lien "
     "avec votre chirurgien et les autres médecins qui vous suivent, puis expliqué en consultation.":
         "هذه مسارات معتادة وليست قاعدة ثابتة. يُقرَّر مخطط علاجك مع طبيب الأورام الذي يتابعك، بتنسيق مع الجرّاح والأطباء "
