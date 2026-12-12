@@ -11,14 +11,39 @@ from communs_pages import ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, redige  #
 from moteur import mois, page  # noqa: E402
 
 SLUG = "radiotherapie-vs-chimiotherapie-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-12"
 NOM = "العلاج بالأشعة أم العلاج الكيميائي"
 TITRE = f"{NOM}: ما الفرق؟"
 DESCRIPTION = (f"{NOM}: الأول يعالج منطقة محددة، والثاني الجسم كله. لماذا أحدهما بدل الآخر، ومتى يُجمع بينهما، "
                "والآثار. د. غيثة بنتهيلة، الدار البيضاء.")
 
 T = [
-    redige(mois(DATE)),
+    ("<p>Dans certains cancers, la chimiothérapie est donnée pendant la radiothérapie. Elle rend les cellules cancéreuses "
+     "plus sensibles aux rayons, ce qui augmente l'efficacité du traitement. On parle de <strong>radio-chimiothérapie "
+     "concomitante</strong> : la chimiothérapie est alors donnée à dose adaptée, le plus souvent une fois par semaine ou "
+     "toutes les trois semaines, ou en comprimés les jours de séance.</p>",
+     "<p>في بعض السرطانات، يُعطى العلاج الكيميائي خلال العلاج بالأشعة. فهو يجعل الخلايا السرطانية أكثر حساسية للأشعة، "
+     "مما يزيد من فعالية العلاج. ويُسمّى ذلك <strong>العلاج الإشعاعي الكيميائي المتزامن</strong>: يُعطى العلاج الكيميائي "
+     "حينها بجرعة مكيَّفة، في الغالب مرة في الأسبوع أو كل ثلاثة أسابيع، أو على شكل أقراص في أيام الجلسات.</p>"),
+    ('<a href="#ordre">Dans quel ordre ? Exemples selon le cancer</a>',
+     '<a href="#ordre">بأي ترتيب؟ أمثلة حسب نوع السرطان</a>'),
+    ('<h2 id="ordre">Dans quel ordre ? Exemples selon le cancer</h2>',
+     '<h2 id="ordre">بأي ترتيب؟ أمثلة حسب نوع السرطان</h2>'),
+    ('data-label="Cancer"', 'data-label="السرطان"'),
+    ('data-label="Déroulement habituel"', 'data-label="المسار المعتاد"'),
+    ('<a href="cancer-sein-casablanca">Sein</a></td>', '<a href="cancer-sein-casablanca">سرطان الثدي</a></td>'),
+    ('<a href="cancer-rectum-casablanca">Rectum</a></td>', '<a href="cancer-rectum-casablanca">سرطان المستقيم</a></td>'),
+    ('<a href="cancer-col-uterus-casablanca">Col de l\'utérus</a></td>',
+     '<a href="cancer-col-uterus-casablanca">سرطان عنق الرحم</a></td>'),
+    ('<a href="cancers-orl-casablanca">Cancers ORL</a></td>',
+     '<a href="cancers-orl-casablanca">سرطانات الأنف والأذن والحنجرة</a></td>'),
+    ('<a href="cancer-poumon-casablanca">Poumon non opérable</a></td>',
+     '<a href="cancer-poumon-casablanca">سرطان الرئة غير القابل للجراحة</a></td>'),
+    ('<a href="glioblastome-casablanca">Glioblastome</a></td>',
+     '<a href="glioblastome-casablanca">الورم الأرومي الدبقي</a></td>'),
+    ("Radio-chimiothérapie en même temps, suivie d'une <a href=\"curietherapie-casablanca\">curiethérapie</a>",
+     'علاج إشعاعي كيميائي في الوقت نفسه، يليه <a href="curietherapie-casablanca">العلاج الإشعاعي الموضعي</a>'),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="articles-cancer-casablanca">Articles</a> › Radiothérapie '
      "ou chimiothérapie</nav>",
      '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="articles-cancer-casablanca">مقالات</a> › '
@@ -152,10 +177,6 @@ D = {
     "Un symptôme doit être soulagé vite.": "عرض يجب تخفيفه بسرعة.",
     "Une douleur liée à une métastase osseuse est souvent calmée en quelques séances.":
         "غالبًا ما يهدأ الألم المرتبط بنقيلة عظمية في بضع جلسات.",
-    "Dans certains cancers, la chimiothérapie est donnée pendant la radiothérapie. Elle rend les cellules cancéreuses plus "
-    "sensibles aux rayons, ce qui augmente l'efficacité du traitement.":
-        "في بعض السرطانات، يُعطى العلاج الكيميائي خلال العلاج بالأشعة. فهو يجعل الخلايا السرطانية أكثر حساسية للأشعة، "
-        "مما يزيد من فعالية العلاج.",
     "En contrepartie, les effets secondaires sont plus marqués : fatigue, irritation de la bouche, de la gorge ou de "
     "l'intestin selon la zone traitée. Un suivi rapproché (consultation et prise de sang régulières) et un accompagnement "
     "nutritionnel permettent de les gérer au fur et à mesure.":
@@ -192,9 +213,10 @@ D = {
     "Combien de temps entre la chimiothérapie et la radiothérapie ?": "كم من الوقت بين العلاج الكيميائي والعلاج بالأشعة؟",
     "Quand les deux traitements se suivent, on laisse en général quelques semaines entre la dernière cure de chimiothérapie "
     "et le début des rayons, le temps que le corps récupère ; le délai exact dépend du cancer. Quand ils sont donnés en "
-    "même temps, il n'y a pas de délai.":
+    "même temps, il n'y a pas de délai : c'est le cas notamment pour le col de l'utérus, les cancers ORL ou le poumon.":
         "حين يتتابع العلاجان، تُترك عادة بضعة أسابيع بين آخر دورة علاج كيميائي وبداية الأشعة، وهو الوقت اللازم لتعافي "
-        "الجسم؛ ويتوقف الأجل الدقيق على نوع السرطان. وحين يُعطيان في الوقت نفسه، لا يوجد أي أجل.",
+        "الجسم؛ ويتوقف الأجل الدقيق على نوع السرطان. وحين يُعطيان في الوقت نفسه، لا يوجد أي أجل: وهذا هو الحال خاصة "
+        "في سرطان عنق الرحم وسرطانات الأنف والأذن والحنجرة وسرطان الرئة.",
     "Non, sauf si la tête est traitée. La chimiothérapie, elle, fait souvent tomber les cheveux, selon les médicaments "
     "utilisés.":
         "لا، إلا إذا كان الرأس معالَجًا. أما العلاج الكيميائي فيُسقط الشعر غالبًا، حسب الأدوية المستعملة.",
@@ -204,6 +226,24 @@ D = {
         "يدوم العلاج بالأشعة من بضعة أيام إلى بضعة أسابيع. ويدوم العلاج الكيميائي غالبًا بضعة أشهر. ويُشرح لك الجدول "
         "الزمني قبل البدء.",
     "Déroulement d'une séance": "مراحل الجلسة",
+    "Quand les deux traitements sont nécessaires, leur ordre dépend du cancer. Voici les déroulements les plus fréquents :":
+        "حين يكون العلاجان ضروريين، يتوقف ترتيبهما على نوع السرطان. وهذه أكثر المسارات شيوعًا:",
+    "Cancer": "السرطان",
+    "Déroulement habituel": "المسار المعتاد",
+    "Chimiothérapie avant ou après la chirurgie, puis radiothérapie quelques semaines après la dernière cure":
+        "علاج كيميائي قبل الجراحة أو بعدها، ثم علاج بالأشعة بعد بضعة أسابيع من آخر دورة",
+    "Radio-chimiothérapie ou radiothérapie courte, souvent associée à une chimiothérapie, avant la chirurgie":
+        "علاج إشعاعي كيميائي أو علاج بالأشعة قصير المدة، يُقرن غالبًا بعلاج كيميائي، قبل الجراحة",
+    "Radio-chimiothérapie seule, ou chirurgie suivie de radiothérapie, avec ou sans chimiothérapie":
+        "علاج إشعاعي كيميائي وحده، أو جراحة يليها علاج بالأشعة، مع علاج كيميائي أو بدونه",
+    "Radio-chimiothérapie en même temps, souvent suivie d'une immunothérapie":
+        "علاج إشعاعي كيميائي في الوقت نفسه، يليه غالبًا علاج مناعي",
+    "Après la chirurgie, radiothérapie avec une chimiothérapie en comprimés, puis chimiothérapie seule (schéma dit de Stupp)":
+        "بعد الجراحة، علاج بالأشعة مع علاج كيميائي على شكل أقراص، ثم علاج كيميائي وحده (المخطط المعروف باسم «ستاب»)",
+    "Ce sont des schémas habituels, pas une règle. Votre plan de traitement est décidé en réunion de concertation "
+    "pluridisciplinaire, avec les autres spécialistes, puis expliqué en consultation.":
+        "هذه مسارات معتادة وليست قاعدة ثابتة. يُقرَّر مخطط علاجك في اجتماع تشاوري متعدد التخصصات مع باقي الاختصاصيين، "
+        "ثم يُشرح لك خلال الاستشارة.",
 }
 
 

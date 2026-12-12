@@ -88,10 +88,12 @@ T = [
      "للعلاج الكيميائي</a>.</p>"),
     ("<p>Le <strong>Dr Rita Bentahila</strong> est oncologue-radiothérapeute à Casablanca. Elle prescrit et suit les "
      "traitements médicaux du cancer, dont la chimiothérapie, et coordonne votre parcours avec les autres médecins qui vous "
-     "suivent. Lorsque chimiothérapie et radiothérapie sont associées, elle organise les deux traitements ensemble.</p>",
+     "suivent. Lorsque chimiothérapie et radiothérapie sont associées, elle organise les deux traitements ensemble (voir la "
+     '<a href="radiotherapie-vs-chimiotherapie-casablanca">différence entre radiothérapie et chimiothérapie</a>).</p>',
      "<p><strong>الدكتورة غيثة بنتهيلة</strong> طبيبة اختصاصية في الأورام والعلاج بالأشعة بالدار البيضاء. وهي تصف "
      "العلاجات الدوائية للسرطان وتتابعها، ومنها العلاج الكيميائي، وتنسّق مسارك مع الأطباء الآخرين الذين يتابعونك. "
-     "وعندما يُجمع بين العلاج الكيميائي والعلاج بالأشعة، تنظّم العلاجين معًا.</p>"),
+     "وعندما يُجمع بين العلاج الكيميائي والعلاج بالأشعة، تنظّم العلاجين معًا (اطّلع على <a "
+     'href="radiotherapie-vs-chimiotherapie-casablanca">الفرق بين العلاج بالأشعة والعلاج الكيميائي</a>).</p>'),
     ("<li><strong>À apporter :</strong> comptes-rendus de biopsie et d'opération, imageries sur CD ou clé USB, derniers "
      "bilans sanguins.</li>",
      "<li><strong>ما يجب إحضاره:</strong> تقارير الخزعة والعملية الجراحية، وفحوصات التصوير على قرص مدمج أو مفتاح "
