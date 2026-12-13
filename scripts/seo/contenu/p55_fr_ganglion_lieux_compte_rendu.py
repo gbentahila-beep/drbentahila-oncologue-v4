@@ -53,10 +53,11 @@ s = s[:j] + nb(
     "tuberculose peut être dur et indolore, et un cancer ne donne pas toujours un gros ganglion. C'est "
     "l'ensemble des signes qui oriente, et seule la biopsie apporte une certitude.</p>") + s[j:]
 
-# 3. Causes : parasite (toxoplasmose) et griffure de chat, fréquents chez l'adulte jeune
+# 3. Causes : parasite (toxoplasmose) ; la griffure de chat (bactérie) va avec les infections proches
+s = remplacer(s, "(angine, otite, dent, plaie)" + NB + ":", "(angine, otite, dent, plaie, griffure de chat)" + NB + ":")
 s = remplacer(s, "<li><strong>Un virus</strong> : rhume, grippe, mononucléose…</li>".replace(" :", NB + ":"),
-              nb("<li><strong>Un virus ou un parasite</strong> : rhume, grippe, mononucléose, toxoplasmose, "
-                 "griffure de chat…</li>"))
+              nb("<li><strong>Un virus ou un parasite</strong> : rhume, grippe, mononucléose, toxoplasmose"
+                 "…</li>"))
 
 # 4. Nouvelles sections, avant « Que faire et quels examens ? »
 LIEUX = nb(
