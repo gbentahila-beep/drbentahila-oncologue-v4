@@ -11,7 +11,7 @@ from communs_pages import ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, redige  #
 from moteur import mois, page  # noqa: E402
 
 SLUG = "toux-persistante-cancer-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-13"
 NOM = "السعال المستمر"
 TITRE = f"{NOM}: هل هو علامة على السرطان؟ | د. بنتهيلة"
 DESCRIPTION = (f"سعال يدوم أكثر من 3 أسابيع، ليلًا، جافًّا أو مصحوبًا بالبلغم: هل هو سرطان؟ الأسباب الشائعة، وعلامات "
@@ -19,13 +19,59 @@ DESCRIPTION = (f"سعال يدوم أكثر من 3 أسابيع، ليلًا، �
 QF = "Que faire ?"
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="articles-cancer-casablanca">Articles</a> › Toux '
      "persistante</nav>",
      '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="articles-cancer-casablanca">مقالات</a> › '
      f"{NOM}</nav>"),
-    ('<h1 class="pg-h1">Toux persistante : <span class=nw>est-ce</span> un signe de cancer ?</h1>',
-     f'<h1 class="pg-h1">{NOM}: هل هو علامة على السرطان؟</h1>'),
+    ('<h1 class="pg-h1">Toux persistante ou la nuit : <span class=nw>est-ce</span> un signe de cancer ?</h1>',
+     f'<h1 class="pg-h1">{NOM} أو الليلي: هل هو علامة على السرطان؟</h1>'),
+    # toux la nuit ; toux sèche ou grasse (p62)
+    ('<section class="blk"><h2 id="nuit">Toux la nuit : faut-il penser à un cancer ?</h2>'
+     "<p>Une toux qui réveille la nuit inquiète, mais elle est <strong>rarement due à un cancer</strong>. En position "
+     "couchée, plusieurs causes bénignes s'aggravent :</p><ul>"
+     "<li><strong>L'asthme</strong> : toux sèche en deuxième partie de nuit ou au petit matin, parfois avec des "
+     "sifflements ou une gêne pour respirer.</li>"
+     "<li><strong>Le reflux gastrique</strong> : toux au coucher ou après un repas copieux ou tardif, parfois avec des "
+     "brûlures ou un goût acide dans la bouche.</li>"
+     "<li><strong>Le nez qui coule dans la gorge</strong> : en cas de rhinite ou de sinusite, les sécrétions descendent "
+     "dans la gorge quand on est allongé.</li>"
+     "<li><strong>Une maladie du cœur</strong> : toux ou essoufflement en position allongée, besoin de dormir avec "
+     "plusieurs oreillers, jambes qui gonflent. Ces signes demandent un avis médical rapide.</li></ul>"
+     "<p>Une toux nocturne n'est pas un signe typique de cancer du poumon. Ce qui doit faire consulter, la nuit comme le "
+     "jour, c'est une toux qui <strong>dure plus de 3 semaines</strong>, qui <strong>change</strong> chez un fumeur, ou "
+     "qui s'accompagne d'un <a href=\"#alerte\">signe d'alerte</a>. Noter à quel moment la toux survient (au coucher, en "
+     "fin de nuit, après les repas) aide votre médecin à en trouver la cause.</p></section>",
+     '<section class="blk"><h2 id="nuit">السعال الليلي: هل يجب التفكير في السرطان؟</h2>'
+     "<p>السعال الذي يوقظ من النوم مقلق، لكنه <strong>نادرًا ما يكون سببه السرطان</strong>. فعند الاستلقاء، تشتدّ "
+     "عدة أسباب حميدة:</p><ul>"
+     "<li><strong>الربو</strong>: سعال جاف في النصف الثاني من الليل أو في الصباح الباكر، وأحيانًا مع صفير أو ضيق "
+     "في التنفس.</li>"
+     "<li><strong>الارتجاع المعدي</strong>: سعال عند النوم أو بعد وجبة دسمة أو متأخرة، وأحيانًا مع حرقة أو طعم حامض "
+     "في الفم.</li>"
+     "<li><strong>سيلان الأنف نحو الحلق</strong>: في حالة التهاب الأنف أو التهاب الجيوب الأنفية، تنزل الإفرازات إلى "
+     "الحلق عند الاستلقاء.</li>"
+     "<li><strong>مرض في القلب</strong>: سعال أو ضيق في التنفس عند الاستلقاء، والحاجة إلى النوم على عدة وسائد، وتورّم "
+     "الساقين. وتستدعي هذه العلامات استشارة طبية سريعة.</li></ul>"
+     "<p>السعال الليلي ليس علامة نموذجية لسرطان الرئة. وما يستدعي الاستشارة، ليلًا كان أو نهارًا، هو سعال <strong>يدوم "
+     "أكثر من 3 أسابيع</strong>، أو <strong>يتغيّر</strong> لدى المدخّن، أو تصاحبه <a href=\"#alerte\">علامة إنذار</a>. "
+     "ويساعد تدوين وقت ظهور السعال (عند النوم، أو في آخر الليل، أو بعد الوجبات) طبيبك على معرفة سببه.</p></section>"),
+    ('<section class="blk"><h2 id="seche-grasse">Toux sèche ou toux grasse persistante : ce que cela change</h2><ul>'
+     "<li><strong>Toux sèche persistante</strong> (sans crachats) : elle évoque d'abord un asthme, un reflux, une toux "
+     "qui traîne après une infection, ou un médicament contre la tension artérielle (de la famille des IEC).</li>"
+     "<li><strong>Toux grasse persistante</strong> (avec des crachats) : elle évoque plutôt une bronchite chronique, "
+     "surtout chez le fumeur, une sinusite, une dilatation des bronches ou une tuberculose.</li></ul>"
+     "<p>Le type de toux ne suffit pas à écarter un cancer : un cancer du poumon peut donner une toux sèche comme une "
+     "toux grasse. Ce sont la durée, le tabac et les signes associés qui comptent. Des crachats avec du sang, même en "
+     "petite quantité, doivent toujours faire consulter rapidement.</p></section>",
+     '<section class="blk"><h2 id="seche-grasse">السعال المستمر الجاف أو المصحوب بالبلغم: ما الفرق؟</h2><ul>'
+     "<li><strong>السعال الجاف المستمر</strong> (دون بلغم): يوحي أولًا بالربو، أو الارتجاع، أو سعال يطول بعد "
+     "التهاب، أو دواء لضغط الدم (من فئة مثبّطات الإنزيم المحوِّل للأنجيوتنسين).</li>"
+     "<li><strong>السعال المستمر المصحوب بالبلغم</strong>: يوحي بالأحرى بالتهاب القصبات المزمن، خاصة لدى المدخّن، "
+     "أو التهاب الجيوب الأنفية، أو توسّع القصبات، أو السلّ.</li></ul>"
+     "<p>نوع السعال وحده لا يكفي لاستبعاد السرطان: فقد يسبّب سرطان الرئة سعالًا جافًا أو سعالًا مصحوبًا بالبلغم. "
+     "والمهم هو المدة، والتدخين، والعلامات المصاحبة. ويجب دائمًا استشارة الطبيب بسرعة عند وجود دم في البصاق، ولو "
+     "بكمية قليلة.</p></section>"),
     ('<p class="pg-lead"><strong>Une toux qui dure est très rarement un cancer.</strong> Dans la grande majorité des cas, '
      "elle est due à une infection qui traîne, à un asthme, à un reflux, à une allergie ou à un médicament. En revanche, "
      "une toux de <strong>plus de 3 semaines</strong>, surtout chez un fumeur ou en présence de signes d'alerte, doit être "
@@ -95,6 +141,9 @@ T = [
      "<summary>متى يُعدّ السعال مستمرًا؟</summary>"),
     ("<summary><span class=q>Une toux qui dure <span class=nw>est-elle</span> forcément grave ?</span></summary>",
      "<summary>هل السعال الذي يدوم خطير بالضرورة؟</summary>"),
+    ("<summary><span class=q>Ma toux persiste malgré les traitements : <span class=nw>est-ce</span> un cancer ?</span>"
+     "</summary>",
+     "<summary>سعالي مستمر رغم العلاج: هل هو سرطان؟</summary>"),
     ("<summary><span class=q>Toux sèche ou toux grasse : <span class=nw>qu'est-ce</span> que ça change ?</span></summary>",
      "<summary>سعال جاف أم سعال مصحوب بالبلغم: ما الفرق؟</summary>"),
     ("<summary><span class=q>Une toux la nuit <span class=nw>est-elle</span> un signe de cancer ?</span></summary>",
@@ -131,6 +180,14 @@ D = {
     "Les causes possibles d'une toux qui dure": "الأسباب المحتملة للسعال الذي يدوم",
     "Les causes les plus fréquentes sont bénignes :": "الأسباب الأكثر شيوعًا حميدة:",
     "Quand faut-il s'inquiéter ?": "متى يجب القلق؟",
+    "Toux la nuit : faut-il penser à un cancer ?": "السعال الليلي: هل يجب التفكير في السرطان؟",
+    "Toux sèche ou toux grasse persistante : ce que cela change": "السعال المستمر الجاف أو المصحوب بالبلغم: ما الفرق؟",
+    "Le plus souvent non. Après une infection, une toux peut durer jusqu'à 8 semaines, et un sirop ou un antibiotique ne "
+    "la raccourcit pas toujours. Si elle dépasse 3 semaines sans s'améliorer, consultez pour en chercher la cause "
+    "(asthme, reflux, tuberculose…) : une radiographie des poumons est souvent le premier examen.":
+        "في أغلب الأحيان لا. فبعد الالتهاب، قد يدوم السعال حتى 8 أسابيع، ولا يقصّره الشراب أو المضاد الحيوي دائمًا. "
+        "وإذا تجاوز 3 أسابيع دون تحسّن، استشر الطبيب لمعرفة سببه (ربو، أو ارتجاع، أو سلّ…): وغالبًا ما تكون صورة "
+        "الأشعة للرئتين أول فحص.",
     "crachats avec du sang, même en petite quantité ;": "بصاق مصحوب بالدم، ولو بكمية قليلة؛",
     "essoufflement inhabituel ou qui s'aggrave ;": "ضيق تنفس غير معتاد أو يزداد سوءًا؛",
     "douleur dans la poitrine qui persiste ;": "ألم مستمر في الصدر؛",
