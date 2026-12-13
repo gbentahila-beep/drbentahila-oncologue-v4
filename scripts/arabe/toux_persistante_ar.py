@@ -13,7 +13,7 @@ from moteur import mois, page  # noqa: E402
 SLUG = "toux-persistante-cancer-casablanca"
 DATE = "2026-12-13"
 NOM = "السعال المستمر"
-TITRE = f"{NOM}: هل هو علامة على السرطان؟ | د. بنتهيلة"
+TITRE = f"{NOM} أو الليلي: هل هو علامة على السرطان؟ | د. بنتهيلة"
 DESCRIPTION = (f"سعال يدوم أكثر من 3 أسابيع، ليلًا، جافًّا أو مصحوبًا بالبلغم: هل هو سرطان؟ الأسباب الشائعة، وعلامات "
                "الإنذار، والفحوصات. د. غيثة بنتهيلة، الدار البيضاء.")
 QF = "Que faire ?"
@@ -183,10 +183,11 @@ D = {
     "Toux la nuit : faut-il penser à un cancer ?": "السعال الليلي: هل يجب التفكير في السرطان؟",
     "Toux sèche ou toux grasse persistante : ce que cela change": "السعال المستمر الجاف أو المصحوب بالبلغم: ما الفرق؟",
     "Le plus souvent non. Après une infection, une toux peut durer jusqu'à 8 semaines, et un sirop ou un antibiotique ne "
-    "la raccourcit pas toujours. Si elle dépasse 3 semaines sans s'améliorer, consultez pour en chercher la cause "
+    "la raccourcit pas toujours. Si elle dépasse 3 semaines sans s'améliorer, reparlez-en à votre médecin pour en "
+    "chercher la cause "
     "(asthme, reflux, tuberculose…) : une radiographie des poumons est souvent le premier examen.":
         "في أغلب الأحيان لا. فبعد الالتهاب، قد يدوم السعال حتى 8 أسابيع، ولا يقصّره الشراب أو المضاد الحيوي دائمًا. "
-        "وإذا تجاوز 3 أسابيع دون تحسّن، استشر الطبيب لمعرفة سببه (ربو، أو ارتجاع، أو سلّ…): وغالبًا ما تكون صورة "
+        "وإذا تجاوز 3 أسابيع دون تحسّن، راجع طبيبك لمعرفة سببه (ربو، أو ارتجاع، أو سلّ…): وغالبًا ما تكون صورة "
         "الأشعة للرئتين أول فحص.",
     "crachats avec du sang, même en petite quantité ;": "بصاق مصحوب بالدم، ولو بكمية قليلة؛",
     "essoufflement inhabituel ou qui s'aggrave ;": "ضيق تنفس غير معتاد أو يزداد سوءًا؛",
