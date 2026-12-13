@@ -25,7 +25,9 @@ SIGLES = {"IMRT", "VMAT", "IGRT", "SBRT", "CNSS", "CNOPS", "ESTRO", "ESMO", "NCC
           "Allianz Maroc", "AXA Assurance Maroc", "SSRO", "SFjRO", "AERIO", "NICE", "ESPEN", "Neuro-Oncology",
           "Cancer Medicine", "Frontiers in Oncology, 2022", "French Journal of Urology, 2024",
           "European Urology Oncology, 2024", "Cancers (Basel), 2022", "American Journal of Clinical Oncology, 2024",
-          "— Suspected cancer: recognition and referral."}
+          "— Suspected cancer: recognition and referral.",
+          # traductions voulues du mot « الولسيس » (recherches « بالفرنسية », « بالانجليزي »), page ganglion
+          "ganglions lymphatiques", "adénopathie", "lymph nodes", "swollen lymph nodes"}
 probs = {}
 # Écarts voulus : la page ganglion arabe a 2 questions de plus (recherches en darija sur « الولسيس »)
 FAQ_EN_PLUS = {"ganglion-gonfle-cancer-casablanca": 2}
