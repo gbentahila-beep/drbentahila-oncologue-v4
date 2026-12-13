@@ -45,8 +45,7 @@ SECTION = (
     "<li><strong>Le second avis</strong> : un bon oncologue accepte que vous demandiez un "
     '<a href="second-avis-cancer-maroc">second avis</a>.</li>'
     "</ul>"
-    "<p>Méfiez-vous des promesses de guérison garantie et des traitements miracles proposés en dehors d'un suivi "
-    "médical.</p></section>"
+    "</section>"
 )
 TOC = '<a href="#choisir">Comment trouver le meilleur oncologue à Casablanca ?</a>'
 

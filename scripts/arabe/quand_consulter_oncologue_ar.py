@@ -88,8 +88,7 @@ T = [
      "<li><strong>Le second avis</strong> : un bon oncologue accepte que vous demandiez un "
      '<a href="second-avis-cancer-maroc">second avis</a>.</li>'
      "</ul>"
-     "<p>Méfiez-vous des promesses de guérison garantie et des traitements miracles proposés en dehors d'un suivi "
-     "médical.</p></section>",
+     "</section>",
      '<section class="blk"><h2 id="choisir">كيف تجد أفضل طبيب أورام في الدار البيضاء؟</h2>'
      "<p>لا يوجد ترتيب رسمي لأطباء الأورام. أفضل طبيب أورام بالنسبة لك هو الذي يعرف جيدًا نوع السرطان الذي لديك، "
      "ويعمل بتنسيق مع أطبائك الآخرين، ويأخذ الوقت الكافي ليشرح لك. إليك بعض المعايير للاختيار:</p>"
@@ -110,7 +109,7 @@ T = [
      "<li><strong>الرأي الثاني</strong>: طبيب الأورام الجيد يقبل أن تطلب "
      '<a href="second-avis-cancer-maroc">رأيًا ثانيًا</a>.</li>'
      "</ul>"
-     "<p>احذر من الوعود بالشفاء المضمون ومن العلاجات «المعجزة» المقترحة خارج المتابعة الطبية.</p></section>"),
+     "</section>"),
     ("<li><strong>Le rendez-vous</strong> : par téléphone, WhatsApp ou formulaire. Le secrétariat vous propose une date et "
      "vous dit quels documents apporter.</li>",
      "<li><strong>الموعد</strong>: عبر الهاتف، أو واتساب، أو الاستمارة. وتقترح عليك الكتابة تاريخًا وتخبرك بالوثائق التي "
