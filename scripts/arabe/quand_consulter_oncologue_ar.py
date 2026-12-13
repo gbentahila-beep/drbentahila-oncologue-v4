@@ -11,14 +11,14 @@ from communs_pages import ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, redige  #
 from moteur import TEL, mois, page  # noqa: E402
 
 SLUG = "quand-consulter-oncologue-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-13"
 NOM = "استشارة طب الأورام"
 TITRE = f"{NOM} بالدار البيضاء | د. بنتهيلة"
-DESCRIPTION = (f"{NOM} بالدار البيضاء: متى تستشير طبيب الأورام، وكيف تجري الاستشارة الأولى، والوثائق التي يجب "
-               "إحضارها، وحجز الموعد. د. غيثة بنتهيلة.")
+DESCRIPTION = (f"{NOM} بالدار البيضاء: متى تستشير طبيب الأورام، وكيف تجد أفضل طبيب أورام لحالتك، والاستشارة الأولى، "
+               "والوثائق التي يجب إحضارها. د. غيثة بنتهيلة.")
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="articles-cancer-casablanca">Articles</a> › Consultation '
      "d'oncologie</nav>",
      '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="articles-cancer-casablanca">مقالات</a> › '
@@ -66,6 +66,51 @@ T = [
      '<a href="cancer-prostate-symptomes-casablanca">البروستاتا</a>، <a href="symptomes-cancer-poumon-casablanca">الرئة'
      '</a>، <a href="toux-persistante-cancer-casablanca">السعال الذي يدوم</a>، <a href="ganglion-gonfle-cancer-casablanca">'
      'العقدة اللمفاوية</a>، <a href="perte-poids-cancer-casablanca">فقدان الوزن</a>.</p>'),
+    # Section « Comment trouver le meilleur oncologue à Casablanca ? » (scripts/seo/contenu/p56_choisir_oncologue.py)
+    ('<section class="blk"><h2 id="choisir">Comment trouver le meilleur oncologue à Casablanca ?</h2>'
+     "<p>Il n'existe pas de classement officiel des oncologues. Le meilleur oncologue pour vous est celui qui connaît bien "
+     "votre type de cancer, travaille en lien avec vos autres médecins et prend le temps de vous expliquer. Quelques "
+     "repères pour choisir :</p>"
+     "<ul>"
+     "<li><strong>La bonne spécialité</strong> : selon votre cancer et son traitement, vous serez suivi par un oncologue "
+     "médical, un oncologue radiothérapeute ou un chirurgien spécialisé. Ces médecins travaillent ensemble.</li>"
+     "<li><strong>Le travail en équipe</strong> : votre plan de traitement est décidé avec votre chirurgien et les autres "
+     "médecins qui vous suivent, pas par un médecin seul.</li>"
+     "<li><strong>Un centre bien équipé</strong> : pour la radiothérapie, des techniques précises (IMRT, VMAT, "
+     '<a href="radiotherapie-igrt-casablanca">radiothérapie guidée par l\'image</a>) protègent mieux les organes '
+     "voisins.</li>"
+     "<li><strong>Un rendez-vous sans long délai</strong> : quand un cancer est suspecté ou confirmé, la première "
+     "consultation ne doit pas attendre des semaines.</li>"
+     "<li><strong>Des explications claires</strong> : vous devez comprendre votre maladie, le traitement proposé, ses "
+     "effets secondaires et son calendrier, et pouvoir poser vos questions.</li>"
+     "<li><strong>La prise en charge</strong> : renseignez-vous sur le remboursement par votre organisme (CNSS, CNOPS, "
+     "FAR, mutuelle ou assurance privée).</li>"
+     "<li><strong>Le second avis</strong> : un bon oncologue accepte que vous demandiez un "
+     '<a href="second-avis-cancer-maroc">second avis</a>.</li>'
+     "</ul>"
+     "<p>Méfiez-vous des promesses de guérison garantie et des traitements miracles proposés en dehors d'un suivi "
+     "médical.</p></section>",
+     '<section class="blk"><h2 id="choisir">كيف تجد أفضل طبيب أورام في الدار البيضاء؟</h2>'
+     "<p>لا يوجد ترتيب رسمي لأطباء الأورام. أفضل طبيب أورام بالنسبة لك هو الذي يعرف جيدًا نوع السرطان الذي لديك، "
+     "ويعمل بتنسيق مع أطبائك الآخرين، ويأخذ الوقت الكافي ليشرح لك. إليك بعض المعايير للاختيار:</p>"
+     "<ul>"
+     "<li><strong>التخصص المناسب</strong>: حسب نوع السرطان وعلاجه، يتابعك طبيب أورام مختص في العلاجات الدوائية، أو "
+     "طبيب أورام مختص في العلاج بالأشعة، أو جرّاح متخصص. وهؤلاء الأطباء يعملون معًا.</li>"
+     "<li><strong>العمل المشترك</strong>: يُقرَّر مخطط علاجك مع الجرّاح والأطباء الآخرين الذين يتابعونك، لا من طرف طبيب "
+     "واحد بمفرده.</li>"
+     "<li><strong>مركز مجهّز جيدًا</strong>: في العلاج بالأشعة، تحمي التقنيات الدقيقة (<bdi>IMRT</bdi>، "
+     '<bdi>VMAT</bdi>، <a href="radiotherapie-igrt-casablanca">العلاج بالأشعة الموجَّه بالصور</a>) الأعضاء المجاورة '
+     "بشكل أفضل.</li>"
+     "<li><strong>موعد دون انتظار طويل</strong>: عند الاشتباه في السرطان أو تأكّده، لا ينبغي أن تتأخر الاستشارة الأولى "
+     "لأسابيع.</li>"
+     "<li><strong>شرح واضح</strong>: يجب أن تفهم مرضك، والعلاج المقترح، وآثاره الجانبية، وجدوله الزمني، وأن تتمكن من "
+     "طرح أسئلتك.</li>"
+     "<li><strong>التغطية الصحية</strong>: استفسر عن التعويض لدى صندوقك (CNSS أو CNOPS أو FAR أو تعاضدية أو تأمين "
+     "خاص).</li>"
+     "<li><strong>الرأي الثاني</strong>: طبيب الأورام الجيد يقبل أن تطلب "
+     '<a href="second-avis-cancer-maroc">رأيًا ثانيًا</a>.</li>'
+     "</ul>"
+     "<p>احذر من الوعود بالشفاء المضمون ومن العلاجات «المعجزة» المقترحة خارج المتابعة الطبية.</p></section>"),
     ("<li><strong>Le rendez-vous</strong> : par téléphone, WhatsApp ou formulaire. Le secrétariat vous propose une date et "
      "vous dit quels documents apporter.</li>",
      "<li><strong>الموعد</strong>: عبر الهاتف، أو واتساب، أو الاستمارة. وتقترح عليك الكتابة تاريخًا وتخبرك بالوثائق التي "
@@ -125,6 +170,7 @@ D = {
         "طبيب الأورام هو الطبيب المختص في السرطان. يضع خطة العلاج مع الأطباء الآخرين (الجرّاح، والطبيب المختص في العضو) "
         "ويتابعك خلال العلاجات وبعدها.",
     "Qui consulter en premier ?": "من أستشير أولًا؟",
+    "Comment trouver le meilleur oncologue à Casablanca ?": "كيف تجد أفضل طبيب أورام في الدار البيضاء؟",
     "Médecin traitant": "الطبيب المعالج",
     "Première étape devant un symptôme : examen, premiers examens, orientation":
         "الخطوة الأولى أمام أي عرض: الفحص السريري، والفحوصات الأولى، والتوجيه",
