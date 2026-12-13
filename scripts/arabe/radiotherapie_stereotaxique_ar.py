@@ -36,8 +36,8 @@ T = [
     ("<figcaption>Le Dr Rita Bentahila surveille une séance de radiothérapie stéréotaxique depuis le poste de "
      "commande.</figcaption>", f"<figcaption>{FIG}.</figcaption>"),
     ("<strong>Est-ce bien toléré ?</strong>", "<strong>هل يُتحمَّل جيدًا؟</strong>"),
-    ("<p><strong>SBRT</strong> est l'abréviation anglaise de <em>Stereotactic Body Radiation Therapy</em> : la "
-     "radiothérapie stéréotaxique du corps, appelée aussi SABR (<em>Stereotactic Ablative Radiotherapy</em>). Pour le "
+    ("<p><strong>SBRT</strong> est l'abréviation anglaise de <em lang=en>Stereotactic Body Radiation Therapy</em> : la "
+     "radiothérapie stéréotaxique du corps, appelée aussi SABR (<em lang=en>Stereotactic Ablative Radiotherapy</em>). Pour le "
      "cerveau, on parle de radiochirurgie (SRS), le plus souvent en une seule séance.</p>"
      "<p>Le principe est toujours le même : de nombreux faisceaux de rayons convergent vers la tumeur, depuis différents "
      "angles. Au centre, la dose est très élevée ; autour, elle diminue très vite, ce qui protège les organes voisins.</p>",
@@ -201,12 +201,14 @@ D = {
         "العلاج التجسيمي (SBRT) علاج بالأشعة بالغ الدقة: جرعة عالية ودقيقة جدًا على ورم صغير أو نقيلة، في جلسة واحدة "
         "إلى 5 جلسات، دون شق جراحي ودون مبيت في المستشفى.",
     "Quelle différence entre la SBRT et la radiochirurgie ?": "ما الفرق بين العلاج التجسيمي (SBRT) والجراحة الإشعاعية؟",
-    "C'est la même technique de haute précision. On parle de SBRT pour le corps (poumon, foie, rein, prostate, os, "
-    "colonne) et de radiochirurgie (SRS) pour le cerveau, le plus souvent en une seule séance.":
-        "إنها التقنية نفسها البالغة الدقة. يُتحدَّث عن العلاج التجسيمي (SBRT) بالنسبة للجسم (الرئة، والكبد، والكلية، "
+    "Le principe est le même : une radiothérapie stéréotaxique de très haute précision. On parle de SBRT pour le corps "
+    "(poumon, foie, rein, prostate, os, colonne) et de radiochirurgie (SRS) pour le cerveau, le plus souvent en une seule "
+    "séance.":
+        "المبدأ واحد: علاج تجسيمي بالأشعة بالغ الدقة. ويُتحدَّث عن العلاج التجسيمي (SBRT) بالنسبة للجسم (الرئة، والكبد، والكلية، "
         "والبروستاتا، والعظام، والعمود الفقري)، وعن الجراحة الإشعاعية (SRS) بالنسبة للدماغ، وتتم في أغلب الأحيان في "
         "جلسة واحدة.",
-    "Quelle différence avec une radiothérapie classique ?": "ما الفرق بينه وبين العلاج بالأشعة التقليدي؟",
+    "Quelle différence entre la SBRT et une radiothérapie classique ?":
+        "ما الفرق بين العلاج التجسيمي (SBRT) والعلاج بالأشعة التقليدي؟",
     "La radiothérapie classique délivre une petite dose, environ 2 Gy, à chaque séance, souvent pendant 3 à 7 semaines. "
     "La SBRT délivre une dose bien plus élevée par séance sur une petite cible, en 1 à 5 séances.":
         "يوجّه العلاج بالأشعة التقليدي جرعة صغيرة، نحو 2 غراي، في كل جلسة، غالبًا على مدى 3 إلى 7 أسابيع. أما العلاج "
