@@ -11,35 +11,62 @@ from communs_pages import ETIQUETTES, FRAGMENTS_GUIDE, GABARIT, GUIDE, redige, t
 from moteur import mois, page  # noqa: E402
 
 SLUG = "radiotherapie-stereotaxique-sbrt-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-13"
 TITRE = "العلاج بالأشعة التجسيمي (SBRT) بالدار البيضاء | د. بنتهيلة"
 DESCRIPTION = ("العلاج بالأشعة التجسيمي (SBRT) بالدار البيضاء: علاج دقيق جدًا في بضع جلسات للأورام الصغيرة "
                "والنقائل. د. غيثة بنتهيلة.")
-LEAD = "العلاج بالأشعة التجسيمي (SBRT) بالدار البيضاء: علاج دقيق جدًا في بضع جلسات للأورام الصغيرة والنقائل."
+LEAD = ("<strong>العلاج بالأشعة التجسيمي (SBRT)</strong> علاج بالأشعة بالغ الدقة يوجّه جرعة عالية إلى ورم صغير أو "
+        "نقيلة، في جلسة واحدة إلى 5 جلسات، مع حماية الأنسجة السليمة المجاورة.")
 FIG = "د. غيثة بنتهيلة تراقب جلسة علاج بالأشعة التجسيمي من غرفة التحكم"
 
 T = [
-    redige(mois(DATE)),
+    redige(mois(DATE), date_fr="décembre 2026"),
     ('<nav class="breadcrumb"><a href="/">Accueil</a> › <a href="traitements-cancer-casablanca">Traitements</a> › '
      'Radiothérapie stéréotaxique (SBRT)</nav>',
      '<nav class="breadcrumb"><a href="/">الرئيسية</a> › <a href="traitements-cancer-casablanca">العلاجات</a> › '
      'العلاج بالأشعة التجسيمي (SBRT)</nav>'),
-    ('<h1 class="pg-h1">Radiothérapie stéréotaxique (SBRT) à Casablanca : guide patient, indications et parcours</h1>',
-     '<h1 class="pg-h1">العلاج بالأشعة التجسيمي (SBRT) بالدار البيضاء: دليل المريض، ودواعي العلاج، والمسار '
+    ('<h1 class="pg-h1">SBRT (radiothérapie stéréotaxique) à Casablanca : définition, indications et parcours</h1>',
+     '<h1 class="pg-h1">العلاج بالأشعة التجسيمي (SBRT) بالدار البيضاء: التعريف، ودواعي العلاج، والمسار '
      'العلاجي</h1>'),
-    ('<p class="pg-lead">Radiothérapie stéréotaxique (SBRT) à Casablanca : traitement très précis en quelques séances pour '
-     'petites tumeurs et métastases.</p>', f'<p class="pg-lead">{LEAD}</p>'),
+    ('<p class="pg-lead">La <strong>SBRT</strong>, ou radiothérapie stéréotaxique, délivre une dose élevée et très précise '
+     "sur une petite tumeur ou une métastase, en 1 à 5 séances, en épargnant les tissus sains voisins.</p>",
+     f'<p class="pg-lead">{LEAD}</p>'),
     ('alt="Le Dr Rita Bentahila surveille une séance de radiothérapie stéréotaxique depuis le poste de commande"',
      f'alt="{FIG}"'),
     ("<figcaption>Le Dr Rita Bentahila surveille une séance de radiothérapie stéréotaxique depuis le poste de "
      "commande.</figcaption>", f"<figcaption>{FIG}.</figcaption>"),
     ("<strong>Est-ce bien toléré ?</strong>", "<strong>هل يُتحمَّل جيدًا؟</strong>"),
-    ("<p>La radiothérapie stéréotaxique (on parle aussi de SBRT pour le corps, et de radiochirurgie pour le cerveau) "
-     "converge de nombreux faisceaux de rayons vers la tumeur, depuis différents angles. Au centre, la dose est très élevée "
-     "; autour, elle diminue très vite, ce qui protège les organes voisins.</p>",
-     "<p>يجمع العلاج بالأشعة التجسيمي (ويُسمّى أيضًا SBRT بالنسبة للجسم، والجراحة الإشعاعية بالنسبة للدماغ) حزمًا "
-     "عديدة من الأشعة نحو الورم، من زوايا مختلفة. في المركز تكون الجرعة عالية جدًا، وحوله تنخفض بسرعة كبيرة، مما يحمي "
-     "الأعضاء المجاورة.</p>"),
+    ("<p><strong>SBRT</strong> est l'abréviation anglaise de <em>Stereotactic Body Radiation Therapy</em> : la "
+     "radiothérapie stéréotaxique du corps, appelée aussi SABR (<em>Stereotactic Ablative Radiotherapy</em>). Pour le "
+     "cerveau, on parle de radiochirurgie (SRS), le plus souvent en une seule séance.</p>"
+     "<p>Le principe est toujours le même : de nombreux faisceaux de rayons convergent vers la tumeur, depuis différents "
+     "angles. Au centre, la dose est très élevée ; autour, elle diminue très vite, ce qui protège les organes voisins.</p>",
+     "<p><strong>SBRT</strong> اختصار إنجليزي يعني «العلاج بالأشعة التجسيمي للجسم»، ويُسمّى أيضًا SABR. أما "
+     "بالنسبة للدماغ، فيُتحدَّث عن الجراحة الإشعاعية (SRS)، وتتم في أغلب الأحيان في جلسة واحدة.</p>"
+     "<p>والمبدأ واحد دائمًا: تتجمّع حزم عديدة من الأشعة نحو الورم، من زوايا مختلفة. في المركز تكون الجرعة عالية "
+     "جدًا، وحوله تنخفض بسرعة كبيرة، مما يحمي الأعضاء المجاورة.</p>"),
+    # tableau SBRT / radiothérapie classique
+    ('<h3>SBRT ou radiothérapie classique : ce qui change</h3><div class="tbl-wrap"><table class="empile"><thead><tr>'
+     "<th></th><th>Radiothérapie classique</th><th>SBRT</th></tr></thead><tbody>"
+     '<tr><td data-label="">Dose par séance</td><td data-label="Radiothérapie classique">Environ 2 Gy</td>'
+     '<td data-label="SBRT">Bien plus élevée, souvent entre 6 et 20 Gy</td></tr>'
+     '<tr><td data-label="">Nombre de séances</td><td data-label="Radiothérapie classique">Souvent 15 à 35, sur 3 à 7 '
+     'semaines</td><td data-label="SBRT">1 à 5, sur une à deux semaines</td></tr>'
+     '<tr><td data-label="">Zone traitée</td><td data-label="Radiothérapie classique">La tumeur, et parfois les ganglions '
+     'voisins</td><td data-label="SBRT">Une petite cible bien délimitée</td></tr>'
+     "</tbody></table></div>"
+     '<p>Pour comprendre ces chiffres : <a href="dose-radiotherapie-gray-seances">la dose en gray et le nombre de '
+     "séances</a>.</p>",
+     '<h3>العلاج التجسيمي (SBRT) أم العلاج بالأشعة التقليدي: ما الذي يتغيّر؟</h3><div class="tbl-wrap"><table '
+     'class="empile"><thead><tr><th></th><th>العلاج بالأشعة التقليدي</th><th>العلاج التجسيمي (SBRT)</th></tr></thead>'
+     '<tbody><tr><td data-label="">الجرعة في كل جلسة</td><td data-label="العلاج بالأشعة التقليدي">نحو 2 غراي</td>'
+     '<td data-label="العلاج التجسيمي (SBRT)">أعلى بكثير، غالبًا بين 6 و20 غراي</td></tr>'
+     '<tr><td data-label="">عدد الجلسات</td><td data-label="العلاج بالأشعة التقليدي">غالبًا من 15 إلى 35 جلسة، على '
+     'مدى 3 إلى 7 أسابيع</td><td data-label="العلاج التجسيمي (SBRT)">من 1 إلى 5 جلسات، على مدى أسبوع إلى أسبوعين</td>'
+     '</tr><tr><td data-label="">المنطقة المعالَجة</td><td data-label="العلاج بالأشعة التقليدي">الورم، وأحيانًا العقد '
+     'اللمفاوية المجاورة</td><td data-label="العلاج التجسيمي (SBRT)">هدف صغير ومحدَّد بوضوح</td></tr>'
+     "</tbody></table></div>"
+     '<p>لفهم هذه الأرقام: <a href="dose-radiotherapie-gray-seances">الجرعة بالغراي وعدد الجلسات</a>.</p>'),
     ("<p>Cette précision repose sur une contention sur mesure, une planification minutieuse et une image de contrôle avant "
      'chaque séance (<a href="radiotherapie-igrt-casablanca">IGRT</a>). Pour les tumeurs qui bougent avec la respiration, '
      "comme dans le poumon ou le foie, ce mouvement est pris en compte.</p>",
@@ -144,7 +171,8 @@ D = {
     "Comme la radiothérapie classique, après accord préalable de votre caisse.":
         "مثل العلاج بالأشعة التقليدي، بعد موافقة مسبقة من صندوقك.",
     # comment, pour qui
-    "Comment fonctionne la radiothérapie stéréotaxique": "كيف يعمل العلاج بالأشعة التجسيمي",
+    "SBRT : définition et fonctionnement": "العلاج التجسيمي (SBRT): التعريف وطريقة العمل",
+    "Définition": "التعريف",
     "Pour qui": "لمن",
     "Pour qui ?": "لمن؟",
     "Situation": "الحالة",
@@ -168,8 +196,21 @@ D = {
         "عابر بالنسبة للعظم. أما المضاعفات الأكثر أهمية فهي نادرة بفضل دقة العلاج، وتُشرح لك قبل البدء.",
     "Une radiothérapie stéréotaxique vous a été proposée ?": "هل اقتُرح عليك علاج بالأشعة التجسيمي؟",
     # questions fréquentes
-    "Une radiothérapie stéréotaxique : une dose élevée et très précise sur une petite tumeur, en quelques séances.":
-        "علاج بالأشعة تجسيمي: جرعة عالية ودقيقة جدًا على ورم صغير، في بضع جلسات.",
+    "La SBRT (Stereotactic Body Radiation Therapy) est une radiothérapie stéréotaxique : une dose élevée et très précise "
+    "sur une petite tumeur ou une métastase, en 1 à 5 séances, sans incision ni hospitalisation.":
+        "العلاج التجسيمي (SBRT) علاج بالأشعة بالغ الدقة: جرعة عالية ودقيقة جدًا على ورم صغير أو نقيلة، في جلسة واحدة "
+        "إلى 5 جلسات، دون شق جراحي ودون مبيت في المستشفى.",
+    "Quelle différence entre la SBRT et la radiochirurgie ?": "ما الفرق بين العلاج التجسيمي (SBRT) والجراحة الإشعاعية؟",
+    "C'est la même technique de haute précision. On parle de SBRT pour le corps (poumon, foie, rein, prostate, os, "
+    "colonne) et de radiochirurgie (SRS) pour le cerveau, le plus souvent en une seule séance.":
+        "إنها التقنية نفسها البالغة الدقة. يُتحدَّث عن العلاج التجسيمي (SBRT) بالنسبة للجسم (الرئة، والكبد، والكلية، "
+        "والبروستاتا، والعظام، والعمود الفقري)، وعن الجراحة الإشعاعية (SRS) بالنسبة للدماغ، وتتم في أغلب الأحيان في "
+        "جلسة واحدة.",
+    "Quelle différence avec une radiothérapie classique ?": "ما الفرق بينه وبين العلاج بالأشعة التقليدي؟",
+    "La radiothérapie classique délivre une petite dose, environ 2 Gy, à chaque séance, souvent pendant 3 à 7 semaines. "
+    "La SBRT délivre une dose bien plus élevée par séance sur une petite cible, en 1 à 5 séances.":
+        "يوجّه العلاج بالأشعة التقليدي جرعة صغيرة، نحو 2 غراي، في كل جلسة، غالبًا على مدى 3 إلى 7 أسابيع. أما العلاج "
+        "التجسيمي (SBRT) فيوجّه جرعة أعلى بكثير في كل جلسة إلى هدف صغير، في جلسة واحدة إلى 5 جلسات.",
     "En général 1 à 5 séances, souvent sur une à deux semaines.": "عادة من 1 إلى 5 جلسات، غالبًا على مدى أسبوع إلى أسبوعين.",
     "Non. Les séances sont indolores, sans incision ni anesthésie.": "لا. الجلسات غير مؤلمة، دون شق جراحي ولا تخدير.",
     "Pour certaines petites tumeurs (poumon, foie, rein) chez des patients qui ne peuvent pas ou ne souhaitent pas être "
@@ -187,11 +228,17 @@ D = {
         "تصوير لضبط الوضعية في كل جلسة للتحقق من الدقة",
     "Petit nombre de métastases (≤ 5) accessibles à un traitement local":
         "عدد قليل من النقائل (5 أو أقل) يمكن علاجها علاجًا موضعيًا",
+    "Stereotactic Ablative Radiotherapy — autre nom de la SBRT": "اسم آخر للعلاج التجسيمي (SBRT)",
+    "Radiochirurgie (SRS)": "الجراحة الإشعاعية (SRS)",
+    "Radiothérapie stéréotaxique du cerveau, le plus souvent en une seule séance":
+        "علاج تجسيمي للدماغ، يتم في أغلب الأحيان في جلسة واحدة",
+    "Gray (Gy)": "الغراي",
+    "Unité de mesure de la dose de rayons reçue": "وحدة قياس جرعة الأشعة المتلقّاة",
 }
 
 
 if __name__ == "__main__":
     page(SLUG, T, D, TITRE, DESCRIPTION, DATE, ["الرئيسية", "العلاجات", "العلاج بالأشعة التجسيمي (SBRT)"],
-         permis=("SBRT", "IGRT"),
+         permis=("SBRT", "IGRT", "SABR", "SRS"),
          optionnels={**GABARIT, **ETIQUETTES, **GUIDE}, fragments_opt=FRAGMENTS_GUIDE,
          noeuds={"RadiationTherapy": therapie("العلاج بالأشعة التجسيمي (SBRT)", ["SBRT", "SRS", "SABR"])})
