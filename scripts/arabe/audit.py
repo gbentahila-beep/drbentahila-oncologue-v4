@@ -30,7 +30,8 @@ SIGLES = {"IMRT", "VMAT", "IGRT", "SBRT", "CNSS", "CNOPS", "ESTRO", "ESMO", "NCC
           "ganglions lymphatiques", "adénopathie", "lymph nodes", "swollen lymph nodes"}
 probs = {}
 # Écarts voulus : la page ganglion arabe a 2 questions de plus (recherches en darija sur « الولسيس »)
-FAQ_EN_PLUS = {"ganglion-gonfle-cancer-casablanca": 2}
+FAQ_EN_PLUS = {"ganglion-gonfle-cancer-casablanca": 2,
+               "radiotherapie-ou-se-faire-traiter-casablanca": 2}  # recherches locales en arabe (p57)
 
 
 def pb(slug, msg):
