@@ -14,7 +14,7 @@ import re
 import sys
 
 SITE = "https://drbentahila-oncologue.ma"
-DATE = "2026-12-05"  # date de dernière modification de l'accueil arabe
+DATE = "2026-12-13"  # date de dernière modification de l'accueil arabe
 NOM = "د. غيثة بنتهيلة"
 TITRE = "طبيبة أورام بالدار البيضاء: د. غيثة بنتهيلة، اختصاصية العلاج بالأشعة"
 DESCRIPTION = ("طبيبة أورام بالدار البيضاء: الدكتورة غيثة بنتهيلة، اختصاصية في الأورام والعلاج بالأشعة، "
@@ -43,7 +43,7 @@ FAQ = [
      "الدوائية (العلاج الكيميائي، العلاج المناعي، العلاجات الموجّهة، العلاج الهرموني)، بالتنسيق مع الجرّاح.</p>"),
     ("أين تستقبل الدكتورة بنتهيلة المرضى بالدار البيضاء؟",
      "<p>في المستشفى الجامعي الدولي الشيخ خليفة بن زايد (الحي الحسني) وفي المستشفى العام بالدار البيضاء "
-     "(سيدي البرنوصي)، من الاثنين إلى الجمعة، بموعد مسبق.</p>"),
+     "(سيدي البرنوصي)، من الاثنين إلى الجمعة، من 9 صباحًا إلى 5 مساءً، بموعد مسبق.</p>"),
     ("ما هي أنواع السرطان التي تعالجها؟",
      "<p>سرطانات البالغين: الثدي، البروستاتا، الرئة، السرطانات النسائية، سرطانات الأنف والأذن والحنجرة، السرطانات "
      "الهضمية والبولية، أورام الدماغ، الساركوما والنقائل.</p>"),
@@ -245,10 +245,10 @@ T = [
      "<small>التكفل</small><b>تكلفة العلاج بالأشعة: التكفل من CNSS أو CNOPS أو التعاضديات</b>"),
     # lieux
     ("<span class=eyebrow>Lieux de consultation</span>\n<h2>Deux établissements à Casablanca</h2><p>Consultations du "
-     "<strong>lundi au vendredi</strong>, sur rendez-vous. Un seul numéro pour les deux sites : <a href=tel:+212782426808>"
+     "<strong>lundi au vendredi</strong>, de 9 h à 17 h, sur rendez-vous. Un seul numéro pour les deux sites : <a href=tel:+212782426808>"
      "+212 7 82 42 68 08</a>.</p>",
      "<span class=eyebrow>أماكن الاستشارة</span>\n<h2>مؤسستان بالدار البيضاء</h2><p>الاستشارات من <strong>الاثنين إلى "
-     f"الجمعة</strong>، بموعد مسبق. رقم واحد للمؤسستين: <a href=tel:+212782426808>{TEL}</a>.</p>"),
+     f"الجمعة</strong>، من 9 صباحًا إلى 5 مساءً، بموعد مسبق. رقم واحد للمؤسستين: <a href=tel:+212782426808>{TEL}</a>.</p>"),
     ("alt=\"Hôpital Universitaire International Cheikh Khalifa Ibn Zaid à Casablanca, où consulte et traite le Dr Rita Bentahila\"",
      "alt=\"المستشفى الجامعي الدولي الشيخ خليفة بن زايد بالدار البيضاء، حيث تستقبل الدكتورة غيثة بنتهيلة مرضاها وتعالجهم\""),
     ("Hay Hassani</span><h3>Hôpital Universitaire International Cheikh Khalifa Ibn Zaid</h3><p>Consultations, "

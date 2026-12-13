@@ -58,6 +58,12 @@ def verifier(f, ref="HEAD"):
     for mot in ("reviewCount", "aggregateRating", "priceRange", "paymentAccepted", "openingHours", "currenciesAccepted"):
         if mot in brut:
             err.append(f"{mot} présent")
+    # Horaires (p58) : seulement le 9 h – 17 h du médecin, affiché sur les pages de la fiche complète.
+    if "openingHours" in brut:
+        err.remove("openingHours présent")
+        txt_page = s.get_text(" ").replace("\xa0", " ")
+        if '"opens":"09:00","closes":"17:00"' not in brut or not ("9 h" in txt_page or "9 صباحًا" in txt_page):
+            err.append("horaires des données structurées absents de la page")
     og = s.find("meta", attrs={"property": "og:url"})
     if og and og["content"] != c:
         err.append(f"og:url {og['content']} != canonical {c}")

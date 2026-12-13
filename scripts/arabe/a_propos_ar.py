@@ -12,7 +12,7 @@ from moteur import (NOM, SITE, TEL, avis_arabe_en_premier, chemins_absolus, comm
                     faq_jsonld, fil_ariane, mois, remplacer)
 
 SLUG = "a-propos-casablanca"
-DATE = "2026-12-05"
+DATE = "2026-12-13"
 TITRE = "د. غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة بالدار البيضاء: المسار"
 DESCRIPTION = ("الدكتورة غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة بالدار البيضاء، تكوّنت في باريس (السوربون، "
                "معهد كوري، غوستاف روسي) وبوردو ولوزان.")
@@ -30,7 +30,7 @@ T = [
      "<p>«لأن كل مرحلة من مراحل علاج السرطان تتطلب دقة علمية مطلقة وحضورًا إنسانيًا في كل لحظة، فإن أولويتي هي "
      "أن أمنحك الوقت والإصغاء والخبرة التي تستحقها صحتك.»</p>"
      f"<span class=cit-sign>— {NOM}</span>"),
-    ("<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br>Mis à jour en novembre 2026</span>",
+    ("<span>Rédigé par le <strong>Dr Rita Bentahila</strong> (Oncologue Radiothérapeute)<br>Mis à jour en décembre 2026</span>",
      f"<span>بقلم <strong>الدكتورة غيثة بنتهيلة</strong> (طبيبة الأورام والعلاج بالأشعة)<br>آخر تحديث: {mois(DATE)}</span>"),
     ('alt="Dr Rita Bentahila, oncologue radiothérapeute à Casablanca — Hôpital Universitaire International Cheikh Khalifa Ibn Zaid"',
      'alt="الدكتورة غيثة بنتهيلة، طبيبة الأورام والعلاج بالأشعة بالدار البيضاء، المستشفى الجامعي الدولي الشيخ خليفة بن زايد"'),
@@ -45,8 +45,8 @@ T = [
      'المسار والتكوين</a><a href="#expertise">ما أقوم به</a><a href="#philosophie">فلسفتي</a><a href="#publications">'
      'البحث والمنشورات</a><a href="#temoignages">آراء المرضى</a><a href="#infos-pratiques">معلومات عملية</a><a '
      'href="#faq">أسئلة شائعة</a></nav>'),
-    ("<div class=aside-rdv><p>Prendre rendez-vous</p><small>Du lundi au vendredi, à Casablanca.</small>",
-     "<div class=aside-rdv><p>احجز موعدًا</p><small>من الاثنين إلى الجمعة، بالدار البيضاء.</small>"),
+    ("<div class=aside-rdv><p>Prendre rendez-vous</p><small>Du lundi au vendredi, de 9 h à 17 h, à Casablanca.</small>",
+     "<div class=aside-rdv><p>احجز موعدًا</p><small>من الاثنين إلى الجمعة، من 9 صباحًا إلى 5 مساءً، بالدار البيضاء.</small>"),
     # en bref
     ('<h2 id="essentiel">En bref</h2>', '<h2 id="essentiel">باختصار</h2>'),
     ("<li><strong>Formation</strong> : Docteur en médecine et spécialiste en oncologie-radiothérapie (Sorbonne Université, "
@@ -232,10 +232,10 @@ T = [
      "والإنجليزية.</p>"),
     ("<summary>Où consulter le Dr Bentahila à Casablanca ?</summary><div class=acc-body><p>À l'Hôpital Universitaire "
      "International Cheikh Khalifa Ibn Zaid (Hay Hassani) et à l'Hôpital Général de Casablanca (Sidi Bernoussi), du lundi "
-     "au vendredi, sur rendez-vous au +212 7 82 42 68 08. <a href=contact>Prendre rendez-vous</a></p>",
+     "au vendredi, de 9 h à 17 h, sur rendez-vous au +212 7 82 42 68 08. <a href=contact>Prendre rendez-vous</a></p>",
      "<summary>أين تستقبل الدكتورة بنتهيلة المرضى بالدار البيضاء؟</summary><div class=acc-body><p>في المستشفى الجامعي "
      "الدولي الشيخ خليفة بن زايد (الحي الحسني) وفي المستشفى العام بالدار البيضاء (سيدي البرنوصي)، من الاثنين إلى "
-     f"الجمعة، بموعد مسبق على الرقم {TEL}. <a href=contact>احجز موعدًا</a></p>"),
+     f"الجمعة، من 9 صباحًا إلى 5 مساءً، بموعد مسبق على الرقم {TEL}. <a href=contact>احجز موعدًا</a></p>"),
     ("<summary>Quelles assurances et mutuelles sont acceptées ?</summary><div class=acc-body><p>La radiothérapie et la "
      "chimiothérapie sont prises en charge par la CNSS, l'AMO et la CNOPS, par votre mutuelle (FAR, MGPAP, OMFAM, CMIM, "
      "MUPRAS…) ou par votre assurance privée (Wafa Assurance, AXA, RMA, Sanlam, MAMDA…), après accord préalable et sans "

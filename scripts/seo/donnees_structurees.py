@@ -9,7 +9,8 @@ Principes :
   identique au fil d'Ariane visible + sujet de la page + FAQ (inchangée, identique à la FAQ visible) ;
 - auteur et relecteur = la même personne (#person), décrite de façon identique sur toutes les pages ;
 - la fiche complète (Physician, hôpitaux avec adresses) seulement sur l'accueil, le parcours et le contact ;
-- rien qui ne soit visible sur la page (pas de note d'avis, pas de prix ni de règlement, pas d'horaires précis).
+- rien qui ne soit visible sur la page (pas de note d'avis, pas de prix ni de règlement) ;
+  les horaires de consultation (lundi au vendredi, 9 h – 17 h) sont affichés sur les pages de la fiche complète.
 """
 import json
 import re
@@ -103,6 +104,9 @@ MEDECIN = {
                 "addressRegion": "Casablanca-Settat", "addressCountry": "MA"},
     "hospitalAffiliation": [{"@id": CHEIKH["@id"]}, {"@id": GENERAL["@id"]}],
     "areaServed": {"@type": "City", "name": "Casablanca"},
+    "openingHoursSpecification": {"@type": "OpeningHoursSpecification",
+                                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                                  "opens": "09:00", "closes": "17:00"},
     "availableService": [
         {"@type": "MedicalProcedure", "name": "Consultation d'oncologie et de radiothérapie"},
         {"@type": "MedicalProcedure", "name": "Deuxième avis en cancérologie"},
